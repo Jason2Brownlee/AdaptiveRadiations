@@ -6,11 +6,9 @@
 
 ## The question
 
-What can adaptive radiations teach us about how one specialist might open a niche for another in a digital population?
+In an adaptive radiation, what evidence would show that a change in resource use on one branch enabled a specialist on another to spread when rare?
 
-Write a short **synthesis** for a computer scientist, engineer or interested programmer who could implement a population update but may never have studied ecology. A researcher in open-ended evolution should be able to trace the assumptions, identify an alternative explanation and see what would be worth testing.
-
-The reader has a design decision. Should we make a population’s own activities affect which ways of life can succeed, use an existing method for maintaining diversity, or drop the analogy? Specify what each choice would achieve before comparing it with the others.
+Write a short **synthesis** for a programmer, computer scientist or engineer who can follow a population update. Introduce the biology from first principles. Give the reader a concrete decision. When predicting whether a rare type will grow, can we count competitors or measure total demand, or must we distinguish which resources they use?
 
 ## Why this question
 
@@ -20,28 +18,26 @@ The author supplied the recollections in `preface_notes` in the [brief](research
 
 ## Keep the biology central
 
-Begin with the computational ambition of continued innovation. Give readers enough orientation to see which sense of open-endedness is at stake. Ask what speciation would explain, then examine adaptive radiations closely. Let the evidence change that route. In particular, ask whether anything about **radiation** is needed to explain the proposed effect.
+Choose one proposed transition within a documented adaptive radiation. Establish why it belongs there. Identify two branches, their common ancestry, their ecological differences and their opportunity to interact. Ask when they used the same resource, what changed on the first branch and what the second could obtain as a result. Look for evidence about the same specialist’s prospects without the shift. Check changes in external supply and the timing of contact. A family tree, a sequence of appearances and different diets can all be genuine while that last comparison remains unknown.
 
-Use documented lineages, competing accounts and clear diagrams to distinguish ancestry, ecological divergence, species formation and changes in opportunity. Ask what observation supports each link. Preserve disagreements and limits. Translate a supported mechanism into the smallest state change a programmer could inspect. Show what would be lost in translation. A diagram, worked trace or pseudocode can carry the explanation. Use mathematics to settle a precise point and keep longer arguments available to the verifier.
+Treat ordinary competition as a possible explanation for the transition. The radiation supplies the history to explain. Remove the ancestry labels from the proposed program and ask which prediction changes. If none does, keep the ecological explanation and say what the historical evidence adds or leaves unresolved. Require separate evidence for species formation. Drop the [birds](../content/docs/00-introduction.md#rewind) if they distort the case.
 
-## First example and its limits
+## Compare one change
 
-The digital birds in the [introduction](../content/docs/00-introduction.md) are invented. A small-seed specialist becomes common. A large-seed specialist appears later. Could it have spread earlier? Keep both seed supplies fixed. Compare the prospects of the same rare newcomer in different resident populations. Consider late arrival and differences in bird numbers before crediting a change in resource use.
+The [brief](research/brief.json) defines the example, alternatives and limits. Compare the same introduced type in copies of one starting population. Change resident resource use at equal head count. Match the setting, initial resource stocks, external inputs, rules, introduction and early observation interval. Show what the programmer supplied and what competitors leave available. Distinguish a shift in diet from a fall in total demand, even at the same head count.
 
-Treat this as a candidate example of **changed access to an existing resource**. The programmer supplied both seed sizes. Changes in access, the production of a new resource and the origin of a new trait are different questions. Feeding groups alone supply no criterion of species membership. Even a persuasive account of one transition leaves the next transition unexplained.
+Use mean early change in focal numbers per introduced individual while rare, including losses. Growth only after the change is the candidate effect. Faster growth where growth was already possible leaves room for late arrival. Also ask what follows if the newcomer grows only among the original residents or in neither population. Report uncertainty about the direction honestly. A comparison in a program can illustrate a possibility without settling the history of a lineage.
 
-The named assumptions in the brief are reversible. Replace the example if it obscures the biological question. Do not turn the book into a study of digital birds at the expense of adaptive radiations.
+## Where to stop
 
-## What would make a useful book
+Stop once the strongest case and rival for that transition yield a choice of what to represent, or a precise gap and an observation that would change the choice. A simpler sufficient account and an unresolved historical comparison are different outcomes. Keep them distinct. Add a case, source or computation only if it can change the decision. Prefer an existing explanation or a worked comparison where sufficient.
 
-A reader should be able to point to a biological observation, a candidate explanation, the corresponding rule in a model and a comparison that could expose a mistake. If any link fails, show where and why. A compact account of what existing work already explains, the limits of the analogy and a better question to ask next would satisfy the research aim.
-
-Limit the surveys to distinctions that change the answer. Leave out a universal account of speciation, proof of endless innovation, a new optimizer and performance studies on unrelated problems. Commit to computation only when it can change a stated conclusion. Never turn the desire for a working program into a claim of novelty.
+Continued innovation motivates the book. Leave the origin of the trait, persistence, the mechanics of speciation, the next transition and the rate of diversification outside the claim. Omit general surveys, diversity maintenance as a separate goal, new optimizers and benchmarks.
 
 ## Research and handoff
 
 - During the evidence phase, consider books and primary studies as well as reviews, regardless of access model. A paywall alone is no reason to omit decisive work. Request the exact edition or relevant pages when needed. Keep source texts without redistribution rights out of the working ZIP.
-- Treat crowding and other niching methods, computational speciation, novelty detection, novelty search and quality-diversity methods as leads with potentially different aims. Do not assume equivalence. Check the strongest relevant computational account, including models of open-ended evolution, before proposing a new one.
+- Check the strongest relevant ecological and computational explanations. Bring in a diversity method only if it addresses the same prediction with comparable information.
 - Use [house style](style.md) and the [handoff procedure](operator.md). Work from the active prompt and keep the book in Hugo. Maintain one pending plan and the existing evidence records. Avoid writing a second manuscript under workflow.
 
 ## Working identity

@@ -1,28 +1,25 @@
 {
   "project": "AdaptiveRadiations",
   "mode": "synthesis",
-  "question": "What can adaptive radiations teach us about how one specialist might open a niche for another in a digital population?",
+  "question": "In an adaptive radiation, what evidence would show that a change in resource use on one branch enabled a specialist on another to spread when rare?",
   "reader": "A programmer, computer scientist or engineer curious about open-ended evolution, including researchers in evolutionary computation. Assume familiarity with a loop and a population of candidate solutions. Introduce ecology and speciation from first principles.",
-  "decision": "Decide whether to model an interaction through which specialization changes the opportunities available to descendants, to use an existing way of maintaining diversity, or to abandon this particular analogy. Be able to name the first comparison that could change that choice.",
-  "success": "Trace a candidate mechanism from a documented radiation through its assumptions to an observable distinction in a small program, or show exactly where the translation fails. A useful negative answer explains what simpler account suffices, what the biological cases still teach us and what evidence would change the decision. A known mechanism with a clear limit is a success.",
+  "decision": "For a programmer predicting initial growth, would tracking which resources the residents use change the answer given their number and total demand? Keep the simplest adequate account. Represent competition for each resource if the distinction matters. Require an additional, discriminating prediction before adding ancestry or rules for species formation.",
+  "success": "Use one transition in a documented adaptive radiation to show what the evidence distinguishes and what has to be assumed. State the consequence for a program. A good negative answer identifies the simpler explanation or missing comparison and the observation that could reverse the decision. A known competitive interaction may do all the explanatory work.",
   "in_scope": [
-    "Give enough of the landscape of computational open-endedness to say why continued innovation is interesting and which part a finite example can address.",
-    "Use contrasting accounts of speciation and actual radiating lineages to ask how ecological opportunities arose, how descendants diverged and what the evidence can distinguish. Keep adaptive radiations central.",
-    "Compare exploiting an existing opportunity with changing the conditions under which another specialist can spread. Start with competition for shared resources under fixed external inputs.",
-    "Connect the biological account to an abstract process, a visual explanation and an implementable comparison if warranted. Prefer a small existing model or a hand trace where it answers the question.",
-    "Consider relevant prior work on digital evolution, niching, crowding, computational speciation, novelty and quality-diversity methods where it could change the reader’s choice."
+    "Identify the common ancestry and ecological divergence that put the proposed transition inside a radiation. Ask whether the branches could have competed for the same resource at the relevant time and place. Distinguish dates of splits, dietary shifts and population changes.",
+    "Trace one possible change in access to an existing resource. Evaluate the evidence for the earlier shift, altered use of that resource, the later specialist’s growth and its prospects without the shift. Distinguish observation, historical inference and an assumption imported into a program.",
+    "Compare ordinary competition for the separate resources with explanations based on arrival, external supply, numbers or overall demand. Use a digital analogy only where it exposes what differs. Contrast another case or method only if it can change the inference.",
+    "Use continued innovation as motivation. Explain species formation only as needed to judge the evidence for ancestry, interaction and ecological divergence."
   ],
   "out_of_scope": [
-    "An exhaustive survey of open-endedness, species concepts, modes of speciation, radiations or evolutionary algorithms.",
-    "Explaining all adaptive radiations by one mechanism, inferring biological speciation from behavioral groups, or treating two feeding strategies as a reconstruction of a natural lineage.",
-    "Taking an isolated split, a growing count of types or a finite run as proof of indefinite innovation.",
-    "Promising a new algorithm, a general theory, priority, a suite of experiments or an optimization benchmark. Defer application to hard search problems.",
-    "Adding mathematics or running simulations without identifying what ambiguity they would resolve."
+    "Explaining a whole radiation, estimating diversification rates, establishing the origin of the focal trait or a resource, or proving persistence, speciation or recurrent innovation from one episode of growth.",
+    "General surveys of species concepts, open-endedness, digital evolution or diversity methods. Preserving variety in a search is a separate objective.",
+    "A third specialist, a new optimizer, a benchmark or a search for novelty once an existing explanation suffices. No commitment to a new model or experiment."
   ],
   "competing_answers": [
-    "The first specialist changes access to a resource enough for a second to spread where it previously could not. Which feature of an adaptive radiation, if any, motivates that interaction?",
-    "The second specialist could already spread. Its late appearance reflects the supply of variants or the time needed to find an existing opportunity.",
-    "A change is real but a simpler cause such as lower population density explains it, or the ecological effect has no defensible connection to the radiation. The biological analogy may add no implementable rule."
+    "Enabled spread. At matched starting conditions the same rare type fails to grow on average among the original residents and grows after their diet shifts. To attribute this to changed access, connect the diet shift to what the newcomer obtains and distinguish it from lower overall demand. Ordinary competition could mediate this entire effect.",
+    "Opportunity already present. Positive growth in the original population defeats necessity there, even if growth is faster after the shift. Late origin, arrival or loss of earlier introductions remain possible. The comparison cannot establish which delay occurred or viability at every earlier time.",
+    "Another cause. A difference between dates can reflect fewer residents or increased supply. A difference at equal head count can still reflect residents consuming less of everything. Look for a change when demand shifts between resources at comparable total demand. If only the total matters, the specific diet shift is unnecessary for this prediction."
   ],
   "preface_notes": [
     "Jason completed a minor thesis for his master’s degree on niching genetic algorithms. He enjoyed the work and synthesized approaches to crowding in niching genetic algorithms.",
@@ -31,17 +28,20 @@
     "He wants to see what an evolutionary idea would do in a running program. A clear synthesis of the biology and the computational possibilities would still be worth reading if the idea is already known or goes no further."
   ],
   "assumptions": [
-    "Research aim. Treat open-ended evolution as the motivation and adaptive radiations as the subject. The route through speciation is a question to examine.",
-    "First mechanism. Start with a possible release from competition for an existing resource. Replace it if a better supported mechanism from a radiation exposes a more useful distinction.",
-    "First observation. Ask whether the same introduced type can increase when rare in two resident populations. A precise criterion, time scale and treatment of chance remain open. Its origin, persistence and subsequent diversification are separate questions.",
-    "Form of the answer. Prefer a synthesis with diagrams and a small trace or pseudocode. Use runnable code if it resolves a live uncertainty. Leave a new method conditional on evidence."
+    "One transition is the unit of explanation. Seek the best documented candidate within a radiation. Establish relatedness and ecological divergence independently of the growth comparison. Unrelated competitors could give the same ecological result.",
+    "The counterfactual concerns the same rare type facing comparable residents without the proposed change in resource use. In nature ask which evidence constrains that comparison and what remains unknowable. A successful illustration cannot supply a missing historical observation.",
+    "Spread is local to a specified starting state and early interval. The working criterion is positive mean change in the number of surviving founders and living descendants retaining the trait per introduced individual while rare. Count losses. A rising share during a population crash can coexist with falling numbers. Do not infer long-run invasion or persistence.",
+    "The terminology and biological example can change with evidence. Set any precise rarity range, timing, treatment of uncertainty or computational procedure only in the later technical work."
   ],
   "example": {
-    "status": "Invented thought experiment, with no measured outcomes or claim about a natural population.",
-    "setup": "Digital birds initially eat both small and large seeds. The external supply of each size stays fixed. A small-seed specialist becomes common before a large-seed specialist appears.",
-    "question": "Could the second specialist have spread before the first evolved?",
-    "contrast": "Introduce the same rare large-seed specialist in the earlier and later populations. Ask what would change if we varied the share of small-seed specialists at a fixed initial bird count. Separate a change in opportunity from late arrival, drift and a change in total demand.",
-    "limit": "Both resource sizes were supplied by the programmer. A change in access would leave open the origin of new resources, the formation of species and the possibility of further innovation."
+    "status": "Invented thought experiment about competition. No measured result or reconstruction of a radiation. Replace the birds if the evidence demands a different example.",
+    "setup": "The programmer supplies both seed sizes, their daily inputs, possible differences in handling, and the rules linking feeding, inheritance, reproduction and death. The comparison supplies the focal type. How much food remains for it depends on consumption.",
+    "question": "Could the same rare large-seed specialist increase among generalists, or only after some switch to small seeds?",
+    "contrast": "Copy one starting population and replace some generalists one for one with small-seed specialists in one copy. Match resident count, habitat area, starting stocks, daily inputs of each size, other starting conditions and rules. Add identical rare founders in equal numbers and at the same share of all birds after addition. Compare the same early interval. Keep actual consumption and the food left after feeding free to differ.",
+    "observe": "Distinguish who takes which seeds, total food taken in comparable units, what reaches each newcomer, focal counts and total bird counts. Exclude independent new arrivals from the focal count. Compare average early change including losses. A pair of historical snapshots alone cannot isolate the change.",
+    "interpret": "An increase only after replacement warrants checking access against overall demand. Growth in both admits late arrival. No growth in either, or growth only before, gives no opening in this direction. If uncertainty obscures the sign or access is inseparable from demand, leave that link unresolved.",
+    "limit": "Introducing a trait bypasses its origin. Early growth does not establish persistence. Feeding categories supply no species criterion. A single transition offers no evidence that opportunities keep arising."
   },
-  "chapters": []
+  "chapters": [],
+  "stopping_rule": "Stop at one transition once the best available case and strongest rival have been compared and the reader can say which interaction changes the prediction or exactly why the evidence cannot decide. Name the missing observation that would change that judgment. Pursue another source, case or computation only if it can change that decision. Do not search for a favorable radiation or a second transition to rescue the analogy."
 }

@@ -7,9 +7,9 @@ description: "Where Does the Next Niche Come From? A book by Jason Brownlee abou
 
 **Jason Brownlee**
 
-Two specialists evolve in a simulation, one after the other. Could the second have spread before the first appeared?
+Could a change in diet on one branch of a family tree make it possible for a rare specialist on another to spread?
 
-A book about adaptive radiations and the search for open-ended evolution in computer programs.
+A book about adaptive radiations for programmers interested in open-ended evolution.
 
 [Read the introduction](docs/00-introduction.md) · [About the book](docs/)
 

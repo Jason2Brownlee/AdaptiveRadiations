@@ -25,3 +25,32 @@ Initialized Adaptive Radiations as a synthesis. The opening asks whether a late 
 
 - Boundary task — Does a radiation supply a useful idea beyond ordinary competition? Challenge the example, the meaning of spread when rare and the limit of what a single transition could establish.
 - Identity task — Revisit the working subtitle and proposed locations against the bounded question. No author decision is blocking the scope challenge.
+
+## 2. [Challenge the scope of Adaptive Radiations](prompts/01_scope/boundary.md)
+
+Narrowed the book to one proposed change in opportunity within an adaptive radiation. Ordinary competition could explain the birds. The historical question is whether a shift on one branch enabled spread on another or merely preceded it.
+
+**Decisions**
+
+- Retain the birds as a reversible thought experiment. Ask whether a programmer needs to distinguish demand for each resource once numbers and overall demand are known. Drop the example if it distracts from the documented case.
+- Use positive mean early change in focal numbers per founder while rare, including losses. A switch from no growth to growth needs an explanation. Faster growth in both settings leaves earlier spread possible. Late appearance does not prove late origin.
+- Match starting counts, supplies, rules and introductions. Check whether residents simply eat less overall. A causal effect of diet can operate through ordinary competition without requiring species labels.
+- Stop at a justified choice for one transition or identify the missing comparison and the observation that could settle it. Keep origin, persistence, species formation and continued innovation separate. Narrow the pending review, search and counterexample prompts accordingly.
+
+**Checks**
+
+- Confirmed boundary in the attached prompt, queue and status. Ran make begin before editing. Read both entry pages, README and the complete introduction. Compared the alternatives as conditional arguments, including growth in neither population and growth only in the original.
+- Ran the manuscript check and make manuscript. Read the assembled introduction. Checked claim anchors, the single contents shortcode, queue order, author notes, archived inputs and unchanged publication metadata.
+- Framing only. No literature search, scientific model design, experiments or site rendering. The review snapshot intentionally omits layouts.
+
+**Open**
+
+- Identity — Test the working subtitle against one change in access to an existing resource. Repository and site locations remain proposals.
+- Evidence — Which documented radiation, if any, constrains the specialist’s prospects without the shift? Distinguish a missing comparison from evidence that a simpler account suffices.
+- Framework — Keep the birds only if they clarify the evidence. If an explicit comparison survives, specify rarity, the common early interval, comparable resource quantities and uncertainty before interpreting growth.
+
+**Manual**
+
+- README.md
+- content/_index.md
+- content/docs/_index.md

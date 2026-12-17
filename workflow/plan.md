@@ -1,10 +1,10 @@
 # Adaptive Radiations
 
-**[Next chat — Challenge the scope of Adaptive Radiations](next.md)** · [New idea](ad_hoc.md) · [Project guide](README.md)
+**[Next chat — Settle the title and repository identity](next.md)** · [New idea](ad_hoc.md) · [Project guide](README.md)
 
-What can adaptive radiations teach us about how one specialist might open a niche for another in a digital population?
+In an adaptive radiation, what evidence would show that a change in resource use on one branch enabled a specialist on another to spread when rare?
 
-**1 finished** · 46 queued before further expansion · synthesis
+**2 finished** · 45 queued before further expansion · synthesis
 
 ## Route to publication
 
@@ -15,7 +15,6 @@ Frame the question → inspect evidence → build and test the argument → expl
 
 ### 01 Scope
 
-- [Challenge the scope of Adaptive Radiations](prompts/01_scope/boundary.md)
 - [Settle the title and repository identity](prompts/01_scope/identity.md)
 - Review · [Try to disprove the premise](prompts/01_scope/scope_review.md)
 

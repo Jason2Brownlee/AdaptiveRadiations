@@ -1,15 +1,5 @@
 [
   {
-    "id": "boundary",
-    "phase": "01_scope",
-    "title": "Challenge the scope of Adaptive Radiations",
-    "task": "Read the two landing pages and the introduction. Challenge the question in workflow/research/brief.json. Does the example of digital birds need an idea from adaptive radiation, or would ordinary competition explain everything of interest? Test three possibilities. The first specialist changes whether the second can spread when rare. The second could always spread but arrived late. A change in population size or another simpler cause accounts for the apparent effect. Replace these alternatives if a stronger one exposes the real issue. Specify the unit, what stays fixed, what the programmer supplies, what the reader could observe and what decision would change. Separate the origin of a trait, its spread, persistence, species formation and continued innovation. Keep adaptive radiations central even if the example has to go. Set a stopping rule, trim adjacent projects and reconcile the brief, live instructions and introduction with the resulting scope. Stay at the level of framing. Leave the literature search, model design and experiments for their scheduled tasks.",
-    "done": "one bounded question about adaptive radiations, a fair comparison, a useful negative answer and a stopping rule are clear enough to challenge, and the reader promise agrees with them",
-    "attach": [
-      "Nothing else is required. The working assumptions, author motivation and example are in the ZIP. Include a correction only if you have one."
-    ]
-  },
-  {
     "id": "identity",
     "phase": "01_scope",
     "title": "Settle the title and repository identity",
@@ -23,7 +13,7 @@
     "id": "scope_review",
     "phase": "01_scope",
     "title": "Try to disprove the premise",
-    "task": "Ignore earlier enthusiasm. Would a catalog, synthesis or replication answer the question without an extension? Identify the strongest existing explanation, a possible trivial answer and the smallest decisive check. An extension requires a precise difference and falsifier. Treat prior-art beliefs as search questions. Check the promise against the preface seed. Try removing the radiation and speciation language entirely. Would the remaining model answer the same question? Check whether the proposed scope confuses an opportunity specified by the programmer with one altered by the population, or a finite ecological change with sustained innovation.",
+    "task": "Ignore earlier enthusiasm. Would a catalog, synthesis or replication answer the question without an extension? Identify the strongest existing explanation, a possible trivial answer and the smallest decisive check. An extension requires a precise difference and falsifier. Treat prior-art beliefs as search questions. Check the promise against the preface seed. Try removing the radiation and speciation language entirely. Would the remaining model answer the same question? Check whether the proposed scope confuses an opportunity specified by the programmer with one altered by the population, or a finite ecological change with sustained innovation. Try to explain an increase at equal head count by a fall in total demand. Would the book still teach us something about one radiation if ordinary competition sufficed? Challenge the use of mean early change in focal numbers as the limited meaning of spread.",
     "done": "one primary mode, reader decision, fallback and boundary are defensible",
     "gate": true
   },
@@ -31,7 +21,7 @@
     "id": "search",
     "phase": "02_evidence",
     "title": "Find the decisive literature",
-    "task": "Search using synonyms, cited and citing works, primary reports, strong alternatives and negative evidence. Start with the specific claims that could change the answer. Record actual queries, dates, search limits and excluded near-matches in workflow/research/search.md. Populate sources.json with stable IDs, edition and retrieval routes. Record discovery separately from inspection. If search is unavailable, use supplied leads and schedule a precise retrieval task for the gap. Follow the scoped question through computational open-endedness, speciation, biological radiations and ecological opportunity. Seek actual lineages, competing explanations, existing digital models and relevant diversity methods. Include books and subscription publications. Distinguish novelty detection from novelty search. Treat Why Greatness Cannot Be Planned as an author-suggested lead only if it bears on a live question.",
+    "task": "Search using synonyms, cited and citing works, primary reports, strong alternatives and negative evidence. Start with the specific claims that could change the answer. Record actual queries, dates, search limits and excluded near-matches in workflow/research/search.md. Populate sources.json with stable IDs, edition and retrieval routes. Record discovery separately from inspection. If search is unavailable, use supplied leads and schedule a precise retrieval task for the gap. Seek a documented radiation with evidence bearing on one proposed change in access to an existing resource. Look for shared ancestry, ecological divergence, timing and contact, resource use, growth when rare and the strongest account without the diet shift. Check what ordinary competition, arrival, external supply, numbers or total demand could explain. Seek relevant existing computational comparisons. Include books and subscription publications. Follow adjacent leads only if they could change the inference. Apply the stopping rule in the brief.",
     "done": "each major question has a defensible lead, an explicit gap or a reason to narrow",
     "attach": [
       "Known citations or links are optional. For any file you include, add its origin if it is not obvious."
@@ -93,7 +83,7 @@
     "id": "adversary",
     "phase": "03_framework",
     "title": "Construct the strongest counterexample",
-    "task": "Choose the most consequential generalization across the manuscript. Try a minimal counterexample, a boundary input, or a competing explanation that matches all the evidence. Use the strongest feasible comparator under matched access and cost. Propagate any narrowing through the claims, example and affected pages. Try the same proposed outcome under late introduction, altered density or a fixed set of opportunities. State which version is a real rival to the surviving claim.",
+    "task": "Choose the most consequential generalization across the manuscript. Try a minimal counterexample, a boundary input, or a competing explanation that matches all the evidence. Use the strongest feasible comparator under matched access and cost. Propagate any narrowing through the claims, example and affected pages. Try the same proposed outcome under late introduction, altered density, reduced total demand or a fixed set of opportunities. State which version is a real rival to the surviving claim.",
     "done": "the central claim survives a named challenge or has been narrowed to what survives"
   },
   {

@@ -1,7 +1,7 @@
 ---
 title: "Introduction"
 weight: 9
-description: "A thought experiment with two sizes of seed and a simulation we can rewind."
+description: "Could a change in diet on one branch of an adaptive radiation have made it possible for a specialist on another to spread?"
 ---
 
 *Could the second specialist have spread before the first evolved?*
@@ -12,30 +12,38 @@ The first birds are generalists. They eat both kinds of seed. Then a bird appear
 
 You wrote the program. You know there have been large seeds on the ground since the first day.
 
-Was there a niche for the large-seed specialist from the start? We know how many large seeds fall each day. What matters to a specialist is how many it can get while all those generalists are feeding.
+How many could a newcomer have eaten while all those generalists were feeding?
 
 ## A simulation we can rewind {#rewind}
 
-Perhaps the only thing missing on day one was a bird with a knack for cracking large seeds. We had to wait for that trait to arise.
+Go back to the first day and put a few large-seed specialists among the generalists. Suppose we replay those first few days many times and find that, on average, their numbers grow. What took so long in the original population? Perhaps we were waiting for a bird that could live on large seeds alone.
 
-There is another possibility. When every bird ate both kinds of seed, a newcomer that depended on large seeds might have gone hungry. Once many birds spent their time cracking small seeds, enough large seeds might have gone uneaten to support the newcomer.
+Now suppose the newcomers decline in number at the beginning but increase when we introduce them much later. Did the small-seed specialists make the difference? There might simply be fewer birds to feed.
 
-We can separate the wait for a trait to appear from the question of how well it would do. Save the population just before the small-seed specialist appears and again when it has become common. Introduce a few copies of the same large-seed specialist into each population. Keep the daily seed supplies fixed. If we replay each introduction many times, how often does the newcomer gain ground while it is rare?
+We can ask a sharper question. Make two copies of the original population. In one copy, replace some generalists with an equal number of small-seed specialists. Leave everything else alone, including the seeds on the ground and the daily supply of each size. Add the same few large-seed specialists to both copies.
 
-Even if it fares better in the later population, other things may have changed. There might simply be fewer birds. We could go back to the earlier population, replace some of its generalists with small-seed specialists, and try again with the same number of birds.
+What do we mean by *spread*? Count the surviving newcomers and their living descendants that share the trait. Does that count increase on average over the same short interval while they are rare? Include the attempts that leave no survivors. A group can gain a larger share of a shrinking population even as it loses members.
+
+Suppose the newcomers increase in both copies, but faster in the one with small-seed specialists. The swap helped. Did it make spread possible? The newcomers could already spread among the generalists. For the stronger claim, we would need to see growth only in the copy where we made the swap.
+
+Even then, watch the birds eat. Do the newcomers get more large seeds? Perhaps the replacements simply eat less of everything. Would the newcomers still gain ground if the residents ate just as much food as before but took more of it in small seeds?
 
 ## Where the biology comes in {#radiation}
 
-What can adaptive radiations teach us about how one specialist might open a niche for another in a digital population?
+We could run the same comparison with unrelated birds. If ordinary competition for food can explain the result, why study adaptive radiations?
 
-The biological puzzle is how a single ancestral lineage gives rise to many species that make a living in different ways. Imagine we have a family tree with a date for every split. We could put the splits in order and still have no idea whether a change in diet on one branch left more food for birds on another.
+In an adaptive radiation, descendants of a common ancestor give rise to many species that make a living in different ways. Pick two branches of that family tree. What evidence would show that a change in diet on one branch made it possible for a rare specialist on the other to spread?
 
-We face a choice when we turn an explanation into code. We could keep track of every seed a bird eats and let the other birds compete for what remains. We could also model which birds can breed with one another. Would we learn anything more about the newcomer by modeling how separate species form?
+The birds in our program are imaginary. With a real family tree, even a date for every split would leave us guessing. Did the two groups ever compete for the same supply of seeds? Did one group leave more large seeds for the other, or did the trees start producing more large seeds? Even if we knew how much food the second group found, we would still want to know how it would have fared without the change in diet.
+
+Did the descendants simply take up opportunities that were there all along? Or did they change one another’s opportunities as they diverged? The program lets us spell out what would have to happen for the second explanation to work.
+
+Counting mouths might be enough to predict whether the newcomer spreads. If appetites differ, we might need the residents’ total demand for food. If a change in diet matters even at the same total demand, we need to distinguish demand for small seeds from demand for large ones.
 
 ## How far can two seed sizes take us? {#next-niche}
 
-The appeal of this question for open-ended evolution lies in what happens next. We would like a program in which new ways of making a living keep arising.
+The appeal of open-ended evolution is the prospect of writing a program in which new ways of making a living keep arising.
 
-We chose both sizes of seed. We could add a third size tomorrow. Suppose we leave the program alone instead.
+We supplied both seed sizes and the rules that let birds differ in how they feed. Introducing the newcomer skips the problem of how its trait arose. An early increase tells us little about whether its descendants will persist. Two diets alone give us no way to decide whether two species have formed.
 
-Even if the first specialist makes room for the second, the story could end there. What could the second specialist do that would make room for a third?
+Even if the first specialist makes room for the second, the story could end there.

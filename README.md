@@ -6,7 +6,7 @@
 
 A population of digital birds starts out eating two sizes of seed. A specialist in small seeds evolves first. Much later, a specialist in large seeds appears. Rewind the simulation. Could the second specialist have spread at the beginning?
 
-This is a book for computer scientists, engineers and programmers who want to study open-ended evolution. Which interactions from an adaptive radiation would we want to model? How could we tell whether they made a difference?
+What evidence from an adaptive radiation could show that one group’s change in diet made it possible for another to spread? For programmers interested in open-ended evolution, the answer helps us decide which interactions to model.
 
 *Working draft. PDF and EPUB editions are coming soon.*
 

@@ -11,8 +11,8 @@ Suppose you write a program in which creatures compete for food. You choose the 
 
 One reason to study adaptive radiations is to ask how descendants of a common ancestor came to make a living in so many different ways. Which opportunities were there from the start? Could the activities of one group have opened an opportunity for another?
 
-A simulation lets us try something unusual. We can take a specialist that evolved late in the history of a population and send it back to the beginning. Would it have thrived among its ancestors?
+In a simulation, we can introduce a few large-seed specialists among their ancestors. Then we can replace some ancestors with an equal number of birds that prefer small seeds and try again. Do the newcomers increase in number only after the switch?
 
-This book is for programmers, engineers and researchers interested in open-ended evolution. The challenge is to take a biological explanation for how species diverged, work out which interactions to put into a program and find a test that could show we chose the wrong ones.
+For programmers interested in open-ended evolution, the choice is practical. Can we predict the outcome from the total demand for food, or do we need to know which seeds the birds eat? We ask what evidence from an adaptive radiation could tell us the difference.
 
 [Read the introduction](00-introduction.md)

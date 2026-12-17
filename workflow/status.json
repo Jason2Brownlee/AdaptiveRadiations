@@ -1,13 +1,14 @@
 {
   "project": "AdaptiveRadiations",
   "mode": "synthesis",
-  "question": "What can adaptive radiations teach us about how one specialist might open a niche for another in a digital population?",
-  "completed": 1,
-  "last": "seed",
-  "next": "boundary",
-  "remaining": 46,
+  "question": "In an adaptive radiation, what evidence would show that a change in resource use on one branch enabled a specialist on another to spread when rare?",
+  "completed": 2,
+  "last": "boundary",
+  "next": "identity",
+  "remaining": 45,
   "open": [
-    "Boundary task — Does a radiation supply a useful idea beyond ordinary competition? Challenge the example, the meaning of spread when rare and the limit of what a single transition could establish.",
-    "Identity task — Revisit the working subtitle and proposed locations against the bounded question. No author decision is blocking the scope challenge."
+    "Identity — Test the working subtitle against one change in access to an existing resource. Repository and site locations remain proposals.",
+    "Evidence — Which documented radiation, if any, constrains the specialist’s prospects without the shift? Distinguish a missing comparison from evidence that a simpler account suffices.",
+    "Framework — Keep the birds only if they clarify the evidence. If an explicit comparison survives, specify rarity, the common early interval, comparable resource quantities and uncertainty before interpreting growth."
   ]
 }
