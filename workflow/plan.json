@@ -1,12 +1,5 @@
 [
   {
-    "title": "Identify what the programmer needs to predict growth",
-    "task": "Address finding 1 in workflow/research/reviews/001_scope.md. Narrow the inference in content/docs/00-introduction.md under Where the biology comes in and reconcile the synopsis and brief where needed. State the prediction time, distinguish demand from realized intake and allow the simplest sufficient access measure. Test the four allocations in the review. Keep historical attribution separate. Leave the mean-growth clarification for its own task.",
-    "done": "the matched pair rules out count plus total for that prediction while a single timely measure remains admissible and a change in access alone need not reverse growth",
-    "phase": "01_scope",
-    "id": "follow_0004_01"
-  },
-  {
     "title": "Clarify what an increase on average tells us",
     "task": "Address finding 2 in workflow/research/reviews/001_scope.md. Clarify the meaning of spread beside its definition in content/docs/00-introduction.md. Test the two founder distributions against the wording and check the interpretation of C01 and the brief. Keep day-one conclusions local. Leave exact protocol choices for later.",
     "done": "the reader can distinguish mean change from the chance of increase in both examples and cannot infer historical impossibility from a nonpositive early mean",

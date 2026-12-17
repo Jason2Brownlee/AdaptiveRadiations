@@ -1,6 +1,6 @@
 ---
 title: "Adaptive Radiations"
-description: "To predict whether a rare specialist will spread, can we count competitors and measure total demand, or do we need to know how much of each food they eat?"
+description: "Before the birds feed, what do we need to know to predict whether a rare specialist will spread?"
 ---
 
 *Could a Rare Specialist Have Spread Without a Competitor’s Diet Shift?*
@@ -13,6 +13,6 @@ One reason to study adaptive radiations is to ask how descendants of a common an
 
 In a simulation, we can introduce a few large-seed specialists among their ancestors. Then we can replace some ancestors with an equal number of birds that prefer small seeds and try again. Do the newcomers increase in number only after the switch?
 
-For programmers interested in open-ended evolution, the choice is practical. Can we predict the outcome from the total demand for food, or do we need to know which seeds the birds eat? We ask what evidence from an adaptive radiation could tell us the difference.
+How little does a programmer need to know before the birds feed? A single measure of demand for large seeds might tell us whether the newcomer will spread. What evidence would tell us whether a change in diet actually enabled it to spread in an adaptive radiation?
 
 [Read the introduction](00-introduction.md)

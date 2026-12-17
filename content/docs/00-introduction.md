@@ -26,7 +26,7 @@ What do we mean by *spread*? Count the surviving newcomers and their living desc
 
 Suppose the newcomers increase in both copies, but faster in the one with small-seed specialists. The swap helped. Did it make spread possible? The newcomers could already spread among the generalists. For the stronger claim, we would need to see growth only in the copy where we made the swap.
 
-Even then, watch the birds eat. Do the newcomers get more large seeds? Perhaps the replacements simply eat less of everything. Would the newcomers still gain ground if the residents ate just as much food as before but took more of it in small seeds?
+Perhaps the replacements simply want less of everything. In our program, demand is how much food the birds request. Intake is how much they eat. If only five large seeds are available, birds that request six and birds that request nine can both eat five. What happens if we keep total demand fixed and shift some of it to small seeds?
 
 ## Where the biology comes in {#radiation}
 
@@ -38,7 +38,15 @@ The birds in our program are imaginary. With a real family tree, even a date for
 
 Did the descendants simply take up opportunities that were there all along? Or did they change one another’s opportunities as they diverged? The program lets us spell out what would have to happen for the second explanation to work.
 
-Counting mouths might be enough to predict whether the newcomer spreads. If appetites differ, we might need the residents’ total demand for food. If a change in diet matters even at the same total demand, we need to distinguish demand for small seeds from demand for large ones.
+Suppose we want to predict growth before any bird feeds. Give the same number of residents eight small seeds and five large ones, all worth the same amount of food. The residents eat first. One rare newcomer then eats up to three large seeds. In this one step, it leaves two living birds of its type if it eats three seeds and none otherwise.
+
+If the residents request four small seeds and four large ones, they leave just one large seed. Halve both requests and they leave three. The newcomer’s type now increases with just as many mouths to feed.
+
+Now try six small seeds and two large ones. The residents request eight seeds in all, just as they did in the first case. Yet they leave three large seeds instead of one. A program given only the resident count and total demand must give the same answer in both cases. One answer will be wrong.
+
+Here we need only ask whether the residents request at most two large seeds. We can calculate how many will remain from those requests. To measure the remainder directly, we would have to wait until the residents had eaten. And if they request five small seeds and three large ones, they leave two large seeds. That improves on one, but the newcomer still falls short.
+
+We chose the feeding rule. To say that a diet shift enabled spread in a real population, we need evidence about what the specialist could have obtained without the shift at the time it occurred.
 
 ## How far can two seed sizes take us? {#next-niche}
 

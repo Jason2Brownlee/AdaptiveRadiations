@@ -25,5 +25,14 @@
     "limit": "Concerns what can be inferred from dates alone. Evidence for any particular history remains to be assessed.",
     "home": "content/docs/00-introduction.md#radiation",
     "status": "supported"
+  },
+  {
+    "id": "C04",
+    "claim": "In the one-step example, resident count and total demand cannot always predict growth. One question about large-seed requests suffices.",
+    "kind": "exact example",
+    "basis": "Scope review 001, finding 1. With eight small and five large seeds, requests (4,4) and (6,2) total eight but leave one and three large seeds. One founder leaves zero or two focal birds respectively. Growth requires and follows from at most two large seeds requested. Requests (5,3) improve access without growth.",
+    "limit": "Fixed supplies, residents first, known requests before feeding and stipulated threshold. No historical inference or universal requirement to track diets.",
+    "home": "content/docs/00-introduction.md#radiation",
+    "status": "supported"
   }
 ]

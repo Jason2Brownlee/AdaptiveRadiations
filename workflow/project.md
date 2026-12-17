@@ -8,7 +8,7 @@
 
 In an adaptive radiation, what evidence would show that a change in resource use on one branch enabled a specialist on another to spread when rare?
 
-Write a short **synthesis** for a programmer, computer scientist or engineer who can follow a population update. Introduce the biology from first principles. Give the reader a concrete decision. When predicting whether a rare type will grow, can we count competitors or measure total demand, or must we distinguish which resources they use?
+Write a short **synthesis** for a programmer, computer scientist or engineer who can follow a population update. Introduce the biology from first principles. Before feeding, can resident count and total demand predict whether a rare type will grow? If they fail, ask what simplest measure available then would suffice. Keep the historical cause a separate question.
 
 ## Why this question
 

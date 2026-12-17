@@ -103,3 +103,27 @@ Kept Adaptive Radiations and chose “Could a Rare Specialist Have Spread Withou
 - Evidence — Which documented radiation, if any, constrains the specialist’s prospects without the shift? Distinguish a missing comparison from evidence that a simpler account suffices.
 - Framework — Keep the birds only if they clarify the evidence. If an explicit comparison survives, specify rarity, the common early interval, comparable resource quantities and uncertainty before interpreting growth.
 - Publication — Confirm the proposed GitHub and site addresses before entering release metadata or offering public links.
+
+## 5. [Identify what the programmer needs to predict growth](prompts/01_scope/follow_0004_01.md)
+
+Narrowed the forecast in [finding 1](research/reviews/001_scope.md). Count and total demand miss a reversal that one question about large-seed requests predicts before feeding.
+
+**Decisions**
+
+- Separate requested food from intake and calculated access from a later measurement. Keep C02 open as a general hypothesis. C04 covers only the stipulated update. Historical attribution requires the comparison at the relevant time.
+
+**Checks**
+
+- Recomputed the four allocations in Python. Totals 8, 4, 8, 8 left 1, 3, 3, 2 large seeds and changes −1, +1, +1, −1 per founder. In every row growth agreed with requests for at most two large seeds. Requests for six and nine both yielded five under the supply cap.
+
+**Open**
+
+- Scope — Clarify mean growth in finding 2. Recheck both findings in research/reviews/001_scope.md before search.
+- Evidence — Which documented radiation, if any, constrains the specialist’s prospects without the shift? Distinguish a missing comparison from evidence that a simpler account suffices.
+- Framework — Keep the birds only if they clarify the evidence. If an explicit comparison survives, specify rarity, the common early interval, comparable resource quantities and uncertainty before interpreting growth.
+- Publication — Confirm the proposed GitHub and site addresses before entering release metadata or offering public links.
+
+**Manual**
+
+- content/docs/_index.md
+- content/docs/00-introduction.md
