@@ -127,3 +127,93 @@ Narrowed the forecast in [finding 1](research/reviews/001_scope.md). Count and t
 
 - content/docs/_index.md
 - content/docs/00-introduction.md
+
+## 6. [Clarify what an increase on average tells us](prompts/01_scope/follow_0004_02.md)
+
+Clarified [finding 2](research/reviews/001_scope.md) beside the [definition of spread](../content/docs/00-introduction.md#rewind). The chance of increase doubles as mean change falls from +0.2 to −0.2 birds per founder.
+
+**Decisions**
+
+- Keep the mean for expected early change in numbers. Limit C01 to the matched starting state. C02 concerns a change in the sign of the mean and stays open. Record the invented distributions as C05.
+- Keep the subtitle. Interpret necessity at the time in question. Defer protocol choices to the framework and flag selection against fast growth or complete losses for the running example.
+
+**Checks**
+
+- Computed exact means and chances from the five equally likely outcomes in each staged example. The pairs are (+1/5, 1/5) and (−1/5, 2/5). Equal chances of two or zero birds give zero mean change and a 1/2 chance of increase.
+- Checked C01 against the brief and the two-copy argument. A positive baseline defeats necessity there. An uncertain sign remains unresolved and neither sign on day one supplies the later comparison.
+- Verified both manual replacements against the original ZIP and ran the manuscript source check. The arithmetic uses stipulated outcomes. No simulation or historical estimate was needed.
+
+**Open**
+
+- Scope — Recheck both findings in research/reviews/001_scope.md against the revised opening and brief before search.
+- Evidence — Which documented radiation, if any, constrains the specialist’s prospects without the shift? Distinguish a missing comparison from evidence that a simpler account suffices.
+- Framework — Keep the birds only if they clarify the evidence. If an explicit comparison survives, specify rarity, the common early interval, comparable resource quantities and uncertainty before interpreting growth.
+- Publication — Confirm the proposed GitHub and site addresses before entering release metadata or offering public links.
+
+**Manual**
+
+- content/docs/00-introduction.md
+
+## 7. [Recheck — Try to disprove the premise](prompts/01_scope/recheck_0004.md)
+
+[Scope recheck](research/reviews/002_scope_recheck.md) — Both findings closed. Two histories can agree on day one and after the shift yet disagree on whether the specialist needed it. Keep the synthesis of one transition.
+
+**Decisions**
+
+- Use the simplest information available before feeding that predicts the sign of mean early change. Ordinary competition suffices for the invented update. The historical cause remains open.
+- If the evidence cannot distinguish growth with and without the shift, identify the missing comparison and what could settle it. No extension, further scope repair or approval is needed.
+
+**Checks**
+
+- Confirmed recheck_0004 and ran make begin before edits. Matched the input archive to the session and checked the latest manual hashes. Read the entry pages, whole introduction, recorded preface motivation, brief, claims C01–C05 and review 001.
+- Recomputed the four allocations, all 54 within-stock integer pairs, the intake cap and a supply change. Compared two possible later baselines with identical observed endpoints. Removing ancestry leaves the update unchanged.
+- Computed exact means and increase probabilities for both founder examples, equal-mean alternatives and the zero boundary. Checked claim anchors, review links, make check and make manuscript. No literature search, empirical assessment or simulation was undertaken.
+
+**Open**
+
+- Evidence — Which documented radiation, if any, constrains the specialist’s prospects without the shift? Distinguish a missing comparison from evidence that a simpler account suffices.
+- Framework — Keep the birds only if they clarify the evidence. If an explicit comparison survives, specify rarity, the common early interval, comparable resource quantities and uncertainty before interpreting growth.
+- Publication — Confirm the proposed GitHub and site addresses before entering release metadata or offering public links.
+
+## 8. [Find the decisive literature](prompts/02_evidence/search.md)
+
+[Literature search](research/search.md) — Large ground finches used Tribulus before breeding on Daphne. The diet series misses the founding window. The Grants propose a change in breeding timing. No matched early growth comparison surfaced.
+
+**Decisions**
+
+- Keep the 1982–83 founding as one test of the analogy. The 2004–05 change in fortis came too late to enable founding. Do not assign the diet hypothesis to the field investigators.
+- Keep the book unchanged at discovery. An existing feeding advantage and a possible cue to breed before departure challenge necessity. Neither supplies the missing growth estimate.
+- Preserve separate outcomes for an invader’s chance at a site (L16), instantaneous growth (L17) and mean early change per founder. Stop at one case.
+
+**Checks**
+
+- Confirmed search in the supplied prompt and queue and ran make begin before editing. Recorded 59 query strings and traced cited and citing works.
+- Checked the sampling exclusions and colonization argument in L01 against earlier feeding observations, the later chronology and accounts of recruitment. Checked L02 correction links. Both correction texts and subscription bodies remain unverified.
+- Checked 21 unique source records, field completeness, dated routes, search references and unchanged manuscript hashes. No simulation or full source review.
+
+**Open**
+
+- Evidence — Check the founding window, access to Tribulus, external supply and local recruitment against breeding before departure. No matched no-shift mean located. Resolve the L01 versus L05 founder sex discrepancy only if needed, checking both corrections to L02.
+- Computation — Check L16’s inconsistent Fig. 4 color key and L17’s typeset Eq. (4) if used. Neither inspected comparison gives the specified finite-interval mean.
+- Framework — Keep the birds only if they clarify the evidence. If an explicit comparison survives, specify rarity, the common early interval, comparable resource quantities and uncertainty before interpreting growth.
+- Publication — Confirm the proposed GitHub and site addresses before entering release metadata or offering public links.
+
+## 9. [Choose the smallest useful reading set](prompts/02_evidence/select.md)
+
+[Reading set](research/selection.md) — Nine reviews separate prior access, breeding before departure and local growth. Neither screened model outcome alone gives mean early change per founder.
+
+**Decisions**
+
+- Read L02 with both notices as one corrected article. Omit the disputed sex breakdown. Check ancestry separately from food use.
+- Keep later selection on fortis outside the founding explanation. Restrict L12 to chapter 6.
+
+**Checks**
+
+- Confirmed select and compared all 21 ledger entries with the search, introduction and brief. Checked attachment routes and pagination where uncertain. No full source review or field estimate.
+
+**Open**
+
+- Evidence — Test the timing of breeding against resource access and supply. Check both corrections, local recruitment, losses and immigration. No matched no-shift mean located. Keep founder composition as a possible confound.
+- Computation — Check L16’s inconsistent Fig. 4 color key and L17’s typeset Eq. (4) if used. Neither inspected comparison gives the specified finite-interval mean.
+- Framework — Keep the birds only if they clarify the evidence. If an explicit comparison survives, specify rarity, the common early interval, comparable resource quantities and uncertainty before interpreting growth.
+- Publication — Confirm the proposed GitHub and site addresses before entering release metadata or offering public links.

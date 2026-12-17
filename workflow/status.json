@@ -2,13 +2,13 @@
   "project": "AdaptiveRadiations",
   "mode": "synthesis",
   "question": "In an adaptive radiation, what evidence would show that a change in resource use on one branch enabled a specialist on another to spread when rare?",
-  "completed": 5,
-  "last": "follow_0004_01",
-  "next": "follow_0004_02",
-  "remaining": 45,
+  "completed": 9,
+  "last": "select",
+  "next": "source_01",
+  "remaining": 49,
   "open": [
-    "Scope — Clarify mean growth in finding 2. Recheck both findings in research/reviews/001_scope.md before search.",
-    "Evidence — Which documented radiation, if any, constrains the specialist’s prospects without the shift? Distinguish a missing comparison from evidence that a simpler account suffices.",
+    "Evidence — Test the timing of breeding against resource access and supply. Check both corrections, local recruitment, losses and immigration. No matched no-shift mean located. Keep founder composition as a possible confound.",
+    "Computation — Check L16’s inconsistent Fig. 4 color key and L17’s typeset Eq. (4) if used. Neither inspected comparison gives the specified finite-interval mean.",
     "Framework — Keep the birds only if they clarify the evidence. If an explicit comparison survives, specify rarity, the common early interval, comparable resource quantities and uncertainty before interpreting growth.",
     "Publication — Confirm the proposed GitHub and site addresses before entering release metadata or offering public links."
   ]

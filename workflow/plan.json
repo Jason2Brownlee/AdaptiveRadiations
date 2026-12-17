@@ -1,43 +1,95 @@
 [
   {
-    "title": "Clarify what an increase on average tells us",
-    "task": "Address finding 2 in workflow/research/reviews/001_scope.md. Clarify the meaning of spread beside its definition in content/docs/00-introduction.md. Test the two founder distributions against the wording and check the interpretation of C01 and the brief. Keep day-one conclusions local. Leave exact protocol choices for later.",
-    "done": "the reader can distinguish mean change from the chance of increase in both examples and cannot infer historical impossibility from a nonpositive early mean",
-    "phase": "01_scope",
-    "id": "follow_0004_02"
-  },
-  {
-    "id": "recheck_0004",
-    "phase": "01_scope",
-    "title": "Recheck — Try to disprove the premise",
-    "task": "Verify the previous findings against the corrected files. Ignore earlier enthusiasm. Would a catalog, synthesis or replication answer the question without an extension? Identify the strongest existing explanation, a possible trivial answer and the smallest decisive check. An extension requires a precise difference and falsifier. Treat prior-art beliefs as search questions. Check the promise against the preface seed. Try removing the radiation and speciation language entirely. Would the remaining model answer the same question? Check whether the proposed scope confuses an opportunity specified by the programmer with one altered by the population, or a finite ecological change with sustained innovation. Try to explain an increase at equal head count by a fall in total demand. Would the book still teach us something about one radiation if ordinary competition sufficed? Challenge the use of mean early change in focal numbers as the limited meaning of spread.",
-    "done": "one primary mode, reader decision, fallback and boundary are defensible",
-    "gate": true
-  },
-  {
-    "id": "search",
+    "id": "source_01",
     "phase": "02_evidence",
-    "title": "Find the decisive literature",
-    "task": "Search using synonyms, cited and citing works, primary reports, strong alternatives and negative evidence. Start with the specific claims that could change the answer. Record actual queries, dates, search limits and excluded near-matches in workflow/research/search.md. Populate sources.json with stable IDs, edition and retrieval routes. Record discovery separately from inspection. If search is unavailable, use supplied leads and schedule a precise retrieval task for the gap. Seek a documented radiation with evidence bearing on one proposed change in access to an existing resource. Look for shared ancestry, ecological divergence, timing and contact, resource use, growth when rare and the strongest account without the diet shift. Check what ordinary competition, arrival, external supply, numbers or total demand could explain. Seek relevant existing computational comparisons. Include books and subscription publications. Follow adjacent leads only if they could change the inference. Apply the stopping rule in the brief.",
-    "done": "each major question has a defensible lead, an explicit gap or a reason to narrow",
+    "title": "Critically read one source — L01 — Finch Communities in a Climatically Fluctuating Environment",
+    "task": "Inspect the named edition itself. Match uploaded filename to origin using the file, DOI, metadata or verified retrieval. Distinguish a source URL from where this copy came from. Record the inspected range, printed pages, theorem or figure, assumptions, result, limit, strongest objection and what it changes in sources.json and claims.json. Cite only verified material. Add useful reader-ready evidence and its alphabetical bibliography entry together. Avoid a paper-by-paper diary. If access fails, queue only a specific recovery or narrow the claim. Mark whether the passage concerns a biological observation, inference about a lineage, formal model, computational result or analogy. State what would be lost in transferring it to another setting.\nSubject — L01 — Finch Communities in a Climatically Fluctuating Environment. Test our proposed release of Tribulus against the Grants’ explanation in section G around Fig. 17. Did rain prompt visitors to breed before leaving? Separate observations from inferred cues. Align the first nests with resident density, crop and diet sampling in Figs. 10–14. Check missing seasons, denominators and whether absolute fortis use fell before breeding or local increase. What could rule out competition at unchanged density? Omit founder sex counts.",
+    "done": "a reviewer can find the support and tell exactly how far it reaches",
     "attach": [
-      "Known citations or links are optional. For any file you include, add its origin if it is not obvious."
+      "Attach L01_Grant_Grant_1996.pdf, the complete Academic Press chapter in Cody and Smallwood, Long-Term Studies of Vertebrate Communities (1996), pp. 343–390 as cited. Use the printed chapter boundaries and include Figs. 10–14 and 17 with captions and section G. Obtain the chapter from [ScienceDirect](https://doi.org/10.1016/B978-012178075-3/50013-1) or scan the same library edition. Topic excerpts omit context."
     ]
   },
   {
-    "id": "select",
+    "id": "source_02",
     "phase": "02_evidence",
-    "title": "Choose the smallest useful reading set",
-    "task": "Select the smallest set of primary studies, reviews and book sections needed to challenge the framing, establish the mechanism and compare alternatives. For each selected edition set report.papers with its ID and title, a precise question or result to inspect, and exact attachment instructions. Choose for relevance and strength. Include decisive books or papers behind paywalls. For equivalent accounts prefer an accessible edition. Request needed material in the corresponding source chat. If retrieval is unreliable, name the file, version, origin and pages needed. Skip reading only if a documented inspection or narrower claim makes it unnecessary.",
-    "done": "the queue contains one concrete review per needed edition and every omission has a defensible consequence"
+    "title": "Critically read one source — L08 — The classical case of character release: Darwin’s finches (Geospiza) on Isla Daphne Major, Galápagos",
+    "task": "Inspect the named edition itself. Match uploaded filename to origin using the file, DOI, metadata or verified retrieval. Distinguish a source URL from where this copy came from. Record the inspected range, printed pages, theorem or figure, assumptions, result, limit, strongest objection and what it changes in sources.json and claims.json. Cite only verified material. Add useful reader-ready evidence and its alphabetical bibliography entry together. Avoid a paper-by-paper diary. If access fails, queue only a specific recovery or narrow the claim. Mark whether the passage concerns a biological observation, inference about a lineage, formal model, computational result or analogy. State what would be lost in transferring it to another setting.\nSubject — L08 — The classical case of character release: Darwin’s finches (Geospiza) on Isla Daphne Major, Galápagos. In the earlier field records, which visitors and which fortis actually fed on Tribulus on Daphne? Trace pp. 278–282 and Table 10 back to observation dates, sites and sampling methods. Separate handling and interference from inferred energy costs and crop failures. Could prior access coexist with a lean-season shortfall? Check whether resident-first feeding is defensible.",
+    "done": "a reviewer can find the support and tell exactly how far it reaches",
+    "attach": [
+      "Attach [j.1095-8312.1984.tb01679.x.pdf](https://deepblue.lib.umich.edu/bitstream/handle/2027.42/75575/j.1095-8312.1984.tb01679.x.pdf), the Michigan Deep Blue journal scan, Biological Journal of the Linnean Society 22 (1984), pp. 243–287, including legible Table 10 and pp. 278–282. Alternatively use the [same journal edition](https://doi.org/10.1111/j.1095-8312.1984.tb01679.x)."
+    ]
   },
   {
-    "id": "source",
+    "id": "source_03",
     "phase": "02_evidence",
-    "title": "Critically read one source",
-    "task": "Inspect the named edition itself. Match uploaded filename to origin using the file, DOI, metadata or verified retrieval. Distinguish a source URL from where this copy came from. Record the inspected range, printed pages, theorem or figure, assumptions, result, limit, strongest objection and what it changes in sources.json and claims.json. Cite only verified material. Add useful reader-ready evidence and its alphabetical bibliography entry together. Avoid a paper-by-paper diary. If access fails, queue only a specific recovery or narrow the claim. Mark whether the passage concerns a biological observation, inference about a lineage, formal model, computational result or analogy. State what would be lost in transferring it to another setting.",
+    "title": "Critically read one source — L02 with L03–L04 — The Founding of a New Population of Darwin’s Finches",
+    "task": "Inspect the named edition itself. Match uploaded filename to origin using the file, DOI, metadata or verified retrieval. Distinguish a source URL from where this copy came from. Record the inspected range, printed pages, theorem or figure, assumptions, result, limit, strongest objection and what it changes in sources.json and claims.json. Cite only verified material. Add useful reader-ready evidence and its alphabetical bibliography entry together. Avoid a paper-by-paper diary. If access fails, queue only a specific recovery or narrow the claim. Mark whether the passage concerns a biological observation, inference about a lineage, formal model, computational result or analogy. State what would be lost in transferring it to another setting.\nSubject — L02 with L03–L04 — The Founding of a New Population of Darwin’s Finches. Read the corrected article as one record. Identify the target and effect of each notice separately in L03 and L04 before using any affected result. Date visits, departures, first breeding and recruitment. Can we identify all attempts, including losses, and a fixed-date local count per entrant excluding immigrants? Compare the authors’ proposed trigger with L01. Keep unresolved counts and the sex split out of the book.",
     "done": "a reviewer can find the support and tell exactly how far it reaches",
-    "repeat": "papers"
+    "attach": [
+      "Attach L02_Grant_Grant_1995.pdf from the [Oxford archive](https://academic.oup.com/evolut/article-abstract/49/2/229/6870138) or a library scan of Evolution 49(2), pp. 229–240 (1995), with all figures and tables.",
+      "Attach L03_erratum_1995.pdf from the [Oxford archive](https://academic.oup.com/evolut/article/49/6/1307/6870397) or a library scan of Evolution 49(6), p. 1307 (1995), entire correction page.",
+      "Attach L04_erratum_1996.pdf from the [Oxford archive](https://academic.oup.com/evolut/article/50/2/965/6870945) or a library scan of Evolution 50(2), p. 965 (1996), entire correction page."
+    ]
+  },
+  {
+    "id": "source_04",
+    "phase": "02_evidence",
+    "title": "Critically read one source — L05 — A population founded by a single pair of individuals: establishment, expansion, and evolution",
+    "task": "Inspect the named edition itself. Match uploaded filename to origin using the file, DOI, metadata or verified retrieval. Distinguish a source URL from where this copy came from. Record the inspected range, printed pages, theorem or figure, assumptions, result, limit, strongest objection and what it changes in sources.json and claims.json. Cite only verified material. Add useful reader-ready evidence and its alphabetical bibliography entry together. Avoid a paper-by-paper diary. If access fails, queue only a specific recovery or narrow the claim. Mark whether the passage concerns a biological observation, inference about a lineage, formal model, computational result or analogy. State what would be lost in transferring it to another setting.\nSubject — L05 — A population founded by a single pair of individuals: establishment, expansion, and evolution. Reconcile the pedigree and genetic assignments with the corrected L02 census. For the earliest shared interval, can living local descendants and surviving entrants be separated from independent arrivals? Check uncertain parentage, missing birds and losses. Explain how conditioning on later genetic contribution changes the denominator. Do not infer a sex breakdown or use only successful parents.",
+    "done": "a reviewer can find the support and tell exactly how far it reaches",
+    "attach": [
+      "Attach L05_Grant_Grant_Petren_2001.pdf from [Springer](https://link.springer.com/article/10.1023/A:1013363032724) or the same Genetica journal edition (2001), pp. 359–382 including pedigree and census tables."
+    ]
+  },
+  {
+    "id": "source_05",
+    "phase": "02_evidence",
+    "title": "Critically read one source — L06 — Ecological Consequences of an Exceptionally Strong El Niño Event on Darwin’s Finches",
+    "task": "Inspect the named edition itself. Match uploaded filename to origin using the file, DOI, metadata or verified retrieval. Distinguish a source URL from where this copy came from. Record the inspected range, printed pages, theorem or figure, assumptions, result, limit, strongest objection and what it changes in sources.json and claims.json. Cite only verified material. Add useful reader-ready evidence and its alphabetical bibliography entry together. Avoid a paper-by-paper diary. If access fails, queue only a specific recovery or narrow the claim. Mark whether the passage concerns a biological observation, inference about a lineage, formal model, computational result or analogy. State what would be lost in transferring it to another setting.\nSubject — L06 — Ecological Consequences of an Exceptionally Strong El Niño Event on Darwin’s Finches. Align the dates of rainfall, seed samples by size or species, caterpillars and resident counts with initial settlement and later broods. Which observations constrain Tribulus supply at onset? Could increased breeding food account for subsequent output even if the large crop fell? Identify species and units for each estimate.",
+    "done": "a reviewer can find the support and tell exactly how far it reaches",
+    "attach": [
+      "Attach L06_Gibbs_Grant_1987.pdf, [ESA/Wiley](https://doi.org/10.2307/1939865) or JSTOR journal scan, Ecology 68(6), pp. 1735–1746 including sampling dates and figures."
+    ]
+  },
+  {
+    "id": "source_06",
+    "phase": "02_evidence",
+    "title": "Critically read one source — L12 — 40 Years of Evolution: Darwin’s Finches on Daphne Major Island, New Edition — Chapter 6, A Potential Competitor Arrives on Daphne",
+    "task": "Inspect the named edition itself. Match uploaded filename to origin using the file, DOI, metadata or verified retrieval. Distinguish a source URL from where this copy came from. Record the inspected range, printed pages, theorem or figure, assumptions, result, limit, strongest objection and what it changes in sources.json and claims.json. Cite only verified material. Add useful reader-ready evidence and its alphabetical bibliography entry together. Avoid a paper-by-paper diary. If access fails, queue only a specific recovery or narrow the claim. Mark whether the passage concerns a biological observation, inference about a lineage, formal model, computational result or analogy. State what would be lost in transferring it to another setting.\nSubject — L12 — 40 Years of Evolution: Darwin’s Finches on Daphne Major Island, New Edition — Chapter 6, A Potential Competitor Arrives on Daphne. Does chapter 6 revise the proposed breeding cue in L01 or add dated observations on retention, food use or failed colonization that change the L02/L05 interpretation? Identify the basis of any revision. Distinguish reanalysis from retelling. Stop before the later selection on fortis.",
+    "done": "a reviewer can find the support and tell exactly how far it reaches",
+    "attach": [
+      "Attach L12_Grant_Grant_2024_ch06.pdf, [JSTOR chapter 6](https://doi.org/10.2307/jj.14996054.12), pp. 103–121 including captions, or scan those pages from Princeton’s 2024 New Edition, ISBN 9780691263229. Include the edition page and any endnotes keyed to chapter 6 if scanning."
+    ]
+  },
+  {
+    "id": "source_07",
+    "phase": "02_evidence",
+    "title": "Critically read one source — L13 — Evolution of Darwin’s finches and their beaks revealed by genome sequencing",
+    "task": "Inspect the named edition itself. Match uploaded filename to origin using the file, DOI, metadata or verified retrieval. Distinguish a source URL from where this copy came from. Record the inspected range, printed pages, theorem or figure, assumptions, result, limit, strongest objection and what it changes in sources.json and claims.json. Cite only verified material. Add useful reader-ready evidence and its alphabetical bibliography entry together. Avoid a paper-by-paper diary. If access fails, queue only a specific recovery or narrow the claim. Mark whether the passage concerns a biological observation, inference about a lineage, formal model, computational result or analogy. State what would be lost in transferring it to another setting.\nSubject — L13 — Evolution of Darwin’s finches and their beaks revealed by genome sequencing. Check Fig. 1a–b against the sampled populations, tree methods and evidence for gene flow. What supports shared ancestry within the radiation for fortis and magnirostris? Pair with the local feeding evidence. Avoid inferring direct descent, a Daphne pedigree or a diet date from topology.",
+    "done": "a reviewer can find the support and tell exactly how far it reaches",
+    "attach": [
+      "Attach finch2015.pdf, the [Nature journal edition](https://doi.org/10.1038/nature14181), 518 (2015), pp. 371–375 including readable Fig. 1 and legend. A [journal mirror](https://spider.art.coocan.jp/studycenter/pdffiles/finch2015.pdf) is listed in L13. Use a library copy if necessary."
+    ]
+  },
+  {
+    "id": "source_08",
+    "phase": "02_evidence",
+    "title": "Critically read one source — L16 — Resource spectrum engineering by specialist species can shift the specialist-generalist balance",
+    "task": "Inspect the named edition itself. Match uploaded filename to origin using the file, DOI, metadata or verified retrieval. Distinguish a source URL from where this copy came from. Record the inspected range, printed pages, theorem or figure, assumptions, result, limit, strongest objection and what it changes in sources.json and claims.json. Cite only verified material. Add useful reader-ready evidence and its alphabetical bibliography entry together. Avoid a paper-by-paper diary. If access fails, queue only a specific recovery or narrow the claim. Mark whether the passage concerns a biological observation, inference about a lineage, formal model, computational result or analogy. State what would be lost in transferring it to another setting.\nSubject — L16 — Resource spectrum engineering by specialist species can shift the specialist-generalist balance. Reconstruct Eq. 1 and the Fig. 4 comparison for the same extreme specialist. What changes in competitors, resource supply, total effort and opportunity to replicate? Can the generalist lose its advantage without a specialist gain? Check the conflicting color key or omit color claims. Identify the losses and transitions needed to convert a site probability to mean net change per founder over a common interval.",
+    "done": "a reviewer can find the support and tell exactly how far it reaches",
+    "attach": [
+      "No PDF is necessary. Retrieve [Springer HTML](https://link.springer.com/article/10.1007/s12080-019-00436-8), Theoretical Ecology 13 (2020), pp. 149–163. If unavailable, use L16_Mills_et_al_2020.pdf from the same publisher page, all pages including Eq. 1 and Fig. 4."
+    ]
+  },
+  {
+    "id": "source_09",
+    "phase": "02_evidence",
+    "title": "Critically read one source — L17 — Metabolic Trade-Offs Promote Diversity in a Model Ecosystem",
+    "task": "Inspect the named edition itself. Match uploaded filename to origin using the file, DOI, metadata or verified retrieval. Distinguish a source URL from where this copy came from. Record the inspected range, printed pages, theorem or figure, assumptions, result, limit, strongest objection and what it changes in sources.json and claims.json. Cite only verified material. Add useful reader-ready evidence and its alphabetical bibliography entry together. Avoid a paper-by-paper diary. If access fails, queue only a specific recovery or narrow the claim. Mark whether the passage concerns a biological observation, inference about a lineage, formal model, computational result or analogy. State what would be lost in transferring it to another setting.\nSubject — L17 — Metabolic Trade-Offs Promote Diversity in a Model Ecosystem. Verify typeset Eqs. (2)–(4). Under which assumptions does effort on one resource suffice for the sign of an obligate specialist’s instantaneous per-capita growth at fixed total budget? Include mortality, focal effort and denominator conditions. Distinguish our deduction from the reported result. What trajectory information would justify carrying that sign to the brief’s finite interval? Compare with L16 and separate capacity from requests.",
+    "done": "a reviewer can find the support and tell exactly how far it reaches",
+    "attach": [
+      "Attach [Metabolic_trade_offs_model_ecosystem.pdf](https://oar.princeton.edu/bitstream/88435/pr1sj19q6d/1/Metabolic_trade_offs_model_ecosystem.pdf), Princeton repository copy of Physical Review Letters 118 (2017), pp. 028103-1 through 028103-5, or the [APS journal PDF](https://doi.org/10.1103/PhysRevLett.118.028103). Include legible typeset equations."
+    ]
   },
   {
     "id": "evidence_map",
@@ -65,7 +117,7 @@
     "id": "example",
     "phase": "03_framework",
     "title": "Fix a running example and its visual vocabulary",
-    "task": "Choose one small example that exercises the central distinction. Work it exactly or document a verified case. Preserve a contrasting case where the intuition fails. Distinguish visible observations from hidden truth, layout from metric and quantities from illustrative marks. Record assumptions, variants, notation, reusable visual roles and diagram ownership in workflow/research/example.md. Add the project-specific conventions to the single style guide. Keep public explanations self-contained. Start by reconsidering the digital birds in the introduction. Keep them only if they illuminate the supported mechanism. Make it possible to trace what the programmer supplied and what the population changed. Keep natural histories distinct from invented examples.",
+    "task": "Choose one small example that exercises the central distinction. Work it exactly or document a verified case. Preserve a contrasting case where the intuition fails. Distinguish visible observations from hidden truth, layout from metric and quantities from illustrative marks. Record assumptions, variants, notation, reusable visual roles and diagram ownership in workflow/research/example.md. Add the project-specific conventions to the single style guide. Keep public explanations self-contained. Start by reconsidering the digital birds in the introduction. Keep them only if they illuminate the supported mechanism. Make it possible to trace what the programmer supplied and what the population changed. Keep natural histories distinct from invented examples. If comparing early growth, check that the common interval and rarity criterion do not exclude fast-growing replays or complete losses. Keep an uncertain sign unresolved.",
     "done": "later chapters can reuse the same facts, labels, units and visual assumptions without silent drift"
   },
   {

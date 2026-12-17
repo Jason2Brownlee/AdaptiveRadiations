@@ -1,16 +1,16 @@
 [
   {
     "id": "C01",
-    "claim": "If the introduced type increases on average in both copies, the replacement was unnecessary for that initial increase among the original residents.",
+    "claim": "If mean early change is positive in both copies, the replacement was unnecessary for positive mean growth at that starting state.",
     "kind": "conditional argument",
     "basis": "Spread here means positive mean early change in focal numbers per introduced individual. The original copy meets this criterion without the replacement.",
-    "limit": "Matched introductions and the same interval. A faster increase remains possible. Neither the actual reason for a delay nor long-term persistence follows.",
+    "limit": "Matched introductions, all attempts and one common early interval. A larger mean can accompany a smaller chance of increase. The comparison leaves other dates, the cause of any delay and persistence open.",
     "home": "content/docs/00-introduction.md#rewind",
     "status": "supported"
   },
   {
     "id": "C02",
-    "claim": "A shift toward small seeds could leave enough large seeds for a rare large-seed specialist to grow where it previously could not.",
+    "claim": "A shift toward small seeds could leave enough large seeds to move the rare specialist’s mean early change from zero or negative to positive.",
     "kind": "conjecture",
     "basis": "Compare the same rare type in matched copies with and without the shift. Check what it obtains and whether a fall in overall demand suffices at unchanged head count.",
     "limit": "Invented example. No observed outcome or inference about a particular radiation.",
@@ -33,6 +33,15 @@
     "basis": "Scope review 001, finding 1. With eight small and five large seeds, requests (4,4) and (6,2) total eight but leave one and three large seeds. One founder leaves zero or two focal birds respectively. Growth requires and follows from at most two large seeds requested. Requests (5,3) improve access without growth.",
     "limit": "Fixed supplies, residents first, known requests before feeding and stipulated threshold. No historical inference or universal requirement to track diets.",
     "home": "content/docs/00-introduction.md#radiation",
+    "status": "supported"
+  },
+  {
+    "id": "C05",
+    "claim": "A positive mean can coexist with frequent losses. An increase can be more likely in a setting with a negative mean.",
+    "kind": "exact example",
+    "basis": "Scope review 001, finding 2. With one founder, five equally likely final counts of 6, 0, 0, 0, 0 give (5 − 4)/5 = +0.2 and a 1/5 chance of increase. Counts of 2, 2, 0, 0, 0 give (2 − 3)/5 = −0.2 and a 2/5 chance.",
+    "limit": "Stipulated outcomes over the same short interval with even six birds rare. Neither distribution estimates a historical probability.",
+    "home": "content/docs/00-introduction.md#rewind",
     "status": "supported"
   }
 ]

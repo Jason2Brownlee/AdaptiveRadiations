@@ -18,13 +18,23 @@ How many could a newcomer have eaten while all those generalists were feeding?
 
 Go back to the first day and put a few large-seed specialists among the generalists. Suppose we replay those first few days many times and find that, on average, their numbers grow. What took so long in the original population? Perhaps we were waiting for a bird that could live on large seeds alone.
 
-Now suppose the newcomers decline in number at the beginning but increase when we introduce them much later. Did the small-seed specialists make the difference? There might simply be fewer birds to feed.
+Now suppose the average change is negative when we introduce the birds on day one and positive when we introduce them much later. Did the small-seed specialists make the difference? There might simply be fewer birds to feed.
 
 We can ask a sharper question. Make two copies of the original population. In one copy, replace some generalists with an equal number of small-seed specialists. Leave everything else alone, including the seeds on the ground and the daily supply of each size. Add the same few large-seed specialists to both copies.
 
-What do we mean by *spread*? Count the surviving newcomers and their living descendants that share the trait. Does that count increase on average over the same short interval while they are rare? Include the attempts that leave no survivors. A group can gain a larger share of a shrinking population even as it loses members.
+What do we mean by *spread*? A group can gain a larger share of a shrinking population even as it loses members. We want to know whether its numbers grow on average while it is rare.
 
-Suppose the newcomers increase in both copies, but faster in the one with small-seed specialists. The swap helped. Did it make spread possible? The newcomers could already spread among the generalists. For the stronger claim, we would need to see growth only in the copy where we made the swap.
+Replay the same short interval in each copy. Count the surviving founders and their living descendants that share the trait. Subtract the number of founders, then divide by that same number. We say the type spreads if this change per founder is positive on average across all replays, including those with no survivors.
+
+How often does the count increase? The mean alone can’t tell us.
+
+Start with one founder in a population where even six birds of its type would be rare. Suppose five equally likely replays end with 6, 0, 0, 0 and 0 birds of that type. One gain of five outweighs four losses of one. The mean change is +0.2 birds per founder even though most introductions fail.
+
+Now suppose the five equally likely replays end with 2, 2, 0, 0 and 0. Across the five replays we gain two birds and lose three. The mean change is −0.2 birds per founder, yet the chance of an increase has doubled from one in five to two in five.
+
+If the mean is positive in both copies, the newcomers can spread among the generalists even if the swap helps them grow faster. For the swap to have enabled spread here, the mean would have to be zero or negative without it and positive with it.
+
+Even with a zero or negative mean on day one, individual introductions may succeed. To ask whether the specialist needed the shift to spread later, we have to compare the same specialist with and without the shift under the conditions it faced then.
 
 Perhaps the replacements simply want less of everything. In our program, demand is how much food the birds request. Intake is how much they eat. If only five large seeds are available, birds that request six and birds that request nine can both eat five. What happens if we keep total demand fixed and shift some of it to small seeds?
 

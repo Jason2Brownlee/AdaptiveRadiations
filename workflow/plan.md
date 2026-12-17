@@ -1,10 +1,10 @@
 # Adaptive Radiations
 
-**[Next chat — Clarify what an increase on average tells us](next.md)** · [New idea](ad_hoc.md) · [Project guide](README.md)
+**[Next chat — Critically read one source — L01 — Finch Communities in a Climatically Fluctuating Environment](next.md)** · [New idea](ad_hoc.md) · [Project guide](README.md)
 
 In an adaptive radiation, what evidence would show that a change in resource use on one branch enabled a specialist on another to spread when rare?
 
-**5 finished** · 45 queued before further expansion · synthesis
+**9 finished** · 49 queued before further expansion · synthesis
 
 ## Route to publication
 
@@ -13,16 +13,17 @@ Frame the question → inspect evidence → build and test the argument → expl
 [Past tasks](history.md) · [Machine queue](plan.json) · [Open issues](status.md)
 
 
-### 01 Scope
-
-- [Clarify what an increase on average tells us](prompts/01_scope/follow_0004_02.md)
-- Review · [Recheck — Try to disprove the premise](prompts/01_scope/recheck_0004.md)
-
 ### 02 Evidence
 
-- [Find the decisive literature](prompts/02_evidence/search.md)
-- [Choose the smallest useful reading set](prompts/02_evidence/select.md)
-- [Critically read one source](prompts/02_evidence/source.md) (expands later)
+- [Critically read one source — L01 — Finch Communities in a Climatically Fluctuating Environment](prompts/02_evidence/source_01.md)
+- [Critically read one source — L08 — The classical case of character release: Darwin’s finches (Geospiza) on Isla Daphne Major, Galápagos](prompts/02_evidence/source_02.md)
+- [Critically read one source — L02 with L03–L04 — The Founding of a New Population of Darwin’s Finches](prompts/02_evidence/source_03.md)
+- [Critically read one source — L05 — A population founded by a single pair of individuals: establishment, expansion, and evolution](prompts/02_evidence/source_04.md)
+- [Critically read one source — L06 — Ecological Consequences of an Exceptionally Strong El Niño Event on Darwin’s Finches](prompts/02_evidence/source_05.md)
+- [Critically read one source — L12 — 40 Years of Evolution: Darwin’s Finches on Daphne Major Island, New Edition — Chapter 6, A Potential Competitor Arrives on Daphne](prompts/02_evidence/source_06.md)
+- [Critically read one source — L13 — Evolution of Darwin’s finches and their beaks revealed by genome sequencing](prompts/02_evidence/source_07.md)
+- [Critically read one source — L16 — Resource spectrum engineering by specialist species can shift the specialist-generalist balance](prompts/02_evidence/source_08.md)
+- [Critically read one source — L17 — Metabolic Trade-Offs Promote Diversity in a Model Ecosystem](prompts/02_evidence/source_09.md)
 - [Reconcile the evidence by question](prompts/02_evidence/evidence_map.md)
 - Review · [Challenge the evidence and project type](prompts/02_evidence/evidence_review.md)
 
