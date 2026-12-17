@@ -1,0 +1,47 @@
+{
+  "project": "AdaptiveRadiations",
+  "mode": "synthesis",
+  "question": "What can adaptive radiations teach us about how one specialist might open a niche for another in a digital population?",
+  "reader": "A programmer, computer scientist or engineer curious about open-ended evolution, including researchers in evolutionary computation. Assume familiarity with a loop and a population of candidate solutions. Introduce ecology and speciation from first principles.",
+  "decision": "Decide whether to model an interaction through which specialization changes the opportunities available to descendants, to use an existing way of maintaining diversity, or to abandon this particular analogy. Be able to name the first comparison that could change that choice.",
+  "success": "Trace a candidate mechanism from a documented radiation through its assumptions to an observable distinction in a small program, or show exactly where the translation fails. A useful negative answer explains what simpler account suffices, what the biological cases still teach us and what evidence would change the decision. A known mechanism with a clear limit is a success.",
+  "in_scope": [
+    "Give enough of the landscape of computational open-endedness to say why continued innovation is interesting and which part a finite example can address.",
+    "Use contrasting accounts of speciation and actual radiating lineages to ask how ecological opportunities arose, how descendants diverged and what the evidence can distinguish. Keep adaptive radiations central.",
+    "Compare exploiting an existing opportunity with changing the conditions under which another specialist can spread. Start with competition for shared resources under fixed external inputs.",
+    "Connect the biological account to an abstract process, a visual explanation and an implementable comparison if warranted. Prefer a small existing model or a hand trace where it answers the question.",
+    "Consider relevant prior work on digital evolution, niching, crowding, computational speciation, novelty and quality-diversity methods where it could change the reader’s choice."
+  ],
+  "out_of_scope": [
+    "An exhaustive survey of open-endedness, species concepts, modes of speciation, radiations or evolutionary algorithms.",
+    "Explaining all adaptive radiations by one mechanism, inferring biological speciation from behavioral groups, or treating two feeding strategies as a reconstruction of a natural lineage.",
+    "Taking an isolated split, a growing count of types or a finite run as proof of indefinite innovation.",
+    "Promising a new algorithm, a general theory, priority, a suite of experiments or an optimization benchmark. Defer application to hard search problems.",
+    "Adding mathematics or running simulations without identifying what ambiguity they would resolve."
+  ],
+  "competing_answers": [
+    "The first specialist changes access to a resource enough for a second to spread where it previously could not. Which feature of an adaptive radiation, if any, motivates that interaction?",
+    "The second specialist could already spread. Its late appearance reflects the supply of variants or the time needed to find an existing opportunity.",
+    "A change is real but a simpler cause such as lower population density explains it, or the ecological effect has no defensible connection to the radiation. The biological analogy may add no implementable rule."
+  ],
+  "preface_notes": [
+    "Jason completed a minor thesis for his master’s degree on niching genetic algorithms. He enjoyed the work and synthesized approaches to crowding in niching genetic algorithms.",
+    "He spent a long time reading books on population ecology and thinking about how to put those ideas into an algorithm. He felt he made little progress with that part of the project.",
+    "He encountered speciation and adaptive radiations while pursuing those interests. The prospect of studying rapid diversification has stayed with him.",
+    "He wants to see what an evolutionary idea would do in a running program. A clear synthesis of the biology and the computational possibilities would still be worth reading if the idea is already known or goes no further."
+  ],
+  "assumptions": [
+    "Research aim. Treat open-ended evolution as the motivation and adaptive radiations as the subject. The route through speciation is a question to examine.",
+    "First mechanism. Start with a possible release from competition for an existing resource. Replace it if a better supported mechanism from a radiation exposes a more useful distinction.",
+    "First observation. Ask whether the same introduced type can increase when rare in two resident populations. A precise criterion, time scale and treatment of chance remain open. Its origin, persistence and subsequent diversification are separate questions.",
+    "Form of the answer. Prefer a synthesis with diagrams and a small trace or pseudocode. Use runnable code if it resolves a live uncertainty. Leave a new method conditional on evidence."
+  ],
+  "example": {
+    "status": "Invented thought experiment, with no measured outcomes or claim about a natural population.",
+    "setup": "Digital birds initially eat both small and large seeds. The external supply of each size stays fixed. A small-seed specialist becomes common before a large-seed specialist appears.",
+    "question": "Could the second specialist have spread before the first evolved?",
+    "contrast": "Introduce the same rare large-seed specialist in the earlier and later populations. Ask what would change if we varied the share of small-seed specialists at a fixed initial bird count. Separate a change in opportunity from late arrival, drift and a change in total demand.",
+    "limit": "Both resource sizes were supplied by the programmer. A change in access would leave open the origin of new resources, the formation of species and the possibility of further innovation."
+  },
+  "chapters": []
+}

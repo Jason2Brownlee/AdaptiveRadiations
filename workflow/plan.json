@@ -1,0 +1,394 @@
+[
+  {
+    "id": "boundary",
+    "phase": "01_scope",
+    "title": "Challenge the scope of Adaptive Radiations",
+    "task": "Read the two landing pages and the introduction. Challenge the question in workflow/research/brief.json. Does the example of digital birds need an idea from adaptive radiation, or would ordinary competition explain everything of interest? Test three possibilities. The first specialist changes whether the second can spread when rare. The second could always spread but arrived late. A change in population size or another simpler cause accounts for the apparent effect. Replace these alternatives if a stronger one exposes the real issue. Specify the unit, what stays fixed, what the programmer supplies, what the reader could observe and what decision would change. Separate the origin of a trait, its spread, persistence, species formation and continued innovation. Keep adaptive radiations central even if the example has to go. Set a stopping rule, trim adjacent projects and reconcile the brief, live instructions and introduction with the resulting scope. Stay at the level of framing. Leave the literature search, model design and experiments for their scheduled tasks.",
+    "done": "one bounded question about adaptive radiations, a fair comparison, a useful negative answer and a stopping rule are clear enough to challenge, and the reader promise agrees with them",
+    "attach": [
+      "Nothing else is required. The working assumptions, author motivation and example are in the ZIP. Include a correction only if you have one."
+    ]
+  },
+  {
+    "id": "identity",
+    "phase": "01_scope",
+    "title": "Settle the title and repository identity",
+    "task": "Judge the working title against the actual question and likely outcome. Choose one concise title and descriptive subtitle. Explain only a meaningful trade-off. Fix the CamelCase project name independently of future subtitle edits. Establish a proposed GitHub URL and site base early, distinguishing a proposed location from a live link. Synchronize book.json, hugo.toml, project.md, the README and both landing pages. Capture any title decision that genuinely requires my input. Test “Adaptive Radiations” and “Where Does the Next Niche Come From?” against the bounded meaning of opportunity. Preserve AdaptiveRadiations unless there is a material reason to change it. Keep proposed URLs out of confirmed release fields.",
+    "done": "the title makes an honest promise and the identity is consistent across the working copy",
+    "attach": [
+      "If already decided, include your preferred title, GitHub owner, repository or site URL. Otherwise use the proposed defaults."
+    ]
+  },
+  {
+    "id": "scope_review",
+    "phase": "01_scope",
+    "title": "Try to disprove the premise",
+    "task": "Ignore earlier enthusiasm. Would a catalog, synthesis or replication answer the question without an extension? Identify the strongest existing explanation, a possible trivial answer and the smallest decisive check. An extension requires a precise difference and falsifier. Treat prior-art beliefs as search questions. Check the promise against the preface seed. Try removing the radiation and speciation language entirely. Would the remaining model answer the same question? Check whether the proposed scope confuses an opportunity specified by the programmer with one altered by the population, or a finite ecological change with sustained innovation.",
+    "done": "one primary mode, reader decision, fallback and boundary are defensible",
+    "gate": true
+  },
+  {
+    "id": "search",
+    "phase": "02_evidence",
+    "title": "Find the decisive literature",
+    "task": "Search using synonyms, cited and citing works, primary reports, strong alternatives and negative evidence. Start with the specific claims that could change the answer. Record actual queries, dates, search limits and excluded near-matches in workflow/research/search.md. Populate sources.json with stable IDs, edition and retrieval routes. Record discovery separately from inspection. If search is unavailable, use supplied leads and schedule a precise retrieval task for the gap. Follow the scoped question through computational open-endedness, speciation, biological radiations and ecological opportunity. Seek actual lineages, competing explanations, existing digital models and relevant diversity methods. Include books and subscription publications. Distinguish novelty detection from novelty search. Treat Why Greatness Cannot Be Planned as an author-suggested lead only if it bears on a live question.",
+    "done": "each major question has a defensible lead, an explicit gap or a reason to narrow",
+    "attach": [
+      "Known citations or links are optional. For any file you include, add its origin if it is not obvious."
+    ]
+  },
+  {
+    "id": "select",
+    "phase": "02_evidence",
+    "title": "Choose the smallest useful reading set",
+    "task": "Select the smallest set of primary studies, reviews and book sections needed to challenge the framing, establish the mechanism and compare alternatives. For each selected edition set report.papers with its ID and title, a precise question or result to inspect, and exact attachment instructions. Choose for relevance and strength. Include decisive books or papers behind paywalls. For equivalent accounts prefer an accessible edition. Request needed material in the corresponding source chat. If retrieval is unreliable, name the file, version, origin and pages needed. Skip reading only if a documented inspection or narrower claim makes it unnecessary.",
+    "done": "the queue contains one concrete review per needed edition and every omission has a defensible consequence"
+  },
+  {
+    "id": "source",
+    "phase": "02_evidence",
+    "title": "Critically read one source",
+    "task": "Inspect the named edition itself. Match uploaded filename to origin using the file, DOI, metadata or verified retrieval. Distinguish a source URL from where this copy came from. Record the inspected range, printed pages, theorem or figure, assumptions, result, limit, strongest objection and what it changes in sources.json and claims.json. Cite only verified material. Add useful reader-ready evidence and its alphabetical bibliography entry together. Avoid a paper-by-paper diary. If access fails, queue only a specific recovery or narrow the claim. Mark whether the passage concerns a biological observation, inference about a lineage, formal model, computational result or analogy. State what would be lost in transferring it to another setting.",
+    "done": "a reviewer can find the support and tell exactly how far it reaches",
+    "repeat": "papers"
+  },
+  {
+    "id": "evidence_map",
+    "phase": "02_evidence",
+    "title": "Reconcile the evidence by question",
+    "task": "Compare like with like. Reconcile terminology, access, outcome definitions, sample and version differences. Identify where sources disagree, where they answer different questions, and where a primary result supersedes a summary. Give each retained claim a canonical home. Write a thematic evidence account for readers where it clarifies the disagreement. Recover or narrow indispensable gaps. For each proposed link from a radiation to a program, distinguish the observation, explanation, necessary assumptions, transferable operation and strongest simpler account. Identify gaps explicitly.",
+    "done": "the claim ledger and public evidence account distinguish established results from inferences"
+  },
+  {
+    "id": "evidence_review",
+    "phase": "02_evidence",
+    "title": "Challenge the evidence and project type",
+    "task": "Read the whole book so far and the full evidence ledger. Stress the load-bearing quotations, locators, editions, counterevidence and omissions. Try the strongest rival account. Distinguish inherited inspection from fresh checking. Apply the mode test again now that the literature is known. A previously known result can be valuable in a synthesis. Reframe an unsupported novelty claim in place. Try to account for the example without invoking speciation. Check whether the evidence concerns access to an existing resource, formation of a new resource, or only the discovery of a supplied role.",
+    "done": "each central assertion has a defensible basis or a queued remedy, and the title still fits",
+    "gate": true
+  },
+  {
+    "id": "map",
+    "phase": "03_framework",
+    "title": "Map one argument onto the chapters",
+    "task": "Design the shortest dependency-ordered argument. Give each chapter one answerable question, reader payoff, canonical results and a stable numbered Markdown filename. Decide what belongs in supporting appendices. Record this in brief.chapters and report.chapters. Include enough detail in each focus to drive a fresh chat. Keep an existing introduction or a short real section in Hugo. Do not add empty chapters, invented answers or links to absent pages. Give the reader enough context on open-endedness to appreciate the question. Make room for the biology of a documented radiation and a concrete computational interpretation or a precise reason it fails. Let the argument determine the order and length.",
+    "done": "the map covers the full question and expands into one prompt per chapter for each pass"
+  },
+  {
+    "id": "example",
+    "phase": "03_framework",
+    "title": "Fix a running example and its visual vocabulary",
+    "task": "Choose one small example that exercises the central distinction. Work it exactly or document a verified case. Preserve a contrasting case where the intuition fails. Distinguish visible observations from hidden truth, layout from metric and quantities from illustrative marks. Record assumptions, variants, notation, reusable visual roles and diagram ownership in workflow/research/example.md. Add the project-specific conventions to the single style guide. Keep public explanations self-contained. Start by reconsidering the digital birds in the introduction. Keep them only if they illuminate the supported mechanism. Make it possible to trace what the programmer supplied and what the population changed. Keep natural histories distinct from invented examples.",
+    "done": "later chapters can reuse the same facts, labels, units and visual assumptions without silent drift"
+  },
+  {
+    "id": "core",
+    "phase": "03_framework",
+    "title": "Establish the chapter argument",
+    "task": "Build the technical core for this chapter directly in Hugo. State the question, definitions, assumptions, inference, exact control or case, boundary and consequence in readable prose. Check every dependency. For a catalog, make the inclusion and comparison logic auditable. For a synthesis, reconcile results and show why the answer follows. Put proof details or source analysis in the appropriate published appendix as needed. Update glossary, claims, citations and existing links. Avoid polishing unstable explanations.",
+    "done": "the argument stands up to a reader tracing it from assumptions to conclusion",
+    "repeat": "chapters"
+  },
+  {
+    "id": "adversary",
+    "phase": "03_framework",
+    "title": "Construct the strongest counterexample",
+    "task": "Choose the most consequential generalization across the manuscript. Try a minimal counterexample, a boundary input, or a competing explanation that matches all the evidence. Use the strongest feasible comparator under matched access and cost. Propagate any narrowing through the claims, example and affected pages. Try the same proposed outcome under late introduction, altered density or a fixed set of opportunities. State which version is a real rival to the surviving claim.",
+    "done": "the central claim survives a named challenge or has been narrowed to what survives"
+  },
+  {
+    "id": "compute",
+    "phase": "03_framework",
+    "title": "Decide whether computation would change the answer",
+    "task": "Name the uncertainty that code could resolve and the observation that would change the conclusion. Prefer an exact hand check where sufficient. Set report.experiment true only for a useful executable verification, replication or experiment. Otherwise record why and omit the experiment branch. Keep consequential numerical examples testable even without a full experimental chapter. Consider a small existing model before inventing one. Distinguish showing how an update works from testing whether an interaction changes an outcome. Preserve a readable trace or pseudocode when informative even if no study is justified.",
+    "done": "a bounded computation has a scientific purpose or the book can proceed without it"
+  },
+  {
+    "id": "protocol",
+    "phase": "04_computation",
+    "title": "Specify one reproducible study",
+    "task": "Specify the research question, prediction, independent oracle, strongest control, matched information, failure metrics, sample law, seeds, uncertainty, tolerance, stopping rule, resources and output schema before measurement. Separate verification, reproduction, sensitivity and exploration. Record the protocol under workflow/models and its scientific essentials in the book. If the specialist example survives, specify the resident states, external inputs, introduction rule, comparison at matched starting density and observable while rare. Keep persistence and further innovation separate.",
+    "done": "the protocol could be evaluated without choosing a favorable metric after the run",
+    "experiment": true
+  },
+  {
+    "id": "implement",
+    "phase": "04_computation",
+    "title": "Implement the reference computation",
+    "task": "Implement the defined protocol in workflow/models/src. Follow the model guide. Replace any fixture with the actual computation, configuration, independent tests and documentation. Run make test-model. Give the exact cost and command for any local run. Avoid executing the full study here.",
+    "done": "the executable matches the protocol and independent controls exercise boundary cases",
+    "experiment": true
+  },
+  {
+    "id": "protocol_review",
+    "phase": "04_computation",
+    "title": "Attack the protocol before execution",
+    "task": "Compare code, manuscript and protocol. Check leakage, target access, independence of controls, confounding, sampling, seeds, resource budgets, comparator strength, missing cases and what a discrepancy would mean. Inspect test output. Keep the next run bounded.",
+    "done": "the study could expose an error and the interpretation is specified",
+    "experiment": true,
+    "gate": true
+  },
+  {
+    "id": "execution",
+    "phase": "04_computation",
+    "title": "Produce the recorded run",
+    "task": "Run make record for the specified edition of the protocol if feasible and authorized here. If a matching recorded run is in the ZIP, verify its configuration and inventory instead. If local execution is necessary, give me that single command and schedule receipt of the run before interpretation. Never invent numbers. Keep prior evidence unchanged.",
+    "done": "the run files are present or a concrete return task is queued before interpretation",
+    "experiment": true,
+    "attach": [
+      "If you executed the study locally, use make zip after make record. Otherwise the ZIP alone is sufficient."
+    ]
+  },
+  {
+    "id": "results",
+    "phase": "04_computation",
+    "title": "Interpret the verified results",
+    "task": "Check make compare or inspect the supplied independent comparison. Reconcile predictions, counts, variation, failures, limits and discrepancies. Trace each reported value to the canonical summary, preserving raw output. Put explanatory results in the chapter and complete methods and numerical support in a published appendix. Correct or narrow dependent claims.",
+    "done": "the reader can distinguish verification from application evidence and reproduce the reported comparisons",
+    "experiment": true,
+    "attach": [
+      "The ZIP must contain the named recorded run, including configuration, raw output and summary. Include any platform-specific warning that affected the result."
+    ]
+  },
+  {
+    "id": "result_review",
+    "phase": "04_computation",
+    "title": "Reconcile the study with the argument",
+    "task": "Trace key results from raw data to interpretation, test a representative calculation independently and look for selective reporting. Check claims outside the study chapter. Identify conclusions that still hold if the empirical result is discarded.",
+    "done": "every retained numerical conclusion has a basis and a stated boundary",
+    "experiment": true,
+    "gate": true
+  },
+  {
+    "id": "integrate",
+    "phase": "05_stability",
+    "title": "Reconcile the entire technical argument",
+    "task": "Read all current pages and research records. Reconcile definitions, case membership, units, assumptions, notation, causal claims, edge cases and experimental surprises. Resolve duplication by giving each result one canonical home. Keep a disposition map in workflow/research/argument.md for any result moved, narrowed or discarded. Publish surviving proof and methods support in the book itself. Trace the path from the biological cases to the reader’s choice of model. Check that each use of “niche,” “species” and “open-ended” carries the same qualifications as its source or definition.",
+    "done": "the chapter sequence answers the question without depending on the research notes"
+  },
+  {
+    "id": "foundation_review",
+    "phase": "05_stability",
+    "title": "Test the framework from first principles",
+    "task": "Reconstruct the whole answer independently. Attack the most fragile inference, repeat a decisive calculation, test a counterexample and check alternatives. For descriptive work, try to find a missing class or ambiguous classification. Check all chapters against the ledger and code. Queue corrections and another focused check until the remaining limitations can be stated honestly.",
+    "done": "the logic is stable enough for a reader-facing explanatory pass",
+    "gate": true
+  },
+  {
+    "id": "author_framework",
+    "phase": "05_stability",
+    "title": "Reconcile my reading of the argument",
+    "task": "Use my end-to-end notes as hypotheses. Check them against the manuscript and evidence. Address small issues together. Queue substantial changes separately and revisit the stability review only for affected claims. If I have no notes, check the transition that carries the largest inferential burden.",
+    "done": "my concerns have recorded dispositions and unresolved material issues precede the explanatory pass",
+    "attach": [
+      "Read the current book end to end. Paste any notes in your own words or attach a notes file. No formal review form is needed."
+    ]
+  },
+  {
+    "id": "teach",
+    "phase": "06_explanation",
+    "title": "Explain this chapter to an engineer",
+    "task": "Read the complete argument and rewrite this chapter for the specified reader. Begin with a problem, show the mechanism on the shared example, explain what the result changes and compare a credible alternative. Translate necessary equations and preserve assumptions, limits and counterexamples locally. Move long proofs, theorem chains and technical detail to precise linked appendix homes. Reconcile links and record displaced material. Where it helps, let the reader follow an organism or a program through one change and see what options other individuals face afterward.",
+    "done": "the mechanism, useful conditions and failure case are understandable without following a proof",
+    "repeat": "chapters"
+  },
+  {
+    "id": "visual",
+    "phase": "06_explanation",
+    "title": "Make the hardest idea visible",
+    "task": "Find this chapter’s hardest abstraction. Show the relationship, information boundary, change or misleading intuition using a reusable diagram, a trace, a table or a plot. Prefer a new editable SVG where it materially reduces reader effort. Render and inspect it at actual scale if possible. Reuse an existing figure if it teaches the point. Add an explicit lead-in, linked number, alt text, informative caption and interpretation. Keep measured figures reproducible. Keep ancestry, resource use and modeled interactions visually distinct. Use the roles in workflow/style.md. Mark what is observed, inferred or stipulated.",
+    "done": "the reader can point to the visual evidence for the distinction and understand its limits",
+    "repeat": "chapters"
+  },
+  {
+    "id": "author_chapter",
+    "phase": "06_explanation",
+    "title": "Work through my chapter notes",
+    "task": "Treat my notes as a reader report. For this chapter address confusing jumps and unearned implications, resolve the smallest local edits and record disputed points. If no notes are supplied, walk through the example as a first-time engineer. Schedule a separate task for a substantial new line of investigation.",
+    "done": "the chapter can be read from its motivating question through its practical consequence",
+    "repeat": "chapters",
+    "attach": [
+      "Read this chapter and paste any reactions or a marked passage. Only that chapter and its linked explanation need your attention."
+    ]
+  },
+  {
+    "id": "transfer",
+    "phase": "06_explanation",
+    "title": "Show how to make the engineering choice",
+    "task": "Follow a realistic decision from requirements to a candidate mechanism, alternative, cost of use, failure condition and first discriminating test. For a catalog, show the reader how to use the comparison to choose a case. Clearly distinguish a documented application from an illustrative opportunity. Use the canonical final technical chapter or a natural existing home. Ask what the programmer would implement, omit or compare first. Include the option that an existing diversity method or no additional mechanism suffices for the stated aim.",
+    "done": "a reader can decide what is worth trying and what evidence might reverse that decision"
+  },
+  {
+    "id": "reader_review",
+    "phase": "06_explanation",
+    "title": "Read as a skeptical engineer",
+    "task": "Read the complete manuscript, including the appendices and entry pages. Identify the first place a competent engineer loses the thread, misleading analogies, missing diagrams, unmotivated symbols, excessive proof burden and any qualifications lost in simplification. Check preservation against the argument map, captions and evidence. Give concrete reader tests.",
+    "done": "the main path teaches the answer and every supporting result remains verifiable",
+    "gate": true
+  },
+  {
+    "id": "plain",
+    "phase": "07_plain_language",
+    "title": "Write the short route through this chapter",
+    "task": "Give the chapter an italic opening question followed immediately by one plain paragraph that previews the actual answer and its key condition. Finish with exactly “## What this means in practice {#practical-meaning}”. Explain what the reader can now decide, where it breaks and what to try. Use no notation in this short route. Add a brief grounding passage only at a real conceptual jump.",
+    "done": "the opening and ending read alone as a useful, accurate explanation",
+    "repeat": "chapters"
+  },
+  {
+    "id": "summary",
+    "phase": "07_plain_language",
+    "title": "Write What We Know",
+    "task": "Write content/docs/00-summary.md as an unnumbered answer before the introduction. Lead with the question and a direct answer. Organize findings by what the reader can do or infer. Pair promising opportunities with decisive limitations and ordinary Markdown links to their canonical explanations. Avoid notation and a chapter-by-chapter recap. Explain which part of the question about continued innovation the evidence actually reaches.",
+    "done": "a reader can explain the answer and its most important condition without the derivations"
+  },
+  {
+    "id": "preface",
+    "phase": "07_plain_language",
+    "title": "Write the personal preface",
+    "task": "Use only the author’s recorded motivation and supplied details to write content/docs/00-preface.md. Recover the puzzle that made it hard to let go of the subject. Keep the personal voice grounded. If no anecdote is verified, use a candid question-led opening. Keep project mechanics out. Use preface_notes in workflow/research/brief.json. Keep the minor thesis on crowding in niching genetic algorithms distinct from the ecological idea that Jason still wanted to explore.",
+    "done": "the reader understands why this question deserves a book without invented biography",
+    "attach": [
+      "Optional personal recollection or correction. The original motivation is already in the ZIP."
+    ]
+  },
+  {
+    "id": "closing",
+    "phase": "07_plain_language",
+    "title": "Write A Final Word",
+    "task": "Create content/docs/90-conclusion.md immediately after the last numbered chapter. Return to the preface’s puzzle in an appropriately personal voice. Explain what remains interesting, which alternatives win under which conditions, what an engineer should try first and what confidence is justified. Keep it free of notation, unsupported claims and new results. Return to the question of where the next niche comes from. State what, if anything, the reader can now put into a program and where the analogy ends.",
+    "done": "the closing answer stands on its own and pays off the original motivation"
+  },
+  {
+    "id": "introduction",
+    "phase": "07_plain_language",
+    "title": "Build the reading guide",
+    "task": "Rewrite the introduction as an invitation to the problem and a usable guide. Link the short route through What We Know, the chapter openings and practical endings, and A Final Word. Show a full reading route and precise paths to technical support. Keep the synopsis separate. Revisit the opening puzzle about whether the second specialist could have spread earlier. Retain it only if it leads to the established argument.",
+    "done": "a reader can choose a path and follow it without guessing where material lives"
+  },
+  {
+    "id": "short_review",
+    "phase": "07_plain_language",
+    "title": "Read only the short path, then verify it",
+    "task": "First read only the summary, each opening and practical ending in order, then the final word. Write down the answer this route implies. Only then compare with the full manuscript, proofs, evidence and results. Look for overclaims, contradictions and missing conditions. Check that this route still conveys why the idea is interesting. Check whether the reader can distinguish a second opportunity from continued innovation without reading the technical sections.",
+    "done": "the short and full paths make the same qualified promise",
+    "gate": true
+  },
+  {
+    "id": "author_book",
+    "phase": "08_editorial",
+    "title": "Resolve my end-to-end reading notes",
+    "task": "Assess each note against the finished argument. Incorporate straightforward changes. Give each consequential disagreement a reason and each new investigation its own bounded task. Recheck the short path for affected claims and preserve useful author phrasing.",
+    "done": "each concern has a disposition and the book is ready for a final editorial audit",
+    "attach": [
+      "Read the whole book. Paste or attach your notes, even if rough. If there are none, say so and use the ZIP alone."
+    ]
+  },
+  {
+    "id": "references",
+    "phase": "08_editorial",
+    "title": "Audit citations and supporting material",
+    "task": "Reconcile claims, inline author–year citations, inspected editions, exact locators, the alphabetical bibliography, glossary and thematic evidence appendix. Preserve visible URLs and DOI links for print. Verify disputed material against supplied or retrieved originals. Flag unavailable material and narrow unsupported assertions. Keep the public book independent of the ledger.",
+    "done": "each citation has one matching entry and every consequence-changing qualification is visible",
+    "attach": [
+      "Only attach a disputed source if named in the current open issues. Include the edition or file origin unless already recorded."
+    ]
+  },
+  {
+    "id": "continuity",
+    "phase": "08_editorial",
+    "title": "Copyedit and verify navigation",
+    "task": "Read in order and remove duplicate motivation, unexplained terms, weak transitions and project history. Audit chapter and appendix weights, numbered sections, figures, tables, captions, filenames, notes, return links, internal destinations and chapter titles. Run make check and inspect the assembled Markdown. Preserve scientific meaning.",
+    "done": "the whole manuscript reads continuously and every navigational reference has the right destination"
+  },
+  {
+    "id": "title_review",
+    "phase": "08_editorial",
+    "title": "Retest the title against the finished answer",
+    "task": "Read the finished book as someone deciding whether to buy it. Does the early title and subtitle describe the real contribution and audience? Retain them by default. If they materially overpromise, queue a precise correction across public pages and metadata without changing the project slug. Check whether any reference to the next niche implies more than the evidence supports about access, origin or recurrence.",
+    "done": "the reader promise survives comparison with the actual results",
+    "gate": true
+  },
+  {
+    "id": "public",
+    "phase": "08_editorial",
+    "title": "Finish the three public entry points",
+    "task": "Write an inviting repository README, a digital title page and a distinct Kindle-style synopsis. Keep the active-draft notice on README and home until release. Link only existing destinations. Ensure the repository still has a short route to the workflow dashboard, code, results and figures. Write for a prospective reader rather than the author. Keep {{< chapter-toc >}} exactly once in content/_index.md. Let the layout provide the page titles. Use the confirmed scope of adaptive radiation and the surviving computational question. Label any illustrative digital population clearly.",
+    "done": "each entry page serves its own purpose and gives a clear first action",
+    "with_layouts": true
+  },
+  {
+    "id": "final_review",
+    "phase": "08_editorial",
+    "title": "Red-team the complete manuscript",
+    "task": "Read every page, ledger, material source assessment, result and figure as an independent reviewer. Reconstruct the answer before consulting old verdicts. Find the strongest scientific and editorial objections. Check that essential reasoning and limitations survived relocation, that reproducibility works and that publication would not mislead a reader. Separate real defects from preferences.",
+    "done": "remaining limits are honestly disclosed, and corrections take priority over publication",
+    "gate": true
+  },
+  {
+    "id": "metadata",
+    "phase": "09_publication",
+    "title": "Set the edition metadata",
+    "task": "Confirm exact title, subtitle, author, ISO date, rights wording, identifier, website, repository, release version and optional cover. Use workflow/publication/book.json as the edition record. Reconcile front matter, byline, copyright, author biography, citations, URLs, Hugo and both landings. Use a confirmed stable website as identifier if appropriate. Never invent a date, DOI, ISBN, permission or biography. Keep ready false for missing items and queue only the necessary decision.",
+    "done": "the edition is internally consistent and ready is true only with confirmed values",
+    "attach": [
+      "Confirm the publication date, rights wording, release tag and any changed byline or URLs. A short note is enough.",
+      "Optional cover JPEG or PNG, confirmed identifiers and approved author bio if absent."
+    ]
+  },
+  {
+    "id": "ebook",
+    "phase": "09_publication",
+    "title": "Proof the reflowable EPUB",
+    "task": "Build make epub and run make epubcheck when available. Inspect the package and reading order, linked navigation, cover or title treatment, notes and return links, bibliography, equations, image scaling and tables. Inspect representative pages on an available reader. Correct format-specific defects at their source. If tools are missing, request the exact local build and diagnostics as a separate follow-up.",
+    "done": "the EPUB has been built and checked, with untested reader behavior explicitly recorded",
+    "attach": [
+      "If the build is local, attach build/ebook.epub and any actionable validator or device notes. Otherwise no extra file."
+    ]
+  },
+  {
+    "id": "pdf",
+    "phase": "09_publication",
+    "title": "Proof the linked PDF",
+    "task": "Run make pdf. Check title and copyright, contents, reading order, headings, running heads, footnotes, printed URLs, internal links, table breaks, glyphs, math, vector labels, grayscale and margins on the rendered pages. Resolve warnings in source. If a print interior is wanted, queue a separate make paperback proof. Recheck EPUB only where the shared source changed.",
+    "done": "a readable 6 × 9 linked PDF has been inspected and residual print risks recorded",
+    "attach": [
+      "If the build is local, attach build/manuscript.pdf and relevant typesetting warnings. Mention whether a separate print interior is wanted."
+    ]
+  },
+  {
+    "id": "package",
+    "phase": "09_publication",
+    "title": "Prepare the release files and download links",
+    "task": "Use make downloads to stage the two final reader files. Link the actual artifacts from the README and Hugo home. Replace draft notices with confirmed edition and citation details. Leave an optional print interior out of the reader downloads. Do not publish anything externally. If building locally, keep the generated files in my working copy and include them in make zip.",
+    "done": "both downloads exist at the linked paths and the public pages identify the correct edition",
+    "attach": [
+      "If built on your machine, run make downloads before make zip. Both editions then travel inside the project ZIP."
+    ]
+  },
+  {
+    "id": "release_review",
+    "phase": "09_publication",
+    "title": "Verify the proposed release independently",
+    "task": "Inspect the final source snapshot, rendered book, linked downloads, release metadata, EPUB and PDF as a matched set. Check for stale links, missing assets, unintended private materials, placeholders, unreviewed changes and contradictory qualifiers. Distinguish checked files from services or readers not tested. Queue fixes and fresh proofs as necessary.",
+    "done": "the exact files are ready for the author to publish",
+    "gate": true,
+    "with_layouts": true
+  },
+  {
+    "id": "release",
+    "phase": "09_publication",
+    "title": "Prepare the edition commit and tag",
+    "task": "Return the exact local repository commands from workflow/publication/README.md, populated with the confirmed version and branch if known. Explain how to inspect the staged file list, commit, tag, push the branch and push only this tag. Include the update ZIP in the handoff before the author commits. Never claim a remote action from a ZIP. Never push, publish or replace a tag without a direct instruction authorizing that action.",
+    "done": "the author has the release procedure and the next prompt requests actual publication evidence"
+  },
+  {
+    "id": "verify_release",
+    "phase": "09_publication",
+    "title": "Verify the published edition",
+    "task": "Verify the live edition, tag target, download URLs, file hashes and correct version against the supplied evidence or accessible public pages. Record the exact released commit and residual limitations. If publication is incomplete, queue the smallest remaining check. Later administrative receipts may follow the edition commit. Never move the tag to include them.",
+    "done": "the evidence supports a published edition or a specific follow-up remains queued",
+    "attach": [
+      "Supply the live book URL and tag or commit link, or paste the local and remote verification output from the release procedure. Include deployment errors if any."
+    ]
+  }
+]

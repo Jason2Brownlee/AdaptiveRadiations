@@ -1,0 +1,8 @@
+Adaptive Radiations
+
+The author’s motivation is recorded in preface_notes in research/brief.json.
+The current question, scope and assumptions live in that brief and project.md.
+The original loose notes remain outside the repository.
+
+For a correction, describe the idea or recollection in your own words.
+Mention the passage it changes and anything that should remain private.
