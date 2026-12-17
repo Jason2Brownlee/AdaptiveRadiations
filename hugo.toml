@@ -1,3 +1,4 @@
+# Proposed site base for local builds. The public address is unconfirmed.
 baseURL = 'https://jasonbrownlee.me/AdaptiveRadiations/'
 title = 'Adaptive Radiations'
 locale = 'en-US'
@@ -17,4 +18,5 @@ disableKinds = ['taxonomy', 'term', 'RSS']
   endLevel = 3
 
 [params]
+  subtitle = 'Could a Rare Specialist Have Spread Without a Competitor’s Diet Shift?'
   BookSection = 'docs'

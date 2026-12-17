@@ -54,3 +54,52 @@ Narrowed the book to one proposed change in opportunity within an adaptive radia
 - README.md
 - content/_index.md
 - content/docs/_index.md
+
+## 3. [Settle the title and repository identity](prompts/01_scope/identity.md)
+
+Kept Adaptive Radiations and chose “Could a Rare Specialist Have Spread Without a Competitor’s Diet Shift?” The question concerns access to food already present and allows the evidence to fall short of an answer.
+
+**Decisions**
+
+- Keep the plural title for the biological subject. The subtitle narrows the promise to one comparison. “Where Does the Next Niche Come From?” invites a claim about origins or repeated innovation that even a positive result would leave open.
+- Keep AdaptiveRadiations as the directory and repository name independently of the subtitle. Retain the proposed GitHub remote and Hugo base in the project guide. Leave both edition URLs blank and ready false. No title decision requires author input.
+- Use diet to make the comparison concrete. The later title review will check that wording against the best case, including the possibility that a different resource matters.
+
+**Checks**
+
+- Confirmed identity in the prompt, queue and status. Ran make begin before edits. Read both landing pages, README, introduction, brief and claim record. Checked the subtitle against growth in both populations, growth only after the shift and an unresolved comparison.
+- Ran the manuscript validator and make manuscript. Compared title, subtitle and author across the guide, public pages, Hugo and edition records as applicable. Checked assembled draft metadata, the proposed addresses, blank release fields, contents shortcode and math delimiters.
+- Checked source files only for Hugo. The review ZIP omits layouts by design. Neither proposed address was verified or published.
+
+**Open**
+
+- Evidence — Which documented radiation, if any, constrains the specialist’s prospects without the shift? Distinguish a missing comparison from evidence that a simpler account suffices.
+- Framework — Keep the birds only if they clarify the evidence. If an explicit comparison survives, specify rarity, the common early interval, comparable resource quantities and uncertainty before interpreting growth.
+- Publication — Confirm the proposed GitHub and site addresses before entering release metadata or offering public links.
+
+**Manual**
+
+- README.md
+- content/_index.md
+- content/docs/_index.md
+
+## 4. [Try to disprove the premise](prompts/01_scope/scope_review.md)
+
+[Scope review](research/reviews/001_scope.md) — Repair the prediction claim. Equal total demand can conceal opposite outcomes, yet one measure of access can suffice. Positive mean growth can accompany more frequent failure.
+
+**Decisions**
+
+- Retain a synthesis of one historical transition. Ordinary competition may suffice. If the comparison is missing, identify the observation needed to resolve it. No extension or replication is warranted at this stage.
+- Keep mean early change per founder as a local expectation. Distinguish it from the probability of an increase and from persistence.
+
+**Checks**
+
+- Confirmed scope_review in the supplied prompt, queue and status. Ran make begin before edits and make check. Read the complete current manuscript, entry pages, brief, recorded preface material and claims C01–C03.
+- Checked four exact food allocations and two founder distributions by arithmetic. Removed ancestry from the update and tested the dependence on historical contact. No empirical study, literature search or simulation was performed.
+
+**Open**
+
+- Scope — Correct the prediction claim and clarify mean growth. Recheck both findings in research/reviews/001_scope.md before search.
+- Evidence — Which documented radiation, if any, constrains the specialist’s prospects without the shift? Distinguish a missing comparison from evidence that a simpler account suffices.
+- Framework — Keep the birds only if they clarify the evidence. If an explicit comparison survives, specify rarity, the common early interval, comparable resource quantities and uncertainty before interpreting growth.
+- Publication — Confirm the proposed GitHub and site addresses before entering release metadata or offering public links.

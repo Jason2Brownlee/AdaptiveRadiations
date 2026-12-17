@@ -1,13 +1,13 @@
 ---
 title: "Adaptive Radiations"
-description: "Where Does the Next Niche Come From? A book by Jason Brownlee about adaptive radiation and open-ended evolution in computer programs."
+description: "Jason Brownlee asks what evidence could show that a change in diet on one branch of an adaptive radiation enabled a rare specialist on another to spread."
 ---
 
-*Where Does the Next Niche Come From?*
+*Could a Rare Specialist Have Spread Without a Competitor’s Diet Shift?*
 
 **Jason Brownlee**
 
-Could a change in diet on one branch of a family tree make it possible for a rare specialist on another to spread?
+In your simulation, large seeds have been on the ground since the first day. How many did the other birds leave for a newcomer?
 
 A book about adaptive radiations for programmers interested in open-ended evolution.
 

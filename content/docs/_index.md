@@ -1,9 +1,9 @@
 ---
 title: "Adaptive Radiations"
-description: "Could a digital population change which ways of making a living are possible for its descendants?"
+description: "To predict whether a rare specialist will spread, can we count competitors and measure total demand, or do we need to know how much of each food they eat?"
 ---
 
-*Where Does the Next Niche Come From?*
+*Could a Rare Specialist Have Spread Without a Competitor’s Diet Shift?*
 
 **Jason Brownlee**
 

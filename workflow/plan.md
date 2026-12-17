@@ -1,10 +1,10 @@
 # Adaptive Radiations
 
-**[Next chat — Settle the title and repository identity](next.md)** · [New idea](ad_hoc.md) · [Project guide](README.md)
+**[Next chat — Identify what the programmer needs to predict growth](next.md)** · [New idea](ad_hoc.md) · [Project guide](README.md)
 
 In an adaptive radiation, what evidence would show that a change in resource use on one branch enabled a specialist on another to spread when rare?
 
-**2 finished** · 45 queued before further expansion · synthesis
+**4 finished** · 46 queued before further expansion · synthesis
 
 ## Route to publication
 
@@ -15,8 +15,9 @@ Frame the question → inspect evidence → build and test the argument → expl
 
 ### 01 Scope
 
-- [Settle the title and repository identity](prompts/01_scope/identity.md)
-- Review · [Try to disprove the premise](prompts/01_scope/scope_review.md)
+- [Identify what the programmer needs to predict growth](prompts/01_scope/follow_0004_01.md)
+- [Clarify what an increase on average tells us](prompts/01_scope/follow_0004_02.md)
+- Review · [Recheck — Try to disprove the premise](prompts/01_scope/recheck_0004.md)
 
 ### 02 Evidence
 

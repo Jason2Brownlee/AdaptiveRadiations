@@ -1,6 +1,6 @@
 # Adaptive Radiations
 
-*Where Does the Next Niche Come From?* · Jason Brownlee
+*Could a Rare Specialist Have Spread Without a Competitor’s Diet Shift?* · Jason Brownlee
 
 [Research brief](research/brief.json) · [Introduction](../content/docs/00-introduction.md) · [Next task](next.md) · [Working agreement](instructions.md)
 
@@ -42,4 +42,6 @@ Continued innovation motivates the book. Leave the origin of the trait, persiste
 
 ## Working identity
 
-The local directory and proposed repository name are `AdaptiveRadiations`. The proposed remote is `https://github.com/Jason2Brownlee/AdaptiveRadiations`. Hugo uses the proposed base `https://jasonbrownlee.me/AdaptiveRadiations/`. Both locations are unverified. Keep release URLs and other unconfirmed edition fields blank in [book.json](publication/book.json) until confirmed. Nothing in this project authorizes publication.
+The title names the biological setting. The subtitle asks about one change in access to food already present. A specialist that grew in both populations could spread without the shift, even if it grew faster afterward. If the history cannot settle that comparison, identify the missing evidence. Revisit the diet wording if the strongest case involves another resource.
+
+Keep `AdaptiveRadiations` as the local directory and repository name across subtitle changes. The proposed remote is `https://github.com/Jason2Brownlee/AdaptiveRadiations`. Hugo uses the proposed base `https://jasonbrownlee.me/AdaptiveRadiations/`. Both locations are unverified. Keep release URLs and other unconfirmed edition fields blank in [book.json](publication/book.json) until confirmed. Nothing in this project authorizes publication.

@@ -1,6 +1,6 @@
 # Adaptive Radiations
 
-*Where Does the Next Niche Come From?*
+*Could a Rare Specialist Have Spread Without a Competitor’s Diet Shift?*
 
 **Jason Brownlee** · [Read the introduction](content/docs/00-introduction.md) · [Synopsis](content/docs/_index.md)
 

@@ -1,19 +1,23 @@
 [
   {
-    "id": "identity",
+    "title": "Identify what the programmer needs to predict growth",
+    "task": "Address finding 1 in workflow/research/reviews/001_scope.md. Narrow the inference in content/docs/00-introduction.md under Where the biology comes in and reconcile the synopsis and brief where needed. State the prediction time, distinguish demand from realized intake and allow the simplest sufficient access measure. Test the four allocations in the review. Keep historical attribution separate. Leave the mean-growth clarification for its own task.",
+    "done": "the matched pair rules out count plus total for that prediction while a single timely measure remains admissible and a change in access alone need not reverse growth",
     "phase": "01_scope",
-    "title": "Settle the title and repository identity",
-    "task": "Judge the working title against the actual question and likely outcome. Choose one concise title and descriptive subtitle. Explain only a meaningful trade-off. Fix the CamelCase project name independently of future subtitle edits. Establish a proposed GitHub URL and site base early, distinguishing a proposed location from a live link. Synchronize book.json, hugo.toml, project.md, the README and both landing pages. Capture any title decision that genuinely requires my input. Test “Adaptive Radiations” and “Where Does the Next Niche Come From?” against the bounded meaning of opportunity. Preserve AdaptiveRadiations unless there is a material reason to change it. Keep proposed URLs out of confirmed release fields.",
-    "done": "the title makes an honest promise and the identity is consistent across the working copy",
-    "attach": [
-      "If already decided, include your preferred title, GitHub owner, repository or site URL. Otherwise use the proposed defaults."
-    ]
+    "id": "follow_0004_01"
   },
   {
-    "id": "scope_review",
+    "title": "Clarify what an increase on average tells us",
+    "task": "Address finding 2 in workflow/research/reviews/001_scope.md. Clarify the meaning of spread beside its definition in content/docs/00-introduction.md. Test the two founder distributions against the wording and check the interpretation of C01 and the brief. Keep day-one conclusions local. Leave exact protocol choices for later.",
+    "done": "the reader can distinguish mean change from the chance of increase in both examples and cannot infer historical impossibility from a nonpositive early mean",
     "phase": "01_scope",
-    "title": "Try to disprove the premise",
-    "task": "Ignore earlier enthusiasm. Would a catalog, synthesis or replication answer the question without an extension? Identify the strongest existing explanation, a possible trivial answer and the smallest decisive check. An extension requires a precise difference and falsifier. Treat prior-art beliefs as search questions. Check the promise against the preface seed. Try removing the radiation and speciation language entirely. Would the remaining model answer the same question? Check whether the proposed scope confuses an opportunity specified by the programmer with one altered by the population, or a finite ecological change with sustained innovation. Try to explain an increase at equal head count by a fall in total demand. Would the book still teach us something about one radiation if ordinary competition sufficed? Challenge the use of mean early change in focal numbers as the limited meaning of spread.",
+    "id": "follow_0004_02"
+  },
+  {
+    "id": "recheck_0004",
+    "phase": "01_scope",
+    "title": "Recheck — Try to disprove the premise",
+    "task": "Verify the previous findings against the corrected files. Ignore earlier enthusiasm. Would a catalog, synthesis or replication answer the question without an extension? Identify the strongest existing explanation, a possible trivial answer and the smallest decisive check. An extension requires a precise difference and falsifier. Treat prior-art beliefs as search questions. Check the promise against the preface seed. Try removing the radiation and speciation language entirely. Would the remaining model answer the same question? Check whether the proposed scope confuses an opportunity specified by the programmer with one altered by the population, or a finite ecological change with sustained innovation. Try to explain an increase at equal head count by a fall in total demand. Would the book still teach us something about one radiation if ordinary competition sufficed? Challenge the use of mean early change in focal numbers as the limited meaning of spread.",
     "done": "one primary mode, reader decision, fallback and boundary are defensible",
     "gate": true
   },
@@ -294,7 +298,7 @@
     "id": "title_review",
     "phase": "08_editorial",
     "title": "Retest the title against the finished answer",
-    "task": "Read the finished book as someone deciding whether to buy it. Does the early title and subtitle describe the real contribution and audience? Retain them by default. If they materially overpromise, queue a precise correction across public pages and metadata without changing the project slug. Check whether any reference to the next niche implies more than the evidence supports about access, origin or recurrence.",
+    "task": "Read the finished book as someone deciding whether to buy it. Does the early title and subtitle describe the real contribution and audience? Retain them by default. If they materially overpromise, queue a precise correction across public pages and metadata without changing the project slug. Check that the evidence concerns a competitor’s diet shift and the same specialist’s prospects without it. If the case concerns a different resource, revisit the diet wording. Keep early spread distinct from origin, persistence and recurring opportunities.",
     "done": "the reader promise survives comparison with the actual results",
     "gate": true
   },
