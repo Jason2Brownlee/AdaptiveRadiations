@@ -470,3 +470,52 @@ Clarified [finding 2](research/reviews/001_scope.md) beside the [definition of s
 **Manual**
 
 - content/docs/00-introduction.md
+
+## 20. [Challenge the evidence and project type](prompts/02_evidence/evidence_review.md)
+
+[Evidence review 003](research/reviews/003_evidence.md) — Ordinary competition suffices for the example. Earlier feeding and local recruitment leave historical necessity open. Qualify the nutrient forecast and resolve the Figure 6.7 citation before mapping chapters.
+
+**Decisions**
+
+- Keep Adaptive Radiations, the question subtitle and synthesis. No unsupported priority claim found. The program supplies both resources and a focal role. Earlier access is compatible with later food limitation or a change in settlement.
+- Queue two independent corrections and the automatic recheck. No reader or claim repairs during review. Record L24 solely as a check of the 2014 caption.
+
+**Checks**
+
+- Read the entire public draft and supporting evidence, including L01–L23 and C01–C35. Checked selected original text and artwork against eleven matching SHA-256 digests and read L24 §4(d). Review 003 identifies inherited coverage.
+- Checked replay means, the resident-first and founder-first cases, equal-weight site losses and exact initial derivatives for matched nutrient totals. No simulation rerun.
+
+**Open**
+
+- Evidence review 003 — Correct the finite-interval forecasting claim and distinguish the breeder bars from the caption of the 2014 Fig. 6.7. Recheck both findings before mapping.
+- Evidence — Missing matched local counts per entrant (including losses and later arrivals separated), absolute resource removal and intake before response, comparable conditions with and without reallocation, and timing of breeding/food/departure cues. Retain access and timing limits in Appendix A. Conflict in 1987 totals, pedigree coverage, sex breakdown and death/origin inferences cannot be repaired from the recorded samples; do not use them to estimate growth. L06 abstract only; L12 2024 uninspected; narrowed claims require neither.
+- Computation — L16 needs realized site mix, founder insertion and updated competition for a matched finite interval; L17 instantaneous threshold needs feasible fast balance and effort trajectory/integral or bounds. Neither establishes a matched rare-focal mean; capacity, requests, realized uptake and reproductive counts are distinct.
+- Framework — Preserve the simplest ordinary competition account. Specify equal starting conditions, common early interval and handling of rarity, prefeeding information, units and uncertainty when formalizing a comparison. Keep a separate historical causal question.
+- Publication — Confirm the proposed GitHub and site addresses before entering release metadata or offering public links.
+
+## 21. [Bound the nutrient forecast over an interval](prompts/02_evidence/follow_0020_01.md)
+
+Corrected the [nutrient forecast](../content/docs/00-introduction.md#resource-effort), §A.5 and C34. Allocation can remain constant. A bound can decide the finite sign even though initial totals alone can fail.
+
+**Decisions**
+
+- Retain C32–C33 for feasible fast balance and instantaneous growth including the founder. Keep the four-resource construction in review 003.
+
+**Checks**
+
+- Summed the reduced equations to obtain total derivative S−δN, substituted D_i=R_i+kE for the specialist, and integrated its per-capita rate. For 0<D_i≤B<Es_i/δ the integral is at least T(Es_i/B−δ)>0.
+- Exact rational checks for review 003: sole user obeys n′=(1−n)/2 with n(0)=1, other population starts at derivative −19/2 and approaches 180. Both uptake ratios stay feasible.
+- Computed both allocation vectors, feasible starting uptake ratios, zero focal rates, D₁ derivatives +1/8 and −1/8 and focal rate derivatives −1/32 and +1/32. Continuity preserves feasibility and rarity and yields negative and positive integrated rates respectively for sufficiently short common intervals.
+
+**Open**
+
+- Evidence review 003 — Distinguish the breeder bars from the caption of the 2014 Fig. 6.7. Recheck both findings before mapping.
+- Evidence — Missing matched local counts per entrant (including losses and later arrivals separated), absolute resource removal and intake before response, comparable conditions with and without reallocation, and timing of breeding/food/departure cues. Retain access and timing limits in Appendix A. Conflict in 1987 totals, pedigree coverage, sex breakdown and death/origin inferences cannot be repaired from the recorded samples; do not use them to estimate growth. L06 abstract only; L12 2024 uninspected; narrowed claims require neither.
+- Computation — L16 needs realized site mix, founder insertion and updated competition for a matched finite interval; L17 requires feasible fast balance. For a finite sign, establish the sign of integrated net growth, possibly by a bound. Neither establishes a matched rare-focal mean; capacity, requests, realized uptake and reproductive counts are distinct.
+- Framework — Preserve the simplest ordinary competition account. Specify equal starting conditions, common early interval and handling of rarity, prefeeding information, units and uncertainty when formalizing a comparison. Keep a separate historical causal question.
+- Publication — Confirm the proposed GitHub and site addresses before entering release metadata or offering public links.
+
+**Manual**
+
+- content/docs/00-introduction.md
+- content/docs/appendix-a-daphne-evidence.md

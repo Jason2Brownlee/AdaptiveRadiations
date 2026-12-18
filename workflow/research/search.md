@@ -135,3 +135,7 @@ BR "Geospiza magnirostris" "Daphne" counterfactual growth when rare immigration 
 ### Food at settlement, 2026-12-18
 
 Web queries included `"Ecological Consequences of an Exceptionally Strong" Gibbs finches pdf caterpillars 1983 seed biomass`, `"Ecological consequences" "1939865" gibbs pdf princeton researchgate finches full text` and `"How and Why Species Multiply" grant book 2008 doi 9780691149998 Princeton`. PubMed abstract and Wiley metadata only for L06. Wiley full text and JSTOR stable/1939865 yielded no article body. Checked the supplied book separately as L22 against the Princeton paperback listing. Retain the [bounded timing comparison](daphne.md) without requiring the unavailable article.
+
+### Checking the source of Figure 6.7, 2026-12-18
+
+L23 p. 114 cites Grant and Grant (2010b), identified on p. 365. Targeted web query `"Conspecific versus heterospecific gene exchange" "magnirostris" 117 Grant Santa Cruz 22 Daphne`. Checked the [PMC article](https://pmc.ncbi.nlm.nih.gov/articles/PMC2830231/) in §4(d) for the sample and counts behind the disputed comparison. Retained as L24 for [review 003](reviews/003_evidence.md), solely to distinguish the caption from the bars. This analysis concerns later captures and supplies no matched founding comparison.

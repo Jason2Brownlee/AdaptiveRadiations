@@ -94,7 +94,9 @@ Its numbers increase at that instant exactly when $D_i<Es_i/\delta$. With $k$ in
 
 Unlike the site contests in Mills et al. (2020), this model relates uptake to a continuous supply of each nutrient separately. Posfai et al. (2017, Fig. 3, p. 028103-3) show that adding a metabolic strategy can change whether other types coexist at equilibrium. Our threshold is a deduction from their growth equation, not a reported test of a rare founder at matched resident counts.
 
-What if the other cell types grow or decline during the replay? Even at constant supply, $D_i$ changes. In this deterministic model, the ratio of final to initial numbers is the exponential of the integral of $h_i$ over the interval. We need the sign of that integral, not just the initial rate. If the rate stays nonpositive in one copy and nonnegative with some sustained positive growth in the other, the comparison works over the interval. For repeated introductions with variable outcomes we still have to average the net changes, including complete losses.
+Other cell types can grow or decline while $D_i$ stays constant. For example, if the newcomer alone uses nutrient $i$ and its uptake exactly balances deaths at constant supply, its numbers and $D_i$ stay fixed.
+
+In this deterministic model, the ratio of final to initial numbers is the exponential of the integral of $h_i$ over the interval. Even identical starting allocations to every nutrient can give opposite signs for that integral if the cells sharing nutrient $i$ grow in one copy and decline in the other. A bound can settle the sign. At constant supply, if we can show that $D_i$ stays below $Es_i/\delta$ throughout the interval, the newcomer grows. For repeated introductions with variable outcomes we still have to average the net changes, including complete losses.
 
 To carry the threshold over to birds, we would need a rule that relates capacity to food requests, supply and actual intake, and intake to surviving birds and offspring. Stored food, delayed feeding, unequal energy requirements and departures could all change that rule.
 

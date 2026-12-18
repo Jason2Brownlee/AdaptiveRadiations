@@ -1,0 +1,55 @@
+# 003 — Could the visitors have spread anyway?
+
+**Verdict — repair.** Keep *Adaptive Radiations* and its question subtitle. The answer remains a synthesis. The [introduction](../../../content/docs/00-introduction.md#radiation) demonstrates a possible change in access to food already present. The [Daphne record](../../../content/docs/appendix-a-daphne-evidence.md#sec-a-5) establishes previous use and subsequent local recruitment. It leaves both historical growth signs unidentified. Two specific overstatements affect what the reader must track and what a cited figure can verify.
+
+## 1. Which inputs does the finite prediction require?
+
+**Priority 1.** [Introduction, “How much competition does one resource face?”](../../../content/docs/00-introduction.md#resource-effort), line 97, and [§A.5](../../../content/docs/appendix-a-daphne-evidence.md#sec-a-5), line 85. Compare C32–C34 and L17, pp. 028103-1–2, Eqs. (1)–(4). The introduction says that when other types grow or decline, even with constant supply, “$D_i$ changes.” The appendix requires the allocation trajectory. Both statements are too strong for a book about how little information suffices.
+
+The aggregate is a weighted sum of abundances. Let the unit-budget focal type be the sole user of nutrient 1. With one focal cell, supply 1/2 and death rate 1/2, its abundance stays at one. Let 199 other cells use only nutrient 2 at supply 90. Their initial aggregate derivative is 90 − 199/2, yet $D_1$ remains one. Both initial per-enzyme rates are below one, so the normalized Monod balances are feasible. More generally a bound keeping $D_i$ strictly below the growth threshold throughout a common interval suffices for a positive sign. No exact path is required.
+
+**Stress test in the other direction.** Even every initial resource total together can leave the finite sign unresolved. In Eq. (4) use unit budgets, death rate 1/2, supplies (1, 3/4, 1/4, 98) and one founder using only resource 1. Keep 196 residents on resource 4. Two residents split effort equally between 1 and 2, and one uses 3 alone. In the other copy interchange resources 2 and 3 in the residents’ strategies, keeping supplies fixed.
+
+| Initial quantity | Split 1 and 2 | Split 1 and 3 |
+|---|---:|---:|
+| Total allocations | (2, 1, 1, 196) | (2, 1, 1, 196) |
+| Focal net rate | 0 | 0 |
+| Split type’s per-cell net rate | +1/8 | −1/8 |
+| Derivative of total allocation to 1 | +1/8 | −1/8 |
+| Derivative of focal net rate | −1/32 | +1/32 |
+
+Each split cell contributes half its effort to 1. The focal rate is $1/D_1-1/2$, so its derivative at the start is $-D_1'/4$. All uptake ratios start strictly between zero and one. By continuity the rates have opposite signs for all sufficiently short positive times, so their integrals have opposite signs over the same short interval with the founder still rare. This is a reviewer’s deduction under the reduced equations. It tests the forecasting limit, separate from any experiment in L17.
+
+**Smallest repair and acceptance.** Qualify the change as possible. Distinguish the initial threshold from sufficient bounds or other information fixing the sign of the integrated rate. Preserve feasibility, the founder contribution and averaging of count changes across variable outcomes. A reader must allow constant focal allocation amid change elsewhere, accept a sign bound without recovering a path and decline to predict both finite signs from the identical first row. No need to put the four-resource test in the book.
+
+## 2. Which part of Figure 6.7 supports the claim?
+
+**Priority 2.** [§A.4](../../../content/docs/appendix-a-daphne-evidence.md#sec-a-4), line 73, C18, L23 and the final paragraph of [founding](../founding.md). The citation to the 2014 figure as a whole conceals conflicting evidence. The caption on p. 114 assigns 18 of 22 breeders to Santa Cruz, one to Santiago and three to no island. That implies about 82% Santa Cruz and 14% unassigned. The light breeder bars show roughly 47% and 38% respectively and a positive Pinta bar. The disagreement exceeds rounding. The adjacent prose mentions Marchena, which also appears in the caption’s later sample. Do not silently pool periods or infer the cause of the plotting discrepancy.
+
+[Grant and Grant (2010), §4(d)](https://pmc.ncbi.nlm.nih.gov/articles/PMC2830231/) (L24) explicitly supports the caption’s counts for 117 unbanded captures in 1988–98, including 22 breeders. It describes a further 159 separately. The reported breeder fraction beside those counts is arithmetically inconsistent with 22/117. No rate is needed. This is the analysis cited by the book, so agreement adds no independent sample. For the older assignments prefer L05 pp. 362, 366–368 over the later retrospective description. Table 4 covers 113 assignments, while the breeder result comes from p. 367 and Fig. 5. L05 lacks direct Santiago samples. L23 and L24 include them. C18’s unqualified limit about no Santiago sample can mislead.
+
+**Smallest repair and acceptance.** Identify the caption and flag the conflicting bars if retaining the comparison, or omit the disputed breakdown. Align C18, the source notes and reconciliation. Cite L24 in the bibliography if used publicly. A verifier can locate the actual evidence for any retained numbers and tell which panel sampled Santiago. No pooling of equal-sized subsets, inferred change of birthplace, or conversion of genetic affinity into an arrival record. The distinction survives even if the later assignments are dropped entirely.
+
+## What survives the strongest rival?
+
+- **Setting and contact (C03, C06, C11–C13, C25–C28).** L13 Fig. 1a–b places the sampled Daphne and Genovesa birds in the wider group. Local use rests separately on L08 p. 279 and L01 pp. 365, 371. The hard class includes other food. Handling excludes search. L23 Fig. 6.11 shows later overlap in a mixed sample. Nothing requires the visitors to discover a new seed or to evolve on Daphne.
+- **Timing and removal (C07–C09, C19–C23).** L01 pp. 372–373 explicitly rejects relaxed competition as the explanation. Normal density and contest superiority weigh against it but cannot recover kernels consumed earlier. Rust and a smaller crop could reduce the observed share without improving access. L01 p. 361 and Figs. 10, 12 and 13 separate mass, one category per bird and seed numbers. The gap in 1983 is real. L22 Fig. 8.3 and L01 Fig. 10 both credit Grant and Grant (1993). Neither dates December depletion. L01 p. 367 allows the reverse effect.
+- **An account without release.** Recurrent visitors already feed. Early rain and resident activity or a rise in other food could retain some before departure. A long season allows repeated broods. Local recruitment and later immigration can then coexist. L02 pp. 232, 237–238 and L23 pp. 105–106 leave the first responses unobserved. An ordinary December caterpillar count cannot exclude a rapid increase from a low base. Earlier visits weaken simple first arrival. Later offspring rule out immigration alone. Neither observation decides whether the visitors could grow on average without reallocation.
+- **Who counts (C10, C14–C18, C24).** L02 Table 1 gives five breeders and 17 fledglings. Page 233 identifies other captures. L04 corrects direction after L03, leaving 11 first-row offspring symbols. L05 Table 3 yields four returning breeders in 1984, ruling out deaths of all five before then. The named 1987 pairings on p. 369 require four local breeders plus two immigrant pairs against six birds in the table. Preserve the dated recruits and leave totals unresolved. No pedigree supplies all entrants, living nonbreeders and departures at equal elapsed time.
+- **Decisive missing comparison.** Match starting stock, inputs, resident count, demand, rain, breeding opportunities and entrant composition. Track actual removals and intake before the response and local trait-bearing survivors and descendants per founder over a common interval, including losses and separating later arrivals. A demonstrable gain in access linked to a nonpositive mean becoming positive supports enabling. A positive mean without the shift defeats necessity there. An uncertain sign stays open.
+
+## What does the programmer supply?
+
+For C01–C05 the two five-outcome means are +1/5 and −1/5 while chances of increase are 1/5 and 2/5. At eight total requests, (4,4) and (6,2) give −1 and +1. Halving demand also gives +1. Moving only to (5,3) still gives −1. Give the founder first access instead and all four give +1. The same supplied role can already succeed under another order. The change in usable leftovers depends on the rule. It creates no resource. Late discovery of an already viable role remains possible. Removing species labels changes none of these predictions. Tracking descent to exclude later arrivals is still needed when scoring an open population.
+
+For C29–C31 and C35, L16 Eq. 1 sums over all parents. Equal weights at every contest give one parent 9,980/10,000 expected wins, hence −1/500 net. The caption and prose reverse colors on pp. 155–156. The peak alone gives no net sign. L17 Fig. 3 changes the strategy set and reports equilibrium coexistence. The one-resource threshold follows from Eq. (4) under feasible fast balance. Neither comparison supplies paired early means in finches.
+
+**Mode.** A catalog would list resources and branches. A replication would retain the assumed contest rules. The value lies in connecting a historical identification problem to a conditional input choice. No priority claim, new species mechanism or model extension is needed. Keep the subtitle as a question about one case.
+
+## Audit and focused recheck
+
+Read the entry pages, entire manuscript and bibliography, brief, all 23 incoming source records, 35 claims, search and selection records, topical notes, reconciliation and prior scope reviews. No load-bearing verbatim publication quotation occurs in the manuscript. Checked paraphrases and original locators. Fresh checks used saved copies matching all eleven recorded SHA-256 digests. The project ZIP supplied the working text. No publication was installed in it.
+
+Fresh selections were L01 pp. 360–361, 364–365, 367, 371–373, L02 pp. 231–234 and 238, L03 p. 1307, L04 p. 965, L05 pp. 362, 364–369, L08 pp. 257, 278–280, L13 Fig. 1a–b, L16 pp. 151–152, 155–156, L17 pp. 1–3 of article 028103, L22 pp. 38, 99, L23 pp. 105–106, 114–115, 118, 120 and L24 §4(d). These are targeted checks of text or artwork. Remaining page coverage, L13 online Methods and screening assessments are inherited. L06 remains abstract-only and L12’s 2024 chapter body remains unverified. Neither carries the conclusion. No field data analysis or published simulation was rerun.
+
+**Recheck before the chapter map.** Apply findings 1 and 2 to the corrected passages and their ledger entries. Test unchanged allocation, identical starting totals and the caption against the bars. Confirm that neither correction strengthens the Daphne inference or changes the scope of the title. Reopen only consequential discrepancies.

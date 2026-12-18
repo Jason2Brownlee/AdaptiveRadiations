@@ -1,9 +1,20 @@
 [
   {
-    "id": "evidence_review",
+    "title": "Reconcile the breeder assignments in Figure 6.7",
+    "task": "Address finding 2 of workflow/research/reviews/003_evidence.md. Check content/docs/appendix-a-daphne-evidence.md §A.4 against the 2014 Figure 6.7 caption, its conflicting breeder bars and Grant and Grant (2010) §4(d), L24. Attribute retained numbers precisely or omit the disputed breakdown. Separate the Santiago proxy in L05 from direct reference samples in the later analysis. Align C18, the L23 record, founding.md and reconciliation.md and update the bibliography if needed. Preserve the distinction between assignment and local descent. Leave unrelated conflicts alone. In the handoff identify both tests in review 003 for the subsequent recheck.",
+    "done": "readers can trace any retained assignments to a consistent text or caption, know the limit of the plot and distinguish samples without inferring an arrival census",
+    "attach": [
+      "Attach printed p. 114 of the 2014 hardback (scan PDF page 150), or the same 2014 book PDF, for the bars and caption. https://archive.org/details/40yearsofevoluti0000gran . No 2024 edition needed.",
+      "L24 §4(d) is available at https://pmc.ncbi.nlm.nih.gov/articles/PMC2830231/ . No further paper needed."
+    ],
     "phase": "02_evidence",
-    "title": "Challenge the evidence and project type",
-    "task": "Read the whole book so far and the full evidence ledger. Stress the load-bearing quotations, locators, editions, counterevidence and omissions. Try the strongest rival account. Distinguish inherited inspection from fresh checking. Apply the mode test again now that the literature is known. A previously known result can be valuable in a synthesis. Reframe an unsupported novelty claim in place. Try to account for the example without invoking speciation. Check whether the evidence concerns access to an existing resource, formation of a new resource, or only the discovery of a supplied role.",
+    "id": "follow_0020_02"
+  },
+  {
+    "id": "recheck_0020",
+    "phase": "02_evidence",
+    "title": "Recheck — Challenge the evidence and project type",
+    "task": "Verify the previous findings against the corrected files. Read the whole book so far and the full evidence ledger. Stress the load-bearing quotations, locators, editions, counterevidence and omissions. Try the strongest rival account. Distinguish inherited inspection from fresh checking. Apply the mode test again now that the literature is known. A previously known result can be valuable in a synthesis. Reframe an unsupported novelty claim in place. Try to account for the example without invoking speciation. Check whether the evidence concerns access to an existing resource, formation of a new resource, or only the discovery of a supplied role.",
     "done": "each central assertion has a defensible basis or a queued remedy, and the title still fits",
     "gate": true
   },

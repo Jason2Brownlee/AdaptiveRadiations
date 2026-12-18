@@ -1,10 +1,10 @@
 # Adaptive Radiations
 
-**[Next chat — Challenge the evidence and project type](next.md)** · [New idea](ad_hoc.md) · [Project guide](README.md)
+**[Next chat — Reconcile the breeder assignments in Figure 6.7](next.md)** · [New idea](ad_hoc.md) · [Project guide](README.md)
 
 In an adaptive radiation, what evidence would show that a change in resource use on one branch enabled a specialist on another to spread when rare?
 
-**19 finished** · 39 queued before further expansion · synthesis
+**21 finished** · 40 queued before further expansion · synthesis
 
 ## Route to publication
 
@@ -15,7 +15,8 @@ Frame the question → inspect evidence → build and test the argument → expl
 
 ### 02 Evidence
 
-- Review · [Challenge the evidence and project type](prompts/02_evidence/evidence_review.md)
+- [Reconcile the breeder assignments in Figure 6.7](prompts/02_evidence/follow_0020_02.md)
+- Review · [Recheck — Challenge the evidence and project type](prompts/02_evidence/recheck_0020.md)
 
 ### 03 Framework
 
