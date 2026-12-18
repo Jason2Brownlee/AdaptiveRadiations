@@ -46,6 +46,16 @@ Finch Communities in a Climatically Fluctuating Environment. In M. L. Cody and J
 
 ---
 
+**Grant, P. R., and Grant, B. R. (2010).**
+
+Conspecific versus heterospecific gene exchange between populations of Darwin’s finches. *Philosophical Transactions of the Royal Society B: Biological Sciences*, 365(1543), 1065–1076.
+
+<https://doi.org/10.1098/rstb.2009.0283>
+
+*Inspected edition:* The 2010 journal article, §4(d). Citations use printed pages.
+
+---
+
 **Grant, P. R., and Grant, B. R. (2014).**
 
 A potential competitor arrives on Daphne. In *40 Years of Evolution: Darwin’s Finches on Daphne Major Island*, Chapter 6, pp. 103–121. Princeton University Press.

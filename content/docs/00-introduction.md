@@ -6,6 +6,8 @@ description: "Could a change in diet on one branch of an adaptive radiation have
 
 *Could the second specialist have spread before the first evolved?*
 
+The appeal of open-ended evolution is the prospect of writing a program in which new ways of making a living keep arising. Could the ways in which existing organisms live change which other ways of living are possible? We can start by asking whether that can happen even once.
+
 Imagine a population of digital birds. Each day you scatter small and large seeds. The supply of each stays the same from one day to the next. The birds eat, reproduce and die. Their offspring inherit how well they handle each size of seed, with occasional changes.
 
 The first birds are generalists. They eat both kinds of seed. Then a bird appears that cracks small seeds quickly but struggles with large ones. Its descendants become common. Many generations later, a different specialist appears. It thrives on large seeds.
@@ -101,8 +103,6 @@ In this deterministic model, the ratio of final to initial numbers is the expone
 To carry the threshold over to birds, we would need a rule that relates capacity to food requests, supply and actual intake, and intake to surviving birds and offspring. Stored food, delayed feeding, unequal energy requirements and departures could all change that rule.
 
 ## How far can two seed sizes take us? {#next-niche}
-
-The appeal of open-ended evolution is the prospect of writing a program in which new ways of making a living keep arising.
 
 We supplied both seed sizes and the rules that let birds differ in how they feed. Introducing the newcomer skips the problem of how its trait arose. An early increase tells us little about whether its descendants will persist. Two diets alone give us no way to decide whether two species have formed.
 

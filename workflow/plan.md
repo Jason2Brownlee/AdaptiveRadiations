@@ -1,10 +1,10 @@
 # Adaptive Radiations
 
-**[Next chat — Reconcile the breeder assignments in Figure 6.7](next.md)** · [New idea](ad_hoc.md) · [Project guide](README.md)
+**[Next chat — Fix a running example and its visual vocabulary](next.md)** · [New idea](ad_hoc.md) · [Project guide](README.md)
 
 In an adaptive radiation, what evidence would show that a change in resource use on one branch enabled a specialist on another to spread when rare?
 
-**21 finished** · 40 queued before further expansion · synthesis
+**26 finished** · 47 queued before further expansion · synthesis
 
 ## Route to publication
 
@@ -13,16 +13,12 @@ Frame the question → inspect evidence → build and test the argument → expl
 [Past tasks](history.md) · [Machine queue](plan.json) · [Open issues](status.md)
 
 
-### 02 Evidence
-
-- [Reconcile the breeder assignments in Figure 6.7](prompts/02_evidence/follow_0020_02.md)
-- Review · [Recheck — Challenge the evidence and project type](prompts/02_evidence/recheck_0020.md)
-
 ### 03 Framework
 
-- [Map one argument onto the chapters](prompts/03_framework/map.md)
 - [Fix a running example and its visual vocabulary](prompts/03_framework/example.md)
-- [Establish the chapter argument](prompts/03_framework/core.md) (expands later)
+- [Establish the chapter argument — Chapter 1 — What would show that a resident change enabled spread?](prompts/03_framework/core_01.md)
+- [Establish the chapter argument — Chapter 2 — Did the resident diet shift enable spread on Daphne Major?](prompts/03_framework/core_02.md)
+- [Establish the chapter argument — Chapter 3 — What must the programmer know before feeding?](prompts/03_framework/core_03.md)
 - [Construct the strongest counterexample](prompts/03_framework/adversary.md)
 - [Decide whether computation would change the answer](prompts/03_framework/compute.md)
 
@@ -43,15 +39,23 @@ Frame the question → inspect evidence → build and test the argument → expl
 
 ### 06 Explanation
 
-- [Explain this chapter to an engineer](prompts/06_explanation/teach.md) (expands later)
-- [Make the hardest idea visible](prompts/06_explanation/visual.md) (expands later)
-- [Work through my chapter notes](prompts/06_explanation/author_chapter.md) (expands later)
+- [Explain this chapter to an engineer — Chapter 1 — What would show that a resident change enabled spread?](prompts/06_explanation/teach_01.md)
+- [Explain this chapter to an engineer — Chapter 2 — Did the resident diet shift enable spread on Daphne Major?](prompts/06_explanation/teach_02.md)
+- [Explain this chapter to an engineer — Chapter 3 — What must the programmer know before feeding?](prompts/06_explanation/teach_03.md)
+- [Make the hardest idea visible — Chapter 1 — What would show that a resident change enabled spread?](prompts/06_explanation/visual_01.md)
+- [Make the hardest idea visible — Chapter 2 — Did the resident diet shift enable spread on Daphne Major?](prompts/06_explanation/visual_02.md)
+- [Make the hardest idea visible — Chapter 3 — What must the programmer know before feeding?](prompts/06_explanation/visual_03.md)
+- [Work through my chapter notes — Chapter 1 — What would show that a resident change enabled spread?](prompts/06_explanation/author_chapter_01.md)
+- [Work through my chapter notes — Chapter 2 — Did the resident diet shift enable spread on Daphne Major?](prompts/06_explanation/author_chapter_02.md)
+- [Work through my chapter notes — Chapter 3 — What must the programmer know before feeding?](prompts/06_explanation/author_chapter_03.md)
 - [Show how to make the engineering choice](prompts/06_explanation/transfer.md)
 - Review · [Read as a skeptical engineer](prompts/06_explanation/reader_review.md)
 
 ### 07 Plain Language
 
-- [Write the short route through this chapter](prompts/07_plain_language/plain.md) (expands later)
+- [Write the short route through this chapter — Chapter 1 — What would show that a resident change enabled spread?](prompts/07_plain_language/plain_01.md)
+- [Write the short route through this chapter — Chapter 2 — Did the resident diet shift enable spread on Daphne Major?](prompts/07_plain_language/plain_02.md)
+- [Write the short route through this chapter — Chapter 3 — What must the programmer know before feeding?](prompts/07_plain_language/plain_03.md)
 - [Write What We Know](prompts/07_plain_language/summary.md)
 - [Write the personal preface](prompts/07_plain_language/preface.md)
 - [Write A Final Word](prompts/07_plain_language/closing.md)

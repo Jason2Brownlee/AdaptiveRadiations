@@ -519,3 +519,134 @@ Corrected the [nutrient forecast](../content/docs/00-introduction.md#resource-ef
 
 - content/docs/00-introduction.md
 - content/docs/appendix-a-daphne-evidence.md
+
+## 22. [Reconcile the breeder assignments in Figure 6.7](prompts/02_evidence/follow_0020_02.md)
+
+Reconciled [§A.4](../content/docs/appendix-a-daphne-evidence.md#sec-a-4), C18 and [founding](research/founding.md). L24 §4(d) supports the caption of L23 Fig. 6.7, not its breeder bars. Separate the L05 proxy panel and later direct references; neither gives an arrival census.
+
+**Decisions**
+
+- Retain 18 Santa Cruz, one Santiago and three unassigned among 22 breeders only as the L24 textual result repeated in the L23 caption. Disclose conflicting bars instead of choosing a plot interpretation or pooling periods.
+- Retain the earlier 20/22 result only with L05 p. 367/Fig. 5, not Table 4; specify the proxy and distinguish the later direct reference samples. Older evidence inherited, not freshly checked. No independent corroboration or ancestry-to-arrival inference.
+- Refine recheck_0020 to identify both acceptance tests from review 003 and request their direct evidence. No change to historical conclusion, project question or mode.
+
+**Checks**
+
+- make begin confirmed follow_0020_02.
+- Matching SHA-256 for reattached L23 scan; extracted PDF pp. 150–151, visually checked p. 114 including legend, bars and caption.
+- Checked supplied L24 journal PDF metadata and §4(d), printed pp. 1068–1069 (PDF 4–5); rendered p. 1068. Verified counts, sample dates and references; 18/22 and 3/22 disagree with bars, printed 0.118 differs from 22/117.
+- Checked targeted public account, C18, L05/L23/L24 source records, founding and reconciliation against inherited L05 inspection and fresh L23/L24 findings.
+
+**Open**
+
+- Evidence review 003 — Recheck both repairs before mapping: L17 unchanged allocation, sufficient finite sign bound and opposite finite signs at identical initial totals; L23 Fig. 6.7 caption versus breeder bars, L24 text and L05 proxy versus direct references. Plot discrepancy unresolved; no disputed plotted breakdown used.
+- Evidence — Missing matched local counts per entrant (including losses and later arrivals separated), absolute resource removal and intake before response, comparable conditions with and without reallocation, and timing of breeding/food/departure cues. Retain access and timing limits in Appendix A. Conflict in 1987 totals, pedigree coverage, sex breakdown and death/origin inferences cannot be repaired from the recorded samples; do not use them to estimate growth. L06 abstract only; L12 2024 uninspected; narrowed claims require neither.
+- Computation — L16 needs realized site mix, founder insertion and updated competition for a matched finite interval; L17 requires feasible fast balance. For a finite sign, establish the sign of integrated net growth, possibly by a bound. Neither establishes a matched rare-focal mean; capacity, requests, realized uptake and reproductive counts are distinct.
+- Framework — Preserve the simplest ordinary competition account. Specify equal starting conditions, common early interval and handling of rarity, prefeeding information, units and uncertainty when formalizing a comparison. Keep a separate historical causal question.
+- Publication — Confirm the proposed GitHub and site addresses before entering release metadata or offering public links.
+
+**Manual**
+
+- content/docs/appendix-a-daphne-evidence.md
+- content/docs/98-references.md
+
+## 23. [Recheck — Challenge the evidence and project type](prompts/02_evidence/recheck_0020.md)
+
+[Evidence recheck 004](research/reviews/004_evidence_recheck.md) — Both previous manuscript repairs pass. New ledger-only finding: L05 Table 4 sums to 111, not the 113 separately reported in Fig. 5; retain the verified 20/22 breeder subset. Queue a narrow correction and focused recheck, then map. Title and synthesis scope stand.
+
+**Decisions**
+
+- Retain synthesis, working title/subtitle and existing-resource access distinction. Ordinary competition suffices; the field comparison remains unidentified.
+- Use limited rather than repair for the new accounting discrepancy: no central or reader-facing claim fails; the wider-sample ledger denominator needs correction. Queue a focused gate rather than repeat the full evidence review.
+
+**Checks**
+
+- Confirmed the attached ZIP names recheck_0020 and ran make begin before edits; read all current book pages, source and claim ledgers and relevant research notes.
+- Freshly inspected matching-digest L17 pp. 028103-1–2 incl. rendered Eq. (4); exact Fraction arithmetic verified constant focal allocation, derivative signs and caption proportions. Analytically checked sufficient integral bound and smoothness/feasibility/rarity of opposite finite signs.
+- Freshly checked L23 2014 copyright and Fig. 6.7 printed p. 114 rendered, p. 115 text; L24 §4(d) pp. 1068–1069; L05 pp. 362, 365–369 with rendered Table 4 and Fig. 5. Verified distinct panels, breeder subsets, caption/bar conflict and newly found Table 4 sum.
+- Reassessed strongest historical rival and synthesis mode against the unchanged evidence; other source inspections inherited from review 003, no new field data, genotype analysis or published simulations.
+
+**Open**
+
+- Evidence recheck 004 — Both review 003 manuscript acceptance tests pass. Correct the wider L05 denominator in C18 and founding notes: Table 4 totals 111; Fig. 5 reports 113 and excludes the single Genovesa assignment from the panels. Do not force a common denominator. L23 plot discrepancy remains unresolved but explicitly excluded as support for the caption.
+- Evidence — Missing matched local counts per entrant (including losses and later arrivals separated), absolute resource removal and intake before response, comparable conditions with and without reallocation, and timing of breeding/food/departure cues. Retain access and timing limits in Appendix A. Conflict in 1987 totals, pedigree coverage, sex breakdown and death/origin inferences cannot be repaired from the recorded samples; do not use them to estimate growth. L06 abstract only; L12 2024 uninspected; narrowed claims require neither.
+- Computation — L16 needs realized site mix, founder insertion and updated competition for a matched finite interval; L17 requires feasible fast balance. For a finite sign, establish the sign of integrated net growth, possibly by a bound. Neither establishes a matched rare-focal mean; capacity, requests, realized uptake and reproductive counts are distinct.
+- Framework — Preserve the simplest ordinary competition account. Specify equal starting conditions, common early interval and handling of rarity, prefeeding information, units and uncertainty when formalizing a comparison. Keep a separate historical causal question.
+- Publication — Confirm the proposed GitHub and site addresses before entering release metadata or offering public links.
+
+## 24. [Correct the wider L05 assignment denominator](prompts/02_evidence/follow_0023_01.md)
+
+Corrected [C18](research/claims.md), [founding notes](research/founding.md) and aligned L05 source/reconciliation records. Table 4 printed totals sum to 111; Fig. 5 separately reports 113 and omits the single Genovesa assignment from its panels. Page 367 prose supports 20/22 fully genotyped presumed immigrant breeders assigned to the Santiago proxy. No reader edits; focused recheck next.
+
+**Decisions**
+
+- Retain the printed table counts and separately reported figure sample; do not explain or combine the wider denominators. Remove the unsupported 38/113 comparison.
+- Keep the direct p. 367 breeder subset and the distinction from L24’s direct reference panel; no historical inference or public claim changes. Preserve review 004 as a historical record.
+
+**Checks**
+
+- Current ZIP next task confirmed follow_0023_01; make begin run before edits.
+- Attached L05 scan SHA-256 matches source record. Inspected text of pp. 362, 366–368 and rendered PDF pages 9–10 (printed pp. 367–368); verified the Rábida (2) and Albany (1) proxy, the two sibling assignments and the prose breeder breakdown (117, 23, 22, 20 proxy, one Santa Cruz, one unassigned).
+- Summed Table 4 printed totals (38+27+20+14+1+11=111) and the four displayed Fig. 5 panel Ns (22+20+31+40=113); confirmed the caption reports 113 and excludes the Genovesa case from display.
+- Checked corrected active records and Appendix A §A.4 against the narrow acceptance condition. The public text already avoids the wider denominator. L24/L23 evidence inherited rather than freshly rechecked.
+
+**Open**
+
+- Evidence — Ledger correction following review 004 recorded; focused recheck pending. L05 wider Table 4 total (111), Fig. 5 report (113, single Genovesa case not displayed) and prose sample (117) are not reconciled; no common denominator used. L23 plot discrepancy remains unresolved but explicitly excluded as support for the caption.
+- Evidence — Missing matched local counts per entrant (including losses and later arrivals separated), absolute resource removal and intake before response, comparable conditions with and without reallocation, and timing of breeding/food/departure cues. Retain access and timing limits in Appendix A. Conflict in 1987 totals, pedigree coverage, sex breakdown and death/origin inferences cannot be repaired from the recorded samples; do not use them to estimate growth. L06 abstract only; L12 2024 uninspected; narrowed claims require neither.
+- Computation — L16 needs realized site mix, founder insertion and updated competition for a matched finite interval; L17 requires feasible fast balance. For a finite sign, establish the sign of integrated net growth, possibly by a bound. Neither establishes a matched rare-focal mean; capacity, requests, realized uptake and reproductive counts are distinct.
+- Framework — Preserve the simplest ordinary competition account. Specify equal starting conditions, common early interval and handling of rarity, prefeeding information, units and uncertainty when formalizing a comparison. Keep a separate historical causal question.
+- Publication — Confirm the proposed GitHub and site addresses before entering release metadata or offering public links.
+
+## 25. [Recheck — L05 wider assignment denominator](prompts/02_evidence/follow_0023_02.md)
+
+[L05 denominator recheck 005](research/reviews/005_l05_denominator_recheck.md) — Sound. Recomputed Table 4 as 111, Fig. 5 as separately reported 113; p. 367 directly supports 20/22 fully typed presumed immigrant breeders favoring the Santiago proxy. C18, founding, reconciliation and Appendix A preserve the panel and sample boundaries. No manuscript edits or further repairs; proceed to chapter mapping.
+
+**Decisions**
+
+- Close the focused recheck; retain C18 as qualified and the wider denominator discrepancy as bounded, not a blocking issue.
+- Keep L05 proxy assignments distinct from the L24 direct reference panel and preserve the inherited L23 caption/plot limitation. No common denominator, individual crosswalk or stronger historical inference.
+- Preserve synthesis and ordinary competition; resume the existing map task.
+
+**Checks**
+
+- Confirmed follow_0023_02 in the attached snapshot and ran make begin before edits.
+- Matched supplied L05 SHA-256 and title page; read pp. 362, 366–368, inspecting rendered Table 4 and Fig. 5. Independently summed 38+27+20+14+1+11=111 and 22+20+31+40=113 and checked breeder prose.
+- Read Appendix A, founding notes, C18 in canonical and generated claims records, relevant source/reconciliation entries and review 004 section 2. Found no remaining conflation; inherited L23/L24 and unrelated source checks without repeating them.
+
+**Open**
+
+- Evidence — L05 denominator correction independently verified and recheck closed. Wider Table 4 total (111), Fig. 5 report (113, single Genovesa case not displayed) and prose sample (117) remain unreconciled; no common denominator used. L23 plot discrepancy remains unresolved but explicitly excluded as support for the caption.
+- Evidence — Missing matched local counts per entrant (including losses and later arrivals separated), absolute resource removal and intake before response, comparable conditions with and without reallocation, and timing of breeding/food/departure cues. Retain access and timing limits in Appendix A. Conflict in 1987 totals, pedigree coverage, sex breakdown and death/origin inferences cannot be repaired from the recorded samples; do not use them to estimate growth. L06 abstract only; L12 2024 uninspected; narrowed claims require neither.
+- Computation — L16 needs realized site mix, founder insertion and updated competition for a matched finite interval; L17 requires feasible fast balance. For a finite sign, establish the sign of integrated net growth, possibly by a bound. Neither establishes a matched rare-focal mean; capacity, requests, realized uptake and reproductive counts are distinct.
+- Framework — Preserve the simplest ordinary competition account. Specify equal starting conditions, common early interval and handling of rarity, prefeeding information, units and uncertainty when formalizing a comparison. Keep a separate historical causal question.
+- Publication — Confirm the proposed GitHub and site addresses before entering release metadata or offering public links.
+
+## 26. [Map one argument onto the chapters](prompts/03_framework/map.md)
+
+Mapped three dependency-ordered chapters into the brief: the matched early-growth criterion, the Daphne Major historical comparison, and the prefeeding computational decision. Preserve Appendix A for detailed source criticism; no new chapter files yet. Move the open-endedness motivation forward in the introduction; keep the existing results until their canonical chapters exist.
+
+**Decisions**
+
+- Use three chapters, not a general survey: 01-enabled-spread establishes the target and matched controls; 02-daphne-major tests the proposed natural transition and its rivals; 03-predicting-growth makes the conditional engineering choice. The third depends on the first two. The case must have its own substantive chapter, not just an appendix.
+- Keep the synthesis and the question subtitle. The evidence identifies prior overlap and local recruitment, not the historical necessity of resident reallocation; ordinary competition supplies the conditional prediction without an ancestry or speciation mechanism.
+- Retain Appendix A §§A.1–A.4 as detailed historical evidence and source criticism; §A.5 retains transfer conditions, with model calculations moved to Chapter 3 once written. A new Appendix B is optional only for needed extended calculations, not an empty placeholder. Keep the short open-endedness motivation and boundary in the introduction, and eventual closing reflection outside the numbered argument.
+- Do not change existing claim homes, citation locators, references or public links until the corresponding canonical chapter exists. Each core pass must move the material rather than accumulate parallel treatments. The next example task owns precise shared parameters and rarity conventions; the subsequent compute task decides whether execution could change the answer.
+
+**Checks**
+
+- Confirmed the supplied ZIP and active map prompt, ran make begin before edits, and read the working agreement, project brief, style, operator, current introduction, relevant appendix sections, reconciliation, claim ledger and evidence review 003 with its repaired dispositions.
+- Mapped all C01–C35 across the three chapter foci, with dependencies, stable numbered paths, payoff, concrete examples, evidence and boundaries; confirmed the brief and report share the ordered map. Existing manuscript anchors and appendix links remain intact; no nonexistent chapter links or empty pages added.
+- Inherited prior source inspections and rechecks; no new source inspections, empirical test, simulation, Hugo rendering or publication claimed.
+
+**Open**
+
+- Evidence — L05 denominator correction independently verified and recheck closed. Wider Table 4 total (111), Fig. 5 report (113, single Genovesa case not displayed) and prose sample (117) remain unreconciled; no common denominator used. L23 plot discrepancy remains unresolved but explicitly excluded as support for the caption.
+- Evidence — Missing matched local counts per entrant (including losses and later arrivals separated), absolute resource removal and intake before response, comparable conditions with and without reallocation, and timing of breeding/food/departure cues. Retain access and timing limits in Appendix A. Conflict in 1987 totals, pedigree coverage, sex breakdown and death/origin inferences cannot be repaired from the recorded samples; do not use them to estimate growth. L06 abstract only; L12 2024 uninspected; narrowed claims require neither.
+- Computation — L16 needs realized site mix, founder insertion and updated competition for a matched finite interval; L17 requires feasible fast balance. For a finite sign, establish the sign of integrated net growth, possibly by a bound. Neither establishes a matched rare-focal mean; capacity, requests, realized uptake and reproductive counts are distinct.
+- Framework — Preserve the simplest ordinary competition account. Specify equal starting conditions, common early interval and handling of rarity, prefeeding information, units and uncertainty when formalizing a comparison. Keep a separate historical causal question.
+- Publication — Confirm the proposed GitHub and site addresses before entering release metadata or offering public links.
+
+**Manual**
+
+- content/docs/00-introduction.md
