@@ -118,10 +118,10 @@
   },
   {
     "id": "C14",
-    "claim": "Some first-season young became local breeders. The observed pedigree traces these recruits to one original pair.",
+    "claim": "Three first-season young traced to one pair bred locally, two first in 1986 and the third in 1987.",
     "kind": "inference about a lineage",
-    "basis": "L02 pp. 232, 234, 237, Tables 1 and 4. L03 p. 1307 repeats the inverted Fig. 3. L04 p. 965 explicitly replaces both diagrams. With unrelated founders, related pairings imply recruitment by 1987. First-season young still bred in 1993.",
-    "limit": "No exact first recruitment year from these rows. Parentage inferred from pairs. Later offspring shown only if recruited. First-generation symbols cannot safely reconcile the Table 1 totals. Neither notice resolves L01 p. 372 versus L02 p. 232 on sex. Selecting successful ancestors drops other entrants.",
+    "basis": "L02 pp. 232, 234 Tables 1 and 4. L04 p. 965 replaces Fig. 3 after L03 p. 1307. L05 pp. 360, 364–366, 369, 371 Table 3 identifies no new breeders in 1984, then 6509 and 6501 in 1986 and 6505 in 1987.",
+    "limit": "Social pedigree. None of the original five genotyped. L04 shows 11 initial young against 17 fledged, without a brood key. L05 Table 3 gives six breeders in 1987 against eight implied by p. 369 and L02. No founding sex inference or census from later contribution.",
     "home": "content/docs/00-introduction.md#daphne",
     "status": "qualified"
   },
@@ -138,9 +138,54 @@
     "id": "C16",
     "claim": "The published record cannot supply every attempt, including complete losses, and an early local count per entrant excluding subsequent arrivals.",
     "kind": "conditional argument",
-    "basis": "C10, C14 and C15. L02 pp. 230–234, Figs. 1–3 as corrected by L04 p. 965, Tables 1–2. Entry precedes breeding. Conditioning on breeding drops some starters. Local survivors, later arrivals and later breeders cannot be linked for each entry group at a common elapsed time.",
+    "basis": "C10, C14 and C15. L02 pp. 230–234, Figs. 1–3 as corrected by L04 p. 965, Tables 1–2. Entry precedes breeding. Conditioning on breeding drops some starters. Local survivors, later arrivals and later breeders cannot be linked for each entry group at a common elapsed time. L05 pp. 360, 364–369, 371. Selecting the two contributing ancestors excludes three other breeders and all nonbreeders. Even 6505 disappears if we require breeding descendants. See C17–C18.",
     "limit": "Even assuming reliable parentage, missing attempts cannot be scored as zero. Count all entrants before settlement and trace living local founders and descendants retaining the trait, excluding new immigrants. A closed replay supplies that information by design. No sign or necessity follows here.",
     "home": "content/docs/00-introduction.md#daphne",
     "status": "supported"
+  },
+  {
+    "id": "C17",
+    "claim": "Four original breeders bred again in 1984. The three later recruits had survived, but their joint presence on Daphne then is unresolved.",
+    "kind": "biological observation and conditional inference",
+    "basis": "L02 Table 1 p. 232, L04 p. 965, L05 pp. 363–366, 369 Table 3 and Fig. 3. Four breeders with no new breeders of either origin. Three first-season young subsequently bred.",
+    "limit": "Assumes correct identification. Later breeding implies survival through 1984, not continuous residence. L05 pp. 375–376 Table 6 measures persistence only in later nonbreeder samples. A closed population would assume away movement.",
+    "home": "content/docs/00-introduction.md#daphne",
+    "status": "qualified"
+  },
+  {
+    "id": "C18",
+    "claim": "Genetic affinity cannot distinguish local descendants from later arrivals of similar ancestry.",
+    "kind": "inference about a lineage",
+    "basis": "L05 pp. 362, 365–369 Table 4 and Fig. 5. Both local siblings favor the Rábida–Albany proxy, as do 20 of 22 fully typed immigrant breeders. 6509 typed directly, 6501 inferred from 12 offspring.",
+    "limit": "No direct Santiago sample. One compatible father need not be unique. Four of 85 tested offspring mismatch assigned fathers. Unknown local birth treated as immigration. An exact lineage tag in code supplies information that assignment lacks.",
+    "home": "content/docs/00-introduction.md#daphne",
+    "status": "qualified"
+  },
+  {
+    "id": "C19",
+    "claim": "Large-seed mass was already low in 1982 relative to 1981. Small seeds outweighed large in 1983.",
+    "kind": "biological observation",
+    "basis": "L22 pp. 55, 99 Fig. 8.3 upper panel, mg/m² by year. L01 pp. 358–360 Figs. 9–10. L02 p. 237 compares longer periods.",
+    "limit": "Size classes and annual samples cannot supply December Tribulus availability. Neither a falling share nor vines in 1983 date absolute losses before laying.",
+    "home": "content/docs/00-introduction.md#daphne",
+    "status": "qualified"
+  },
+  {
+    "id": "C20",
+    "claim": "The December 1982 Portulaca caterpillar count falls within three earlier wet-season counts.",
+    "kind": "biological observation",
+    "basis": "L02 p. 238. December 61 against 65, 15 and 125 in April 1979, March 1980 and April 1981.",
+    "limit": "Raw counts. Sampling effort and exact days unspecified there. Different months and plants could conceal a local outbreak. No estimate of prey delivered per nest.",
+    "home": "content/docs/00-introduction.md#daphne",
+    "status": "qualified"
+  },
+  {
+    "id": "C21",
+    "claim": "More food for nestlings could have supported later large ground finch broods even with fewer large seeds.",
+    "kind": "inference about a lineage",
+    "basis": "L02 pp. 232, 237–238 Table 1 and L05 Table 3. L06 abstract suggests a resident comparison only. Test provisioning and repeat nesting at matched wet-season duration and adult food access.",
+    "limit": "Requires adequate adult food. A long wet season alone could extend breeding. No brood-specific exposure established. A seed-only program loses nestling diet and a resident population multiplier includes arrivals.",
+    "home": "content/docs/00-introduction.md#daphne",
+    "status": "open"
   }
 ]

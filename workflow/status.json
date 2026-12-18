@@ -2,12 +2,12 @@
   "project": "AdaptiveRadiations",
   "mode": "synthesis",
   "question": "In an adaptive radiation, what evidence would show that a change in resource use on one branch enabled a specialist on another to spread when rare?",
-  "completed": 12,
-  "last": "source_03",
-  "next": "source_04",
-  "remaining": 46,
+  "completed": 14,
+  "last": "source_05",
+  "next": "source_06",
+  "remaining": 44,
   "open": [
-    "Evidence — L05 may refine early recruitment, parentage, losses and immigration. First recruitment year and founding composition remain uncertain. No complete visitor series, matched local mean, isolated breeding cue or measured release from competition. Check food at onset separately from later broods. Lean-season adequacy and feeding order remain unknown.",
+    "Evidence — No complete entry series, matched early local mean, isolated breeding cue or measured release. Founding composition, brood coverage and conflicting 1987 totals limit reconstruction. No December Tribulus stock or brood-specific prey series verified. L06 abstract only. Lean-season adequacy and feeding order remain unknown.",
     "Computation — Check L16’s inconsistent Fig. 4 color key and L17’s typeset Eq. (4) if used. Neither inspected comparison gives the specified finite-interval mean.",
     "Framework — Keep the birds only if they clarify the evidence. If an explicit comparison survives, specify rarity, the common early interval, comparable resource quantities and uncertainty before interpreting growth.",
     "Publication — Confirm the proposed GitHub and site addresses before entering release metadata or offering public links."

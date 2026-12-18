@@ -32,3 +32,23 @@ Finch Communities in a Climatically Fluctuating Environment. In M. L. Cody and J
 <https://doi.org/10.1016/B978-012178075-3/50013-1>
 
 *Inspected edition:* Scan of the 1996 chapter. Citations use printed pages.
+
+---
+
+**Grant, P. R., and Grant, B. R. (2008).**
+
+*How and Why Species Multiply: The Radiation of Darwin’s Finches*. Princeton University Press.
+
+<https://press.princeton.edu/books/paperback/9780691149998/how-and-why-species-multiply>
+
+*Inspected edition:* First paperback printing, 2011. Citations use printed pages.
+
+---
+
+**Grant, P. R., Grant, B. R., and Petren, K. (2001).**
+
+A population founded by a single pair of individuals: establishment, expansion, and evolution. *Genetica*, 112–113, 359–382.
+
+<https://doi.org/10.1023/A:1013363032724>
+
+*Inspected edition:* Scan of the 2001 journal article. Citations use printed pages.

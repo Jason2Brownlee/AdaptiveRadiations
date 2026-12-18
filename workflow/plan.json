@@ -1,25 +1,5 @@
 [
   {
-    "id": "source_04",
-    "phase": "02_evidence",
-    "title": "Critically read one source — L05 — A population founded by a single pair of individuals: establishment, expansion, and evolution",
-    "task": "Inspect the named edition itself. Match uploaded filename to origin using the file, DOI, metadata or verified retrieval. Distinguish a source URL from where this copy came from. Record the inspected range, printed pages, theorem or figure, assumptions, result, limit, strongest objection and what it changes in sources.json and claims.json. Cite only verified material. Add useful reader-ready evidence and its alphabetical bibliography entry together. Avoid a paper-by-paper diary. If access fails, queue only a specific recovery or narrow the claim. Mark whether the passage concerns a biological observation, inference about a lineage, formal model, computational result or analogy. State what would be lost in transferring it to another setting.\nSubject — L05 — A population founded by a single pair of individuals: establishment, expansion, and evolution. Reconcile the pedigree and genetic assignments with L02 Table 1 and the pedigree in L04, using workflow/research/founding.md. The notices correct only Fig. 3. Check when the earliest local young first bred and whether the initial pedigree covers every brood. For the earliest shared interval, can living local descendants and surviving entrants be separated from independent arrivals? Check uncertain parentage, missing birds and losses. Explain how conditioning on later genetic contribution changes the denominator. Do not infer a sex breakdown or use only successful parents.",
-    "done": "a reviewer can find the support and tell exactly how far it reaches",
-    "attach": [
-      "Attach L05_Grant_Grant_Petren_2001.pdf from [Springer](https://link.springer.com/article/10.1023/A:1013363032724) or the same Genetica journal edition (2001), pp. 359–382 including pedigree and census tables."
-    ]
-  },
-  {
-    "id": "source_05",
-    "phase": "02_evidence",
-    "title": "Critically read one source — L06 — Ecological Consequences of an Exceptionally Strong El Niño Event on Darwin’s Finches",
-    "task": "Inspect the named edition itself. Match uploaded filename to origin using the file, DOI, metadata or verified retrieval. Distinguish a source URL from where this copy came from. Record the inspected range, printed pages, theorem or figure, assumptions, result, limit, strongest objection and what it changes in sources.json and claims.json. Cite only verified material. Add useful reader-ready evidence and its alphabetical bibliography entry together. Avoid a paper-by-paper diary. If access fails, queue only a specific recovery or narrow the claim. Mark whether the passage concerns a biological observation, inference about a lineage, formal model, computational result or analogy. State what would be lost in transferring it to another setting.\nSubject — L06 — Ecological Consequences of an Exceptionally Strong El Niño Event on Darwin’s Finches. Align the dates of rainfall, seed samples by size or species, caterpillars and resident counts with initial settlement and later broods. Which observations constrain Tribulus supply at onset? Could increased breeding food account for subsequent output even if the large crop fell? Identify species and units for each estimate.",
-    "done": "a reviewer can find the support and tell exactly how far it reaches",
-    "attach": [
-      "Attach L06_Gibbs_Grant_1987.pdf, [ESA/Wiley](https://doi.org/10.2307/1939865) or JSTOR journal scan, Ecology 68(6), pp. 1735–1746 including sampling dates and figures."
-    ]
-  },
-  {
     "id": "source_06",
     "phase": "02_evidence",
     "title": "Critically read one source — L12 — 40 Years of Evolution: Darwin’s Finches on Daphne Major Island, New Edition — Chapter 6, A Potential Competitor Arrives on Daphne",

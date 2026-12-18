@@ -72,11 +72,15 @@ The largest medium ground finches on Daphne could also extract seeds from the wo
 
 The Grants argue against a decline in competition. Resident numbers weren’t unusually low, and large ground finches had the advantage in contests over food (Grant and Grant, 1996, pp. 372–373). Our program lets residents eat first. That makes sense if they reach a patch before the visitors. A visitor can drive another bird away, but it can’t recover a seed the other bird has eaten. If both arrive together, why give the resident first pick?
 
-A change after December could help feed the young. It couldn’t explain the first egg. Some young from that first season went on to breed on Daphne. The Grants traced them all to a single pair (Grant and Grant, 1995, p. 234, corrected Fig. 3).
+What could the visitors feed their young? In December 1982 the Grants counted 61 caterpillars on *Portulaca*. In three earlier wet seasons they had counted 65, 15 and 125 (Grant and Grant, 1995, p. 238). The December count falls within that range.
 
-Which birds belong in our starting count? When the Grants caught some of the first breeders, they also caught visitors that didn’t stay to breed (Grant and Grant, 1995, p. 233). Starting with the parents leaves those visitors out.
+The mass of large seeds per square meter fell sharply from 1981 to 1982. In 1983 small seeds outweighed large ones (Grant and Grant, 2008, Fig. 8.3, p. 99). Those yearly figures can’t tell us how much *Tribulus* the visitors could find when they nested. Even with fewer large seeds, a later increase in caterpillars could have helped the parents raise another brood. It couldn’t explain the first egg.
 
-The count at the end poses a different problem. Some birds that hatched on Daphne in 1991 were still there in 1992 but didn’t breed until 1993. Counting breeders would miss those birds in 1992 and could include later immigrants (Grant and Grant, 1995, p. 232, Table 1).
+Five large ground finches bred that first season and raised 17 young to fledging. Only three of those young went on to breed on Daphne. The Grants traced all three to one pair (Grant and Grant, 1995, pp. 232, 234, Table 1 and corrected Fig. 3).
+
+Which birds belong in our starting count? If we start with that pair, we use the outcome to choose the starting birds. Even starting with all five breeders leaves out visitors caught alongside them that didn’t stay to breed (Grant and Grant, 1995, p. 233).
+
+Who was still on Daphne in 1984? Four of the original five bred again. The three young that would eventually breed were already alive, but we can’t tell from these records whether all three were on the island then. Two of them formed the only breeding pair in 1986. The third bred in 1987, when new immigrants also bred (Grant et al., 2001, Table 3, pp. 364–366, 369).
 
 Give each group of visitors the same amount of time. How many of them and their descendants are still on Daphne? We’d need that count for every group, even when it was zero. We can’t recover the average change per visitor from these records. Would the visitors have increased on average if the residents had kept their old diet? That remains open.
 

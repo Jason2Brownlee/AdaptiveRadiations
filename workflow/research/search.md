@@ -131,3 +131,7 @@ BP "magnirostris" "1982" breeding "Daphne" males rainfall "competition" 2024 "A 
 BQ "Boag" Grant 1984a 1984b "magnirostris" visitors feeding large seeds Daphne Major dry Tribulus diets foraging 1977 before 1983
 BR "Geospiza magnirostris" "Daphne" counterfactual growth when rare immigration invasion simulation feeding opportunities "competition" beak size resource availability reproduction 1983 finch ecological release
 ```
+
+### Food at settlement, 2026-12-18
+
+Web queries included `"Ecological Consequences of an Exceptionally Strong" Gibbs finches pdf caterpillars 1983 seed biomass`, `"Ecological consequences" "1939865" gibbs pdf princeton researchgate finches full text` and `"How and Why Species Multiply" grant book 2008 doi 9780691149998 Princeton`. PubMed abstract and Wiley metadata only for L06. Wiley full text and JSTOR stable/1939865 yielded no article body. Checked the supplied book separately as L22 against the Princeton paperback listing. Retain the [bounded timing comparison](daphne.md) without requiring the unavailable article.

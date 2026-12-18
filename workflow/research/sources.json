@@ -16,7 +16,7 @@
     "edition": "Evolution 49(2), April 1995, 229–240. https://doi.org/10.1111/j.1558-5646.1995.tb02235.x . Use Fig. 3 from L04 after L03.",
     "file": "THE FOUNDING OF A NEW POPULATION OF DARWIN'S FINCHES.pdf — SHA-256 9f5458562f3cd4fb430ebfeba2a20dcd467d13d25eefed582f36d426a7cf1223",
     "origin": "User attachment inspected 2026-12-18. Wiley margin stamp on p. 230 gives https://onlinelibrary.wiley.com/doi/10.1111/j.1558-5646.1995.tb02235.x and 17/12/2026. PDF title, subject, printed p. 229 and PubMed 28565010 match. The request suggested Oxford. The supplied scan bears a Wiley stamp.",
-    "access": "Entire rendered scan (PDF 1–12, printed 229–240), including Figs. 1–4 and Tables 1–4. Inspected both notices separately. References not independently reviewed here.",
+    "access": "Entire rendered scan (PDF 1–12, printed 229–240), including Figs. 1–4 and Tables 1–4. Inspected both notices separately. References not independently reviewed here. Rechecked pp. 237–238 (PDF 9–10) for seed periods and caterpillar counts in the archived attachment with identical digest.",
     "locators": "Methods pp. 230–231, Immigration Fig. 1 p. 231, Colonization and Demography Fig. 2 and Table 1 p. 232, Mean Morphology p. 233 Table 2, Genetic Structure pp. 234, 237 and Table 4, Fig. 3 p. 234 replaced at L04 p. 965, song pp. 235–236, Causes pp. 237–238. See [founding and recruitment](founding.md).",
     "finding": "Biological observations. Annual visits in 1973–1994, usual disappearance near wet onset, some contemporaries did not stay to breed. First recorded egg December 15, 1982. Local young later bred. Some 1991 young were present in 1992 before breeding in 1993. Same social cue conjecture as L01.",
     "limit": "Nest coverage and marking support local recruitment but do not establish every arrival or fate. Inferred parentage and immigration, inconsistent totals and disputed founding composition. Breeding seasons omit living nonbreeders. No matched local mean. Forced residence removes the decision to depart. Closing the population excludes immigration."
@@ -46,24 +46,24 @@
   {
     "id": "L05",
     "work": "Grant, P. R., Grant, B. R., and Petren, K. (2001). A population founded by a single pair of individuals: establishment, expansion, and evolution.",
-    "edition": "Genetica, pp. 359–382. Springer lists 112, PubMed lists 112–113.",
-    "file": "No file supplied. Web access only.",
-    "origin": "2026-12-18. https://link.springer.com/article/10.1023/A:1013363032724 and https://pubmed.ncbi.nlm.nih.gov/11838776/ · https://doi.org/10.1023/A:1013363032724",
-    "access": "Abstract and selected reference metadata. Subscription body uninspected.",
-    "locators": "Abstract, reference to Grant and Grant 1995a.",
-    "finding": "Follow-up on five initial birds, genetic assignment and continuing immigration. Distinguish an effective founding pair from birds present.",
-    "limit": "Check pedigree and census tables before attributing any increase to descendants. Three males and two females in abstract conflicts with L01 excerpt."
+    "edition": "Genetica 112–113 (2001), 359–382, as printed on p. 359. DOI https://doi.org/10.1023/A:1013363032724",
+    "file": "A population founded by a single pair of individuals.pdf — SHA-256 4b4f20c607f77398e29ff082c55096fbd1f78c520fd85dd0ac42fcf5bbf8dabc",
+    "origin": "User upload inspected 2026-12-18. Printed title, authors, journal, year and pagination match the prior Springer and PubMed records (https://link.springer.com/article/10.1023/A:1013363032724 and https://pubmed.ncbi.nlm.nih.gov/11838776/). Quartz metadata does not identify the download site. Copy origin beyond upload unknown.",
+    "access": "Complete scan available (PDF 1–24). Targeted inspection of printed pp. 359–369, 371, 375–377 and 380. Rechecked L02 pp. 232, 234 and L04 p. 965 against matching archived scans.",
+    "locators": "pp. 360–364 methods and Table 3, Fig. 2. pp. 365–369 Founders, Figs. 3, 5, Table 4, Inbreeding and parentage. p. 371 lost alleles. pp. 375–376 Table 6. See [founding](founding.md).",
+    "finding": "Biological observation and lineage inference. Four repeat breeders in 1984. Two first-season young bred together in 1986 and a third bred in 1987. One inferred contributing pair among five initial breeders. Later immigrant breeders disproportionately match the Santiago proxy.",
+    "limit": "Original five untyped. Partial paternal reconstruction and sparse proxy samples. Table 3 conflicts with p. 369 in 1987. Even marked recruits and later persistence samples cannot identify every early local survivor. Restricting entry to contributing ancestors selects on success. A closed program removes later arrivals and departure."
   },
   {
     "id": "L06",
     "work": "Gibbs, H. L., and Grant, P. R. (1987). Ecological Consequences of an Exceptionally Strong El Niño Event on Darwin’s Finches.",
     "edition": "Ecology 68(6), 1735–1746.",
     "file": "No file supplied. Web access only.",
-    "origin": "2026-12-18. https://esajournals.onlinelibrary.wiley.com/doi/10.2307/1939865 and https://pubmed.ncbi.nlm.nih.gov/29357173/ · https://doi.org/10.2307/1939865",
-    "access": "Abstract only.",
-    "locators": "Abstract, food and recruitment paragraphs.",
-    "finding": "Event-wide changes in seed biomass and composition, caterpillars and breeding. The account identifies first breeding of the large ground finch.",
-    "limit": "Align measurements to onset. Do not transfer fortis and scandens population multipliers to magnirostris or total biomass to Tribulus."
+    "origin": "Source https://doi.org/10.2307/1939865 . Inspected indexed PubMed abstract https://pubmed.ncbi.nlm.nih.gov/29357173/ and Wiley metadata 2026-12-18. No article copy retrieved.",
+    "access": "Abstract only. Wiley full text and JSTOR yielded no article body.",
+    "locators": "Abstract, rainfall through immigration. No printed page, method, table or figure independently inspected. PubMed ends at 1746 despite L22 p. 182 listing 1741.",
+    "finding": "Biological observations screened only. Event-wide rain and seed shifts, abundant caterpillars and repeated breeding. See [units by species](daphne.md).",
+    "limit": "Peak dates and sample denominators unverified. Resident output cannot estimate visitor growth. A higher small-seed share allows several absolute large-seed trajectories. No public technical claim from this abstract."
   },
   {
     "id": "L07",
@@ -229,5 +229,16 @@
     "locators": "Definition of consortium and Results, Numerical results, opening simulation description.",
     "finding": "The simulations test resistance to metabolic invaders under fixed supply.",
     "limit": "Excluded for this question. Stable coexistence under repeated challenge answers a different question from early net change for a particular founder."
+  },
+  {
+    "id": "L22",
+    "work": "Grant, P. R., and Grant, B. R. (2008). How and Why Species Multiply: The Radiation of Darwin’s Finches.",
+    "edition": "Princeton University Press. Third printing, first paperback, 2011. ISBN 978-0-691-14999-8. https://press.princeton.edu/books/paperback/9780691149998/how-and-why-species-multiply",
+    "file": "How and Why Species Multiply.pdf — SHA-256 d82ce2a7c66fdc5b3245e0dfb42d328bcac25a917fe08eec0ba62d7c0f22495b",
+    "origin": "User attachment 2026-12-18. Title and copyright pages match Princeton paperback listing. Download route unknown.",
+    "access": "Selected passages and rendered Fig. 8.3. Separate synthesis of overlapping field records.",
+    "locators": "pp. iii–iv, 38, 52 Fig. 5.5 caption, 55, 68, 99 Fig. 8.3 upper panel, 182 Gibbs and Grant 1987a (PDF 4–5, 61, 75, 78, 91, 122, 237).",
+    "finding": "Biological observations. Large-seed mass already low in 1982. Small seeds outweigh large in 1983. Vines covered Tribulus. Separate breeding food from adult seed access.",
+    "limit": "Annual size classes cannot date local depletion. Page 38 compresses parental deaths in conflict with the 1984 breeding record if read as deaths before that season. Prefer L05 Table 3. See [comparison](daphne.md)."
   }
 ]

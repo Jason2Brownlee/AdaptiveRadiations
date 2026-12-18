@@ -295,3 +295,51 @@ Clarified [finding 2](research/reviews/001_scope.md) beside the [definition of s
 
 - content/docs/00-introduction.md
 - content/docs/98-references.md
+
+## 13. [Critically read one source — L05 — A population founded by a single pair of individuals: establishment, expansion, and evolution](prompts/02_evidence/source_04.md)
+
+[Who was alive in 1984?](research/founding.md) — First local young bred in 1986. Later breeding establishes survival through 1984 but cannot locate every survivor then.
+
+**Decisions**
+
+- Replace the prior by-1987 bound with the dated 1986 pair. Keep all entrants in the denominator. Leave conflicting 1987 counts and founding composition unresolved.
+
+**Checks**
+
+- Matched L05 scan to the journal record. Rechecked L02 Tables 1 and 4 and L04 against archived copies with matching hashes. Compared L05 Table 3 with named pairings and checked genetic and persistence samples.
+
+**Open**
+
+- Evidence — No complete entry series, matched early local mean, isolated breeding cue or measured release. Founding composition, brood coverage and conflicting 1987 totals limit reconstruction. Check food at onset separately from later broods. Lean-season adequacy and feeding order remain unknown.
+- Computation — Check L16’s inconsistent Fig. 4 color key and L17’s typeset Eq. (4) if used. Neither inspected comparison gives the specified finite-interval mean.
+- Framework — Keep the birds only if they clarify the evidence. If an explicit comparison survives, specify rarity, the common early interval, comparable resource quantities and uncertainty before interpreting growth.
+- Publication — Confirm the proposed GitHub and site addresses before entering release metadata or offering public links.
+
+**Manual**
+
+- content/docs/00-introduction.md
+- content/docs/98-references.md
+
+## 14. [Critically read one source — L06 — Ecological Consequences of an Exceptionally Strong El Niño Event on Darwin’s Finches](prompts/02_evidence/source_05.md)
+
+[What could feed a later brood?](research/daphne.md) — L06 abstract only. December prey counts and annual seed mass leave food at settlement unresolved.
+
+**Decisions**
+
+- Narrow the claim to L02 and L22. Retain L05 dated breeders over L22’s compressed mortality account. Keep L06 estimates out of the book.
+
+**Checks**
+
+- Matched L22 printing and inspected Fig. 8.3. Rechecked L02 pp. 237–238 by digest. Compared L06 abstract with dated sampling and breeding records. Restored bibliography order.
+
+**Open**
+
+- Evidence — No complete entry series, matched early local mean, isolated breeding cue or measured release. Founding composition, brood coverage and conflicting 1987 totals limit reconstruction. No December Tribulus stock or brood-specific prey series verified. L06 abstract only. Lean-season adequacy and feeding order remain unknown.
+- Computation — Check L16’s inconsistent Fig. 4 color key and L17’s typeset Eq. (4) if used. Neither inspected comparison gives the specified finite-interval mean.
+- Framework — Keep the birds only if they clarify the evidence. If an explicit comparison survives, specify rarity, the common early interval, comparable resource quantities and uncertainty before interpreting growth.
+- Publication — Confirm the proposed GitHub and site addresses before entering release metadata or offering public links.
+
+**Manual**
+
+- content/docs/00-introduction.md
+- content/docs/98-references.md
