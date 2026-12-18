@@ -2,7 +2,7 @@
 
 [Research record](../research/README.md) · [Recorded runs](results/) · [Source](src/)
 
-The [digital birds](../../content/docs/01-enabled-spread.md#sec-1-3) are a thought experiment. No study or run has been specified. Use this runner only if a calculation can settle a named uncertainty. When a study is implemented, document the runtime, dependencies and result path here.
+The [digital birds](../../content/docs/01-enabled-spread.md#sec-1-3) are a thought experiment. The [computation decision](../research/computation.md) establishes why no experimental branch is needed: the exact trace and derivations settle the conditional predictions, while the historical comparison requires missing observations. No study or run has been specified. The model guide below remains available if a new discriminating test becomes warranted.
 
 ## Interface for the implementing chat
 

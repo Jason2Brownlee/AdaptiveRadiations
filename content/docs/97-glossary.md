@@ -32,13 +32,21 @@ description: "Definitions and notation used in the comparisons of rare-type grow
 
 **Net per-capita growth rate.** The instantaneous continuous change in abundance divided by abundance, with units of inverse time. Its sign alone need not determine finite count change; see [§3.4](03-predicting-growth.md#sec-3-4).
 
+**Open-ended evolution.** Here, the motivating prospect of continued emergence of new ways of making a living. We test only whether one resident change can enable an already specified type to spread; we supply neither a criterion nor evidence for sustained novelty.
+
 **Rare.** A type present at a small share of the living population, according to a criterion specified before the comparison. At most 10% at each defined census is the criterion for the invented bird examples, not a general biological threshold.
 
 **Remainder.** Food left after consumption. It can be calculated before feeding when the stocks, requests and acquisition rules are known, but measured only after feeding.
 
 **Resident.** An organism already in the population before the focal founders are introduced.
 
+**Resource opportunity.** Here, a specified existing resource or interaction that may permit a particular focal type to increase under stated conditions. A change in that access is not a new resource, a general ecological niche definition or evidence of persistence.
+
 **Resource overlap.** The ability of different types to use the same resource. It permits competition for limited supplies but does not by itself establish a shortage or its demographic effect.
+
+**Specialist.** A type whose use or performance is concentrated on some resources or conditions. In the digital birds and the obligate nutrient example the focal type uses only one category by stipulation; the finches’ observed diets are not exclusive.
+
+**Species and type.** Biological species names identify the studied finches; their shared ancestry is separate from evidence of a diet shift. Computational types label stipulated feeding or reproductive strategies, not species defined by descent or reproductive isolation.
 
 **Speciation.** Formation of distinct species. A dietary difference, establishment in a new locality or an early increase in numbers is not sufficient evidence of speciation.
 
@@ -53,6 +61,7 @@ description: "Definitions and notation used in the comparisons of rare-type grow
 
 ### Bird feeding and site contests
 
+- $N_G$: number of generalist residents in the fixed-request bird example.
 - $Q_l$: total resident requests for large-seed food in food units.
 - $R_l$: large-seed food remaining after residents feed, in food units.
 - $A_l$: focal intake of large-seed food, in food units.

@@ -11,7 +11,7 @@ Suppose you write a program in which creatures compete for food. You choose the 
 
 One reason to study adaptive radiations is to ask how descendants of a common ancestor came to make a living in so many different ways. Which opportunities were there from the start? Could the activities of one group have opened an opportunity for another?
 
-In a simulation, we can introduce a few large-seed specialists among their ancestors. Then we can replace some ancestors with an equal number of birds that prefer small seeds and try again. Do the newcomers increase in number only after the switch?
+In a program, we can introduce a large-seed specialist among generalist residents. In a copy of the same starting population, we can replace some residents with an equal number of birds that prefer small seeds and introduce the same specialist. Does it increase in number on average only after the switch?
 
 How little does a programmer need to know before the birds feed? A single measure of demand for large seeds might tell us whether the newcomer will spread. What evidence would tell us whether a change in diet actually enabled it to spread in an adaptive radiation?
 

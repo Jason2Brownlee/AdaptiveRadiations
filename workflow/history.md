@@ -801,3 +801,54 @@ Established [Chapter 3](../content/docs/03-predicting-growth.md): an exact focal
 - content/docs/01-enabled-spread.md
 - content/docs/02-daphne-major.md
 - content/docs/03-predicting-growth.md
+
+## 32. [Decide whether computation would change the answer](prompts/03_framework/compute.md)
+
+[Computation decision](research/computation.md): no experimental branch. The exact bird comparisons, mean-outcome laws, site expectation and local nutrient counterexample settle the conditional information question. The historical necessity comparison lacks independent access, readiness/departure and local count observations; another run would not identify it. Retained the public traces and derivations as testable exact controls.
+
+**Decisions**
+
+- Set experiment=false; omit protocol, implementation, protocol review, execution, results and result review. Continue with the existing synthesis, not a new model or study.
+- Considered L16 site competition and L17 nutrient dynamics before declining computation: a specified matched site sample or fixed finite-time interval would permit further conditional forecasts, but neither is required to change the current answer. No numerical result substitutes for a missing historical observation.
+- Preserve the manuscript unchanged: Table 3.1, Chapter 1 controls, Section 3.2 and Appendix B already carry the testable trace and proofs. Record exact check cases and reopen criteria in the computation decision.
+
+**Checks**
+
+- Confirmed workflow/next.md and issued report ID compute; ran make begin before edits.
+- Hand-checked primary feeding and adversarial variants, threshold equivalence and equality boundary, both C05 laws and rarity, neutral site expectation, and Appendix B initial effort and opposite derivative signs. Prior exact executable checks from review 006 are inherited, not repeated.
+- Compared the historical missing observations with the conditional predictions and candidate tests from L16/L17 using the current chapters and existing evidence; no new publication inspection, model run or fit.
+
+**Open**
+
+- Evidence — L05 denominator correction independently verified and recheck closed. Wider Table 4 total (111), Fig. 5 report (113, single Genovesa case not displayed) and prose sample (117) remain unreconciled; no common denominator used. L23 plot discrepancy remains unresolved but explicitly excluded as support for the caption.
+- Evidence — Missing matched local counts per entrant (including losses and later arrivals separated), absolute resource removal and intake before response, comparable conditions with and without reallocation, and timing of breeding/food/departure cues. Retain access and timing limits in Appendix A. Conflict in 1987 totals, pedigree coverage, sex breakdown and death/origin inferences cannot be repaired from the recorded samples; do not use them to estimate growth. L06 abstract only; L12 2024 uninspected; narrowed claims require neither.
+- Publication — Confirm the proposed GitHub and site addresses before entering release metadata or offering public links.
+- Framework — Predeclare common intervals, information access, rarity bounds and introduction rules in any actual comparison; retain all outcomes and report exits from rarity. Historical causal signs remain unresolved.
+
+## 33. [Reconcile the entire technical argument](prompts/05_stability/integrate.md)
+
+[Integrated argument and disposition map](research/argument.md): the three chapters now connect matched entrant-count growth, the unresolved Daphne causal comparison, and the cheapest sufficient conditional model. Promoted the exact fixed-food readiness rival to Chapter 2 Table 2.2 (C37), kept the distinct stock/density/demand reversal in Chapter 1, clarified cohort membership, denominators and the model inputs, and published supporting site/continuous balance and constant-allocation deductions. Shortened duplicated Appendix A transfer and Chapter 1 feeding details. Historical necessity remains unidentified; no new source or evolutionary run.
+
+**Decisions**
+
+- Retain synthesis, one founding episode, existing title and question; ordinary competition is sufficient for the conditional examples, not identified as the natural cause.
+- C37 has a separate home in §2.5 (readiness changes local retention with equal acquisition); C36 remains §1.4 (later conditions change resource access). No species rule or new resource category.
+- Use one canonical feeding trace and model derivations in Chapter 3, detailed source methods/denominator disputes in Appendix A, finite counterexample in Appendix B; the introduction and synopsis motivate rather than establish results. Updated future chapter-specific prompts and brief without changing their order.
+
+**Checks**
+
+- Confirmed integrate in current next prompt; make begin captured baseline before edits. Read current manuscript and evidence/claim/source records, topical notes, selection/search, example/computation, reconciliation and prior reviews. Inherited existing source checks; no original source PDF supplied or re-inspected.
+- Verified the exact feeding rows and later matched supply/density/demand pairs, fixed-food readiness counts and rarity, C05 signs, neutral site expectation, nutrient constant-allocation and Appendix B derivative arithmetic, and the L05 printed-count sums using arithmetic checks. No numerical ODE integration, evolutionary simulation or field replication.
+- Checked terminology and claim destinations against current pages; staged manual introduction and synopsis edits with bulk changes for integrated chapters, Appendix A, glossary and workflow.
+
+**Open**
+
+- Evidence — L05 denominator correction independently verified and recheck closed. Wider Table 4 total (111), Fig. 5 report (113, single Genovesa case not displayed) and prose sample (117) remain unreconciled; no common denominator used. L23 plot discrepancy remains unresolved but explicitly excluded as support for the caption.
+- Evidence — Missing matched local counts per entrant (including losses and later arrivals separated), absolute resource removal and intake before response, comparable conditions with and without reallocation, and timing of breeding/food/departure cues. Retain access and timing limits in Appendix A. Conflict in 1987 totals, pedigree coverage, sex breakdown and death/origin inferences cannot be repaired from the recorded samples; do not use them to estimate growth. L06 abstract only; L12 2024 uninspected; narrowed claims require neither.
+- Publication — Confirm the proposed GitHub and site addresses before entering release metadata or offering public links.
+- Framework — Predeclare common intervals, information access, rarity bounds and introduction rules in any actual comparison; retain all outcomes and report exits from rarity. Historical causal signs remain unresolved.
+
+**Manual**
+
+- content/docs/_index.md
+- content/docs/00-introduction.md

@@ -6,11 +6,11 @@ description: "Could a change in diet on one branch of an adaptive radiation have
 
 *Could the second specialist have spread before the first evolved?*
 
-The appeal of open-ended evolution is the prospect of writing a program in which new ways of making a living keep arising. Could the ways in which existing organisms live change which other ways of living are possible? We can start by asking whether that can happen even once.
+The appeal of open-ended evolution is the prospect of writing a program in which new ways of making a living keep arising. Could the ways in which existing organisms live change which other ways of living are possible? We can start with one smaller question: can a change in how residents make a living turn a type that could not increase on average into one that can? That would be a change in the early growth prospects of an already specified type, not evidence that innovation keeps occurring.
 
 Imagine a population of digital birds. Each day you scatter small and large seeds. The supply of each stays the same from one day to the next. The birds eat, reproduce and die. Their offspring inherit how well they handle each size of seed, with occasional changes.
 
-The first birds are generalists. They eat both kinds of seed. Then a bird appears that cracks small seeds quickly but struggles with large ones. Its descendants become common. Many generations later, a different specialist appears. It thrives on large seeds.
+Imagine that the first birds are generalists that eat both kinds of seed. A bird appears that cracks small seeds quickly but struggles with large ones. Its descendants become common. Many generations later, a different specialist appears and thrives on large seeds. We will test the proposed effect of the first change, not simulate that evolutionary history.
 
 You wrote the program. You know there have been large seeds on the ground since the first day.
 

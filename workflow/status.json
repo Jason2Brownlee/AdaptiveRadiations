@@ -2,15 +2,14 @@
   "project": "AdaptiveRadiations",
   "mode": "synthesis",
   "question": "In an adaptive radiation, what evidence would show that a change in resource use on one branch enabled a specialist on another to spread when rare?",
-  "completed": 31,
-  "last": "adversary",
-  "next": "compute",
-  "remaining": 42,
+  "completed": 33,
+  "last": "integrate",
+  "next": "foundation_review",
+  "remaining": 34,
   "open": [
     "Evidence — L05 denominator correction independently verified and recheck closed. Wider Table 4 total (111), Fig. 5 report (113, single Genovesa case not displayed) and prose sample (117) remain unreconciled; no common denominator used. L23 plot discrepancy remains unresolved but explicitly excluded as support for the caption.",
     "Evidence — Missing matched local counts per entrant (including losses and later arrivals separated), absolute resource removal and intake before response, comparable conditions with and without reallocation, and timing of breeding/food/departure cues. Retain access and timing limits in Appendix A. Conflict in 1987 totals, pedigree coverage, sex breakdown and death/origin inferences cannot be repaired from the recorded samples; do not use them to estimate growth. L06 abstract only; L12 2024 uninspected; narrowed claims require neither.",
     "Publication — Confirm the proposed GitHub and site addresses before entering release metadata or offering public links.",
-    "Computation — Chapter 3 and Appendix B establish conditional forecasts; no matching L16 or L17 field/rare-focal outcomes measured. If computation is subsequently contemplated, determine if it can change the synthesis; no need to rerun an exact example or either published model merely to illustrate the rule.",
     "Framework — Predeclare common intervals, information access, rarity bounds and introduction rules in any actual comparison; retain all outcomes and report exits from rarity. Historical causal signs remain unresolved."
   ]
 }

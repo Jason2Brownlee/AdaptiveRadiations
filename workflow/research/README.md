@@ -1,6 +1,6 @@
 # Research record
 
-[Working agreement](../project.md) · [Brief](brief.json) · [Running example](example.md) · [Search](search.md) · [Sources](sources.md) · [Claims](claims.md) · [Models](../models/README.md) · [History](../history.md)
+[Working agreement](../project.md) · [Brief](brief.json) · [Integrated argument](argument.md) · [Running example](example.md) · [Search](search.md) · [Sources](sources.md) · [Claims](claims.md) · [Models](../models/README.md) · [History](../history.md)
 
 ## Choose the primary question
 

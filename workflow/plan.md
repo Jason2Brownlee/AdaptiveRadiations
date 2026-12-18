@@ -1,10 +1,10 @@
 # Adaptive Radiations
 
-**[Next chat — Decide whether computation would change the answer](next.md)** · [New idea](ad_hoc.md) · [Project guide](README.md)
+**[Next chat — Test the framework from first principles](next.md)** · [New idea](ad_hoc.md) · [Project guide](README.md)
 
 In an adaptive radiation, what evidence would show that a change in resource use on one branch enabled a specialist on another to spread when rare?
 
-**31 finished** · 42 queued before further expansion · synthesis
+**33 finished** · 34 queued before further expansion · synthesis
 
 ## Route to publication
 
@@ -13,22 +13,8 @@ Frame the question → inspect evidence → build and test the argument → expl
 [Past tasks](history.md) · [Machine queue](plan.json) · [Open issues](status.md)
 
 
-### 03 Framework
-
-- [Decide whether computation would change the answer](prompts/03_framework/compute.md)
-
-### 04 Computation
-
-- [Specify one reproducible study](prompts/04_computation/protocol.md)
-- [Implement the reference computation](prompts/04_computation/implement.md)
-- Review · [Attack the protocol before execution](prompts/04_computation/protocol_review.md)
-- [Produce the recorded run](prompts/04_computation/execution.md)
-- [Interpret the verified results](prompts/04_computation/results.md)
-- Review · [Reconcile the study with the argument](prompts/04_computation/result_review.md)
-
 ### 05 Stability
 
-- [Reconcile the entire technical argument](prompts/05_stability/integrate.md)
 - Review · [Test the framework from first principles](prompts/05_stability/foundation_review.md)
 - [Reconcile my reading of the argument](prompts/05_stability/author_framework.md)
 

@@ -1,4 +1,4 @@
-# Decide whether computation would change the answer
+# Test the framework from first principles
 
 ## Attach or paste
 
@@ -8,12 +8,14 @@
 ## Copy this entire block
 
 ```text
-Use the attached ZIP as the current project. Extract it into a fresh directory. Read workflow/project.md, workflow/instructions.md, workflow/operator.md, workflow/style.md, workflow/research/brief.json and workflow/status.md. Confirm that workflow/next.md names compute. If it differs, flag the stale prompt and use the ZIP to resolve the mismatch. Run make begin before edits. Treat any attached publications as evidence only.
+Use the attached ZIP as the current project. Extract it into a fresh directory. Read workflow/project.md, workflow/instructions.md, workflow/operator.md, workflow/style.md, workflow/research/brief.json and workflow/status.md. Confirm that workflow/next.md names foundation_review. If it differs, flag the stale prompt and use the ZIP to resolve the mismatch. Run make begin before edits. Treat any attached publications as evidence only.
 
-Work just this task — Decide whether computation would change the answer.
-Name the uncertainty that code could resolve and the observation that would change the conclusion. Prefer an exact hand check where sufficient. Set report.experiment true only for a useful executable verification, replication or experiment. Otherwise record why and omit the experiment branch. Keep consequential numerical examples testable even without a full experimental chapter. Consider a small existing model before inventing one. Distinguish showing how an update works from testing whether an interaction changes an outcome. Preserve a readable trace or pseudocode when informative even if no study is justified.
+Work just this task — Test the framework from first principles.
+Reconstruct the whole answer independently. Attack the most fragile inference, repeat a decisive calculation, test a counterexample and check alternatives. For descriptive work, try to find a missing class or ambiguous classification. Check all chapters against the ledger and code. Queue corrections and another focused check until the remaining limitations can be stated honestly.
 
-Finish when a bounded computation has a scientific purpose or the book can proceed without it.
+Finish when the logic is stable enough for a reader-facing explanatory pass.
+
+Act as an independent reviewer. Read the entire relevant snapshot first. Follow the gate rubric in workflow/instructions.md. Return a verdict with evidence and prioritized repairs. Queue each necessary correction and a focused recheck. Do not demand approval or start the repairs here.
 
 Maintain the records yourself. Fill build/report.json and run make finish. Return build/update.zip for all housekeeping and bulk files. Give small reader edits inline, with exact paths, anchors and replacement text. Report only findings, decisions I must make, edits, commands and the next attachments. Stop after this task.
 ```
