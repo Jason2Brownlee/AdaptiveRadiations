@@ -125,22 +125,22 @@
     "work": "Grant, P. R., and Grant, B. R. (2024). 40 Years of Evolution: Darwin’s Finches on Daphne Major Island, New Edition.",
     "edition": "Princeton University Press, 2024 paperback ISBN 9780691263229. JSTOR new edition chapter previews.",
     "file": "No file supplied. Web access only.",
-    "origin": "2026-12-18. https://press.princeton.edu/books/paperback/9780691263229/40-years-of-evolution and https://www.jstor.org/stable/jj.14996054 · https://doi.org/10.2307/jj.14996054.12",
+    "origin": "2026-12-18. https://press.princeton.edu/books/paperback/9780691263229/40-years-of-evolution and https://www.jstor.org/stable/jj.14996054 · https://doi.org/10.2307/jj.14996054.12 · 2026-12-18 https://www.degruyterbrill.com/document/doi/10.1515/9780691263236-010/html confirms chapter identity and pagination, full text restricted. JSTOR chapter unavailable on retry.",
     "access": "Publisher metadata and JSTOR openings only.",
     "locators": "Ch. 6, A Potential Competitor Arrives on Daphne, pp. 103–121. Ch. 7, Competition and Character Displacement, pp. 122–139, https://doi.org/10.2307/jj.14996054.13.",
     "finding": "The book treats founding and the later effect on fortis separately. Check for revised interpretation of the trigger and further records.",
-    "limit": "No chapter body inspected. Use new edition pagination. Shared field series with L01–L07."
+    "limit": "No 2024 body comparison possible. The uploaded scan is L23. Do not attribute its wording or findings to L12."
   },
   {
     "id": "L13",
     "work": "Lamichhaney, S., et al. (2015). Evolution of Darwin’s finches and their beaks revealed by genome sequencing.",
-    "edition": "Nature 518, 371–375. Journal PDF mirror and PubMed identity.",
-    "file": "No file supplied. Web access only.",
-    "origin": "2026-12-18. https://spider.art.coocan.jp/studycenter/pdffiles/finch2015.pdf and https://pubmed.ncbi.nlm.nih.gov/25686609/ · https://doi.org/10.1038/nature14181",
-    "access": "Selected PDF text and extracted figure labels.",
-    "locators": "Genome-based phylogeny, Fig. 1a–b and adjoining gene-flow discussion.",
-    "finding": "Places both taxa among related ground finches. Gene flow complicates a simple tree. Pair this with feeding evidence from L08 and L01.",
-    "limit": "Figure labels indicate fortis from Daphne and magnirostris from Genovesa. No local pedigree, exclusive sister relationship or founding date follows."
+    "edition": "Nature 518(7539), 371–375, 19 February 2015. DOI https://doi.org/10.1038/nature14181 printed on p. 371. Issue checked against https://pubmed.ncbi.nlm.nih.gov/25686609/.",
+    "file": "Evolution of Darwin's finches and their beaks revealed by genome sequencing.pdf",
+    "origin": "User upload, 2026-12-18. Five-page scan matched by title, byline, DOI and printed folios. Xelo metadata gives no download location. SHA-256 ac1e8524cf7de54fe8b859609a57b2b670385ea5ad9d12aa6f383f7e9b0206ba. Earlier lead https://spider.art.coocan.jp/studycenter/pdffiles/finch2015.pdf is not established as its origin. Separately consulted same article with Methods at https://mobot-biodiversity-jc.weebly.com/uploads/1/8/6/0/18603232/lamichhaney_etal_2015.pdf on 2026-12-18.",
+    "access": "Selected passages. Visually inspected scan pp. 371–372 and upper p. 373 (PDF 1–3), final folio p. 375. Separate web text for Methods and p. 373. No independent analysis of sequences or verification of Extended Data Table 2.",
+    "locators": "P. 371 sampling, sequencing and Genome-based phylogeny. P. 372 Fig. 1a–b map, tree and legend, network and dating cautions, Fig. 2a–b. P. 373 gene flow and ALX1 discussion. Online Methods (PDF 6), Study samples, Estimation of genetic distance and phylogeny reconstruction, ABBA–BABA analysis.",
+    "finding": "Lineage inference. Among 120 resequenced birds covering 15 finch species and two outgroups, trace fortis_M (Daphne, two tips) and magnirostris_G (Genovesa, five tips) back to a shared ground-finch node also containing other taxa. The latter sample groups with Española conirostris. Fig. 1b says all autosomal sites. Methods specify FastTree approximate maximum likelihood on variable positions, with local Shimodaira–Hasegawa support. Treat as a genome-wide autosomal summary. The parallel neighbour-net uses pairwise genetic distances. See C26–C27.",
+    "limit": "Assumes sampled genomes inform broader relationships. Shared ancestral variation and gene exchange can give different histories across the genome. Local support under one tree cannot exclude either. Fig. 2a reuses the topology and dates are minima under ignored gene flow. Neither direct descent nor a unique sister pair, Daphne pedigree, timing of diet change or local release follows. Keep the L08 feeding comparison separate from the sample islands."
   },
   {
     "id": "L14",
@@ -167,24 +167,24 @@
   {
     "id": "L16",
     "work": "Mills, C. G., Allen, R. J., and Blythe, R. A. (2020). Resource spectrum engineering by specialist species can shift the specialist-generalist balance.",
-    "edition": "Theoretical Ecology 13, 149–163. Springer HTML, online 24 July 2019.",
-    "file": "No file supplied. Web access only.",
-    "origin": "2026-12-18. https://link.springer.com/article/10.1007/s12080-019-00436-8 · https://doi.org/10.1007/s12080-019-00436-8",
-    "access": "Selected article passages and caption.",
-    "locators": "Model definition, comparison invoking Eq. 1 immediately before Fig. 4, caption and interpretation.",
-    "finding": "Compares site replication probabilities of a hypothetical invader in all-generalist and assembled communities. Reports little effect for an extreme specialist. Generalists can lose ground.",
-    "limit": "One-site probability and community composition differ from mean early count change. Prose and Fig. 4 caption reverse the color assignments. Verify before using curves."
+    "edition": "Theoretical Ecology 13 (2020), 149–163. Typeset journal PDF, published online 24 July 2019. https://doi.org/10.1007/s12080-019-00436-8",
+    "file": "Resource spectrum engineering by specialist species can shift the specialist-generalist balance.pdf — SHA-256 be8ffc4d325e130ef815ca8d63eb48816d01cb0453a6045250f1e1f1fac32f49",
+    "origin": "User attachment inspected 2026-12-18. Title and DOI in PDF metadata agree with printed p. 149, which gives all three authors and journal pagination. Download route unknown. Earlier HTML screening at https://link.springer.com/article/10.1007/s12080-019-00436-8 is separate.",
+    "access": "Full PDF available. Inspected selected passages on printed pp. 149, 151–156, 158–159 (PDF 1, 3–8, 10–11). Checked rendered pp. 151 and 155. No code or simulation rerun.",
+    "locators": "p. 151 Eqs. 1–2 and update, p. 152 Fig. 1 and dispersal, p. 153 Eqs. 3–4, pp. 154–155 Fig. 3d–f and interpretation, pp. 155–156 Fig. 4a–d and adjacent prose, pp. 158–159 stepped case and mechanism discussion.",
+    "finding": "Formal model and computational comparison. At fixed site condition E, changing competitors changes the denominator. Equal integrated effort leaves local competition free to vary. Fig. 4a retains a narrow peak with visible height differences. Panel d shows gains and losses across E. Fig. 3d–e changes the strategy pool and shifts dominance from mild specialists to generalists when extreme and intermediate specialists are excluded. Relative disadvantage can explain a shift without improved reproduction by the focal extreme specialist.",
+    "limit": "Caption p. 155 assigns green to assembled and purple to generalists. Text p. 156 reverses them. Near-flat generalist baseline in d fits the caption by Eq. 2. Omit colors. One endpoint, no explicit probe insertion convention or matched site totals of success. The stepped succession on p. 158 offers a possible later indirect benefit under different conditions. Neither proves a threshold crossing. Keep site allocation separate from food depletion, adult survival and lineage history. See C29–C31."
   },
   {
     "id": "L17",
     "work": "Posfai, A., Taillefumier, T., and Wingreen, N. S. (2017). Metabolic Trade-Offs Promote Diversity in a Model Ecosystem.",
-    "edition": "Physical Review Letters 118, 028103. Princeton repository journal PDF.",
-    "file": "No file supplied. Web access only.",
-    "origin": "2026-12-18. https://oar.princeton.edu/bitstream/88435/pr1sj19q6d/1/Metabolic_trade_offs_model_ecosystem.pdf · https://doi.org/10.1103/PhysRevLett.118.028103",
-    "access": "Selected PDF text. Equation layout flattened in extraction.",
-    "locators": "Fig. 1, Eqs. (2)–(4) and assumptions leading to (4), discussion of total population.",
-    "finding": "Growth under the symmetric fast-resource approximation depends on supply and population-weighted effort by resource. A fixed per-cell allocation budget permits different allocations.",
-    "limit": "Continuous dynamics and positive denominators. Enzyme capacity differs from requested meals. Verify typeset equation before numerical use. No finch or finite-replay estimate."
+    "edition": "Physical Review Letters 118(2), 028103, printed pp. 028103-1–028103-5 (published 12 January 2017, issue ending 13 January). Typeset journal PDF. https://doi.org/10.1103/PhysRevLett.118.028103",
+    "file": "Metabolic Trade-Offs Promote Diversity in a Model Ecosystem.pdf — SHA-256 a0cec8aab5080e9abee63edccd7091e4a2a3bd617f9b94c098be8d052464b245",
+    "origin": "User attachment inspected 2026-12-18. Printed title, authors, journal, article number and DOI on p. 028103-1 match the selected edition. Actual download route unknown; earlier Princeton repository screening https://oar.princeton.edu/bitstream/88435/pr1sj19q6d/1/Metabolic_trade_offs_model_ecosystem.pdf is separate and does not identify the origin of this copy.",
+    "access": "Full five-page journal PDF inspected in extracted text (PDF 1–5); rendered PDF pages 2–3 visually checked for Eqs. (2)–(5) and Figs. 1–3. Supplemental proofs, figures and simulations not independently inspected or rerun.",
+    "locators": "028103-1 Eq. (1), weighted enzyme budget and fast resources; 028103-2 Eqs. (2)–(4), Fig. 1, total population balance; 028103-3 Figs. 2–3 and Eq. (5) (reported fixed-point set/attractor); 028103-4 fluctuating supplies and separately defined stochastic birth-death-immigration process; 028103-5 limitations and discussion.",
+    "finding": "Formal model: common fixed enzyme budget, well-mixed substitutable nutrient contributions, fast-resource balances with zero degradation, symmetric costs and values yield Eq. (4). Aggregate resource-specific effort determines per-enzyme uptake. Authors report total population obeys dN/dt=S−δN, and Fig. 3 shows altered equilibrium coexistence when a strategy is added; Eq. (5) reports the coexistence fixed-point set under their convex-hull condition. Our independent deduction gives an instantaneous threshold for an obligate specialist and a trajectory integral for the finite interval (C32–C34).",
+    "limit": "Strongest objection: capacity is not food requests, and a fast flux balance need not exist for arbitrarily small aggregate capacity (e.g. bounded Monod uptake). Fig. 3 adds a strategy rather than replacing residents at equal count; neither rare-founder rate reversal nor the brief’s paired finite mean is measured. Positive initial rate may change as competition changes. The stochastic fixed-N process on p. 028103-4 is a distinct update and its trials include extinction. No evidence for Daphne, genealogy or actual diet shift. Transfer requires validated supply, capacity/request, intake and demographic rules; no proof of persistence or historical causation. See C32–C35."
   },
   {
     "id": "L18",
@@ -240,5 +240,16 @@
     "locators": "pp. iii–iv, 38, 52 Fig. 5.5 caption, 55, 68, 99 Fig. 8.3 upper panel, 182 Gibbs and Grant 1987a (PDF 4–5, 61, 75, 78, 91, 122, 237).",
     "finding": "Biological observations. Large-seed mass already low in 1982. Small seeds outweigh large in 1983. Vines covered Tribulus. Separate breeding food from adult seed access.",
     "limit": "Annual size classes cannot date local depletion. Page 38 compresses parental deaths in conflict with the 1984 breeding record if read as deaths before that season. Prefer L05 Table 3. See [comparison](daphne.md)."
+  },
+  {
+    "id": "L23",
+    "work": "Grant, P. R., and Grant, B. R. (2014). 40 Years of Evolution: Darwin’s Finches on Daphne Major Island.",
+    "edition": "Princeton University Press hardback ISBN 9780691160467. Chapter 6, A Potential Competitor Arrives on Daphne, pp. 103–121.",
+    "file": "40 Years of Evolution Darwins Finches on Daphne Major Island .pdf — SHA-256 d3049a503eaa98d199b164d3d38f38a98eac7fd9476e71c439b228f36aff4151",
+    "origin": "User attachment 2026-12-18. PDF pp. 6–8, Scribe metadata and keywords identify the 2023 Internet Archive scan https://archive.org/details/40yearsofevoluti0000gran and 2014 imprint. Download route unknown.",
+    "access": "Selected passages across chapter 6, PDF 139–157. Rendered PDF 8, 141–142, 144, 146, 151, 154 and 156 checked. No chapter 7.",
+    "locators": "Founder Event and Causes pp. 105–106, Figs. 6.2 and 6.4 pp. 108, 110, pp. 111–115 incl. Fig. 6.7, pp. 117–121 incl. Figs. 6.10–11. See [founding](founding.md).",
+    "finding": "Biological observations and lineage inference. Team absent at first rains. Food and resident activity could act together. Retelling of founding with additional interpretation. Later genetic comparisons address differences among immigrants. Family losses reported before 1985 and drought diets dated to 1985–86.",
+    "limit": "The first egg does not order responses to rain. No dated Croton series at onset or matched retention. Death criteria unspecified on p. 118. Later diet records mix origins. Forced residence erases a possible effect on departure. No independent replication or basis to infer 2024 wording."
   }
 ]

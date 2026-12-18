@@ -1,10 +1,10 @@
 # Adaptive Radiations
 
-**[Next chat — Critically read one source — L12 — 40 Years of Evolution: Darwin’s Finches on Daphne Major Island, New Edition — Chapter 6, A Potential Competitor Arrives on Daphne](next.md)** · [New idea](ad_hoc.md) · [Project guide](README.md)
+**[Next chat — Challenge the evidence and project type](next.md)** · [New idea](ad_hoc.md) · [Project guide](README.md)
 
 In an adaptive radiation, what evidence would show that a change in resource use on one branch enabled a specialist on another to spread when rare?
 
-**14 finished** · 44 queued before further expansion · synthesis
+**19 finished** · 39 queued before further expansion · synthesis
 
 ## Route to publication
 
@@ -15,11 +15,6 @@ Frame the question → inspect evidence → build and test the argument → expl
 
 ### 02 Evidence
 
-- [Critically read one source — L12 — 40 Years of Evolution: Darwin’s Finches on Daphne Major Island, New Edition — Chapter 6, A Potential Competitor Arrives on Daphne](prompts/02_evidence/source_06.md)
-- [Critically read one source — L13 — Evolution of Darwin’s finches and their beaks revealed by genome sequencing](prompts/02_evidence/source_07.md)
-- [Critically read one source — L16 — Resource spectrum engineering by specialist species can shift the specialist-generalist balance](prompts/02_evidence/source_08.md)
-- [Critically read one source — L17 — Metabolic Trade-Offs Promote Diversity in a Model Ecosystem](prompts/02_evidence/source_09.md)
-- [Reconcile the evidence by question](prompts/02_evidence/evidence_map.md)
 - Review · [Challenge the evidence and project type](prompts/02_evidence/evidence_review.md)
 
 ### 03 Framework

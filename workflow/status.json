@@ -2,14 +2,14 @@
   "project": "AdaptiveRadiations",
   "mode": "synthesis",
   "question": "In an adaptive radiation, what evidence would show that a change in resource use on one branch enabled a specialist on another to spread when rare?",
-  "completed": 14,
-  "last": "source_05",
-  "next": "source_06",
-  "remaining": 44,
+  "completed": 19,
+  "last": "evidence_map",
+  "next": "evidence_review",
+  "remaining": 39,
   "open": [
-    "Evidence — No complete entry series, matched early local mean, isolated breeding cue or measured release. Founding composition, brood coverage and conflicting 1987 totals limit reconstruction. No December Tribulus stock or brood-specific prey series verified. L06 abstract only. Lean-season adequacy and feeding order remain unknown.",
-    "Computation — Check L16’s inconsistent Fig. 4 color key and L17’s typeset Eq. (4) if used. Neither inspected comparison gives the specified finite-interval mean.",
-    "Framework — Keep the birds only if they clarify the evidence. If an explicit comparison survives, specify rarity, the common early interval, comparable resource quantities and uncertainty before interpreting growth.",
+    "Evidence — Missing matched local counts per entrant (including losses and later arrivals separated), absolute resource removal and intake before response, comparable conditions with and without reallocation, and timing of breeding/food/departure cues. Retain access and timing limits in Appendix A. Conflict in 1987 totals, pedigree coverage, sex breakdown and death/origin inferences cannot be repaired from the recorded samples; do not use them to estimate growth. L06 abstract only; L12 2024 uninspected; narrowed claims require neither.",
+    "Computation — L16 needs realized site mix, founder insertion and updated competition for a matched finite interval; L17 instantaneous threshold needs feasible fast balance and effort trajectory/integral or bounds. Neither establishes a matched rare-focal mean; capacity, requests, realized uptake and reproductive counts are distinct.",
+    "Framework — Preserve the simplest ordinary competition account. Specify equal starting conditions, common early interval and handling of rarity, prefeeding information, units and uncertainty when formalizing a comparison. Keep a separate historical causal question.",
     "Publication — Confirm the proposed GitHub and site addresses before entering release metadata or offering public links."
   ]
 }

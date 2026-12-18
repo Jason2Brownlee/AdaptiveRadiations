@@ -60,29 +60,43 @@ We chose the feeding rule. To say that a diet shift enabled spread in a real pop
 
 ## Why did the visitors stay? {#daphne}
 
-Large ground finches visited Daphne Major every dry season. They already ate the hard seeds of *Tribulus*. As the rains began, visitor numbers usually fell toward zero. The Grants suspected that the visitors had returned to their home islands, though they found a few dead on Daphne (Grant and Grant, 1996, pp. 365, 371).
+Large ground finches visited Daphne Major every dry season and already ate the hard seeds of *Tribulus*. Some resident medium ground finches could eat the same seeds. The two species belong to Darwin’s finch radiation.
 
-In November 1982 the rains came early and heavy. The first large ground finch egg recorded in the study was laid on December 15. By then, many resident medium ground finches had already begun breeding (Grant and Grant, 1995, p. 232).
+Heavy rains began in November 1982. The first large ground finch egg of the study was recorded on December 15. The Grants propose that the visitors might have become ready to breed while still on the island, influenced by food and the activity of resident finches. The team missed the first rains.
 
-The Grants suggest that other finches began breeding so quickly that their activity prompted the visitors to sing and build nests before they were ready to leave (Grant and Grant, 1995, pp. 237–238, and 1996, p. 373). How could we tell whether the visitors took their cue from the residents or responded directly to the rain?
+The resident diet changed, but the records do not establish how many large seeds residents left for the visitors before nesting. Five visitors bred and raised 17 fledglings that season. Later recruitment from one pair establishes local reproduction, not positive mean growth across all groups of visitors.
 
-Did resident medium ground finches leave more *Tribulus* for the visitors? In the dry season of 1982, *Tribulus* accounted for a smaller share of their seed feeding than in 1981. The Grants used one feeding record per bird each year. Those records give us no count of seeds eaten. Rust had affected the 1982 crop. A smaller share could mean the birds found fewer seeds to begin with. The diet series skips 1983 and resumes in 1984 (Grant and Grant, 1996, Figs. 10–12, pp. 360–364).
+[Appendix A — What the Daphne Major Evidence Establishes](appendix-a-daphne-evidence.md) separates ancestry, food use, settlement and recruitment. The evidence leaves open whether a change in the resident diet enabled spread. Our digital birds assume an order of feeding and a relationship between food and reproduction that the field records do not establish.
 
-The largest medium ground finches on Daphne could also extract seeds from the woody fruit of *Tribulus*. Large ground finches could do it faster, according to estimates compiled by Boag and Grant (1984, pp. 279–280, Table 10). Those estimates leave out the time a bird spends searching for food. In a lean season, could a large bird find enough fruit to meet its higher daily energy needs? The authors propose a shortfall as one possibility. They didn’t measure one (pp. 281–282).
+## Who loses a chance to reproduce? {#site-competition}
 
-The Grants argue against a decline in competition. Resident numbers weren’t unusually low, and large ground finches had the advantage in contests over food (Grant and Grant, 1996, pp. 372–373). Our program lets residents eat first. That makes sense if they reach a patch before the visitors. A visitor can drive another bird away, but it can’t recover a seed the other bird has eaten. If both arrive together, why give the resident first pick?
+Can a generalist lose its advantage even if a particular specialist gains nothing? Imagine that competition gets tougher at sites where the generalist can reproduce but the specialist hardly ever does. The generalist stands to lose more there.
 
-What could the visitors feed their young? In December 1982 the Grants counted 61 caterpillars on *Portulaca*. In three earlier wet seasons they had counted 65, 15 and 125 (Grant and Grant, 1995, p. 238). The December count falls within that range.
+Mills et al. (2020, pp. 151–152, Eqs. 1–2) give us a way to check. In their model, parents compete to put offspring on sites. At each site open to offspring, divide a parent’s competitive weight there by the sum of all parents’ weights there. That gives the chance that this parent supplies the offspring. Each parent has the same total weight across the full range of conditions. A specialist concentrates it in a narrow band. How many sites fall in that band matters.
 
-The mass of large seeds per square meter fell sharply from 1981 to 1982. In 1983 small seeds outweighed large ones (Grant and Grant, 2008, Fig. 8.3, p. 99). Those yearly figures can’t tell us how much *Tribulus* the visitors could find when they nested. Even with fewer large seeds, a later increase in caterpillars could have helped the parents raise another brood. It couldn’t explain the first egg.
+The authors tried the same hypothetical extreme specialist against two sets of competitors, all generalists and the community after 30,000 simulated generations. Its chances stayed concentrated near the same preferred conditions, with some difference at the peak. For a generalist, chances fell at some sites and rose at others (Mills et al., 2020, Fig. 4a and 4d, pp. 155–156). We can’t tell who gained overall by comparing peaks.
 
-Five large ground finches bred that first season and raised 17 young to fledging. Only three of those young went on to breed on Daphne. The Grants traced all three to one pair (Grant and Grant, 1995, pp. 232, 234, Table 1 and corrected Fig. 3).
+For one founder whose offspring inherit its strategy, we can work out the expected change over one generation. Sum its chances over the 9,980 sites open to offspring. Immigrants take the other 20. Subtract one because the founder itself is gone. To follow another generation, we’d have to count which descendants won sites and who now competes with them. On Daphne, a parent could survive to breed again.
 
-Which birds belong in our starting count? If we start with that pair, we use the outcome to choose the starting birds. Even starting with all five breeders leaves out visitors caught alongside them that didn’t stay to breed (Grant and Grant, 1995, p. 233).
+## How much competition does one resource face? {#resource-effort}
 
-Who was still on Daphne in 1984? Four of the original five bred again. The three young that would eventually breed were already alive, but we can’t tell from these records whether all three were on the island then. Two of them formed the only breeding pair in 1986. The third bred in 1987, when new immigrants also bred (Grant et al., 2001, Table 3, pp. 364–366, 369).
+We may need even less information than a list of competitors and their diets. Posfai et al. (2017, pp. 028103-1–028103-2, Eqs. 1–4) model cells sharing a continuous supply of nutrients. Each cell has a fixed budget of enzymes to allocate among nutrients. The enzymes determine the cell's capacity to take up a nutrient, not how much of it the cell requests or actually consumes.
 
-Give each group of visitors the same amount of time. How many of them and their descendants are still on Daphne? We’d need that count for every group, even when it was zero. We can’t recover the average change per visitor from these records. Would the visitors have increased on average if the residents had kept their old diet? That remains open.
+Suppose nutrients have equal costs and values, mix uniformly, adjust much faster than populations grow and suffer no loss except uptake. For nutrient $i$, let $s_i$ be the supply rate and $D_i$ the combined enzyme allocation to it across all cells, including the newcomer. The model gives a per-enzyme uptake rate of $s_i/D_i$ when the denominator is positive and the nutrient can reach that balance.
+
+Now introduce a cell type that allocates its entire budget $E>0$ to nutrient $i$. From Eq. 4 we can derive its net growth rate per cell, with constant death rate $\delta>0$:
+
+$$
+h_i=\frac{Es_i}{D_i}-\delta.
+$$
+
+Its numbers increase at that instant exactly when $D_i<Es_i/\delta$. With $k$ introduced cells, subtract their own contribution $kE$ from this threshold to get the bound on resident allocation. If the resident allocations straddle that bound, the sign can change even at equal resident counts and equal total enzyme budgets. In this model a single resource-specific total suffices for that prediction. For a cell that draws growth from several nutrients, we generally need more.
+
+Unlike the site contests in Mills et al. (2020), this model relates uptake to a continuous supply of each nutrient separately. Posfai et al. (2017, Fig. 3, p. 028103-3) show that adding a metabolic strategy can change whether other types coexist at equilibrium. Our threshold is a deduction from their growth equation, not a reported test of a rare founder at matched resident counts.
+
+What if the other cell types grow or decline during the replay? Even at constant supply, $D_i$ changes. In this deterministic model, the ratio of final to initial numbers is the exponential of the integral of $h_i$ over the interval. We need the sign of that integral, not just the initial rate. If the rate stays nonpositive in one copy and nonnegative with some sustained positive growth in the other, the comparison works over the interval. For repeated introductions with variable outcomes we still have to average the net changes, including complete losses.
+
+To carry the threshold over to birds, we would need a rule that relates capacity to food requests, supply and actual intake, and intake to surviving birds and offspring. Stored food, delayed feeding, unequal energy requirements and departures could all change that rule.
 
 ## How far can two seed sizes take us? {#next-niche}
 

@@ -343,3 +343,130 @@ Clarified [finding 2](research/reviews/001_scope.md) beside the [definition of s
 
 - content/docs/00-introduction.md
 - content/docs/98-references.md
+
+## 15. [Critically read one source — L12 — 40 Years of Evolution: Darwin’s Finches on Daphne Major Island, New Edition — Chapter 6, A Potential Competitor Arrives on Daphne](prompts/02_evidence/source_06.md)
+
+[What kept visitors on Daphne?](research/founding.md) — The 2014 account adds a possible food response to the social cue. The team missed the first rains. The 2024 chapter body remains unverified.
+
+**Decisions**
+
+- Narrow the citation to the supplied 2014 hardback (L23). L12 remains metadata only for this comparison. No claim about changes between editions.
+- Keep the cue open. Reported family losses and later diets cannot supply the missing local comparison.
+
+**Checks**
+
+- Confirmed source_06 and ran make begin before edits. Checked scan metadata, imprint, chapter passages and rendered figures against L01, L02, L04 and L05 records. Checked the 2024 chapter listing and access restriction.
+
+**Open**
+
+- Evidence — No complete entry series, matched early local mean, isolated breeding cue or measured release. Founding composition, brood coverage and conflicting 1987 totals limit reconstruction. No December Tribulus stock or brood-specific prey series verified. L06 abstract only. Lean-season adequacy and feeding order remain unknown. L23 supports only the 2014 account. Verify L12 pp. 103–121 before any claim about the 2024 edition.
+- Computation — Check L16’s inconsistent Fig. 4 color key and L17’s typeset Eq. (4) if used. Neither inspected comparison gives the specified finite-interval mean.
+- Framework — Keep the birds only if they clarify the evidence. If an explicit comparison survives, specify rarity, the common early interval, comparable resource quantities and uncertainty before interpreting growth.
+- Publication — Confirm the proposed GitHub and site addresses before entering release metadata or offering public links.
+
+**Manual**
+
+- content/docs/00-introduction.md
+- content/docs/98-references.md
+
+## 16. [Critically read one source — L13 — Evolution of Darwin’s finches and their beaks revealed by genome sequencing](prompts/02_evidence/source_07.md)
+
+[Shared ancestry and feeding overlap](research/claims.md) — The tree links Daphne fortis and Genovesa magnirostris within the radiation. Local feeding records establish overlap independently. Neither dates a release.
+
+**Decisions**
+
+- Retain the radiation as historical context. Use field evidence for access to Tribulus. No ancestry input is needed for the stipulated feeding rule.
+
+**Checks**
+
+- Matched scan to L13, traced Fig. 1 tips against map and legend, checked online tree methods and Fig. 2b populations against p. 373. Compared with L08 feeding evidence.
+- Checked the live bibliography after the begin warning. The 2014 entry is present. Preserved existing text and spacing.
+
+**Open**
+
+- Evidence — No complete entry series, matched early local mean, isolated breeding cue or measured release. Founding composition, brood coverage and conflicting 1987 totals limit reconstruction. No December Tribulus stock or brood-specific prey series verified. L06 abstract only. Lean-season adequacy and feeding order remain unknown. L23 supports only the 2014 account. Verify L12 pp. 103–121 before any claim about the 2024 edition.
+- Computation — Check L16’s inconsistent Fig. 4 color key and L17’s typeset Eq. (4) if used. Neither inspected comparison gives the specified finite-interval mean.
+- Framework — Keep the birds only if they clarify the evidence. If an explicit comparison survives, specify rarity, the common early interval, comparable resource quantities and uncertainty before interpreting growth.
+- Publication — Confirm the proposed GitHub and site addresses before entering release metadata or offering public links.
+
+**Manual**
+
+- content/docs/00-introduction.md
+- content/docs/98-references.md
+
+## 17. [Critically read one source — L16 — Resource spectrum engineering by specialist species can shift the specialist-generalist balance](prompts/02_evidence/source_08.md)
+
+[Who loses a chance to reproduce?](research/claims.md) — L16 changes competition at existing sites. A generalist can lose opportunities without establishing any gain for the focal specialist. One generation costs each founder its own place.
+
+**Decisions**
+
+- Use Fig. 4 by panel and omit disputed colors. Separate the conditional one-generation calculation from the reported curves and community shifts.
+
+**Checks**
+
+- Confirmed source_08 and ran make begin. Matched PDF metadata to p. 149, inspected typeset Eqs. 1–2 and Fig. 4 against pp. 155–156, checked the immigrant and founder accounting by linearity.
+
+**Open**
+
+- Evidence — No complete entry series, matched early local mean, isolated breeding cue or measured release. Founding composition, brood coverage and conflicting 1987 totals limit reconstruction. No December Tribulus stock or brood-specific prey series verified. L06 abstract only. Lean-season adequacy and feeding order remain unknown. L23 supports only the 2014 account. Verify L12 pp. 103–121 before any claim about the 2024 edition.
+- Computation — Check L17’s typeset Eq. (4) if used. L16 gives no matched net change. Any reconstruction needs the actual site mix, founder insertion rule and updated competition.
+- Framework — Keep the birds only if they clarify the evidence. If an explicit comparison survives, specify rarity, the common early interval, comparable resource quantities and uncertainty before interpreting growth.
+- Publication — Confirm the proposed GitHub and site addresses before entering release metadata or offering public links.
+
+**Manual**
+
+- content/docs/00-introduction.md
+- content/docs/98-references.md
+
+## 18. [Critically read one source — L17 — Metabolic Trade-Offs Promote Diversity in a Model Ecosystem](prompts/02_evidence/source_09.md)
+
+[How much competition does one resource face?](research/claims.md) — L17’s typeset Eq. (4) supports a single-resource instantaneous threshold under its lossless fast-resource assumptions, not a finite-interval reversal. Focal capacity and mortality matter.
+
+**Decisions**
+
+- Use L17 as the established simple continuous resource-competition comparison; the threshold and finite-interval criterion are deductions, not claims of novelty or measured effects. Retain L16’s separate site-contest mechanism.
+- The received file matches the journal edition by printed DOI; do not infer its download route. No supplementary proof or simulated result reproduced.
+
+**Checks**
+
+- Confirmed source_09 from make begin and next.md.
+- Inspected journal PDF pp. 028103-1–028103-5, visually checked printed Eqs. (2)–(5) and Figs. 1–3 on pp. 028103-2–028103-3; matched printed DOI, title and authors.
+- Derived the threshold with self contribution and positive feasible denominator; integrated net rate and checked equality, zero-supply and mortality boundaries. Compared against C29–C31.
+
+**Open**
+
+- Evidence — No complete entry series, matched early local mean, isolated breeding cue or measured release. Founding composition, brood coverage and conflicting 1987 totals limit reconstruction. No December Tribulus stock or brood-specific prey series verified. L06 abstract only. Lean-season adequacy and feeding order remain unknown. L23 supports only the 2014 account. Verify L12 pp. 103–121 before any claim about the 2024 edition.
+- Computation — L17 Eq. (4) verified; instantaneous threshold does not settle the finite interval without resource-specific effort trajectories or bounds. L16 gives no matched net change; reconstruction needs actual site mix, founder insertion rule and updated competition. Capacity and requests are not interchangeable.
+- Framework — Keep the birds only if they clarify the evidence. If an explicit comparison survives, specify rarity, the common early interval, comparable resource quantities and uncertainty before interpreting growth.
+- Publication — Confirm the proposed GitHub and site addresses before entering release metadata or offering public links.
+
+**Manual**
+
+- content/docs/00-introduction.md
+- content/docs/98-references.md
+
+## 19. [Reconcile the evidence by question](prompts/02_evidence/evidence_map.md)
+
+[Thematic reconciliation](research/reconciliation.md) — Prior overlap and local recruitment are supported; resident removal, retention mechanism and matched early local growth remain unresolved. [Public evidence account](../content/docs/appendix-a-daphne-evidence.md) distinguishes samples, definitions and causal alternatives. Conditional resource-specific tests need no ancestry rule.
+
+**Decisions**
+
+- Retain synthesis, title and one Daphne transition, without claiming historical enabling. Move detailed biological evidence to Appendix A and retain the short conclusion in the introduction; preserve C01–C35 IDs and canonical homes.
+- Use the corrected 1996 pedigree for orientation, L02 for seasonal totals and named L05 recruitment events for dates. Leave inconsistent totals and founder composition unresolved. L23 is 2014, not L12 2024; no new claim requires L12, L06, L09 or L10 full text.
+- C02 is a supported exact possibility in C04, not natural evidence; C09 remains open. L16 site probabilities and L17 capacity, instantaneous rates and equilibrium outcomes cannot substitute for the focal count comparison. Ordinary competition is sufficient for the stipulated predictive distinction.
+
+**Checks**
+
+- Confirmed next.md names evidence_map and ran make begin before source edits. Compared current inherited reading notes, inspected-edition ledger, claim ledger and manuscript by scientific question; no fresh PDF inspection, simulation or external retrieval claimed.
+- Reconciled source conflicts and sample differences explicitly; preserved all claim IDs and separated exact example, model deductions, observation and historical conjecture. Staged the public evidence appendix and shortened introduction; checked the claim homes against their sections.
+
+**Open**
+
+- Evidence — Missing matched local counts per entrant (including losses and later arrivals separated), absolute resource removal and intake before response, comparable conditions with and without reallocation, and timing of breeding/food/departure cues. Retain access and timing limits in Appendix A. Conflict in 1987 totals, pedigree coverage, sex breakdown and death/origin inferences cannot be repaired from the recorded samples; do not use them to estimate growth. L06 abstract only; L12 2024 uninspected; narrowed claims require neither.
+- Computation — L16 needs realized site mix, founder insertion and updated competition for a matched finite interval; L17 instantaneous threshold needs feasible fast balance and effort trajectory/integral or bounds. Neither establishes a matched rare-focal mean; capacity, requests, realized uptake and reproductive counts are distinct.
+- Framework — Preserve the simplest ordinary competition account. Specify equal starting conditions, common early interval and handling of rarity, prefeeding information, units and uncertainty when formalizing a comparison. Keep a separate historical causal question.
+- Publication — Confirm the proposed GitHub and site addresses before entering release metadata or offering public links.
+
+**Manual**
+
+- content/docs/00-introduction.md

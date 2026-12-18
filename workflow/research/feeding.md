@@ -1,6 +1,6 @@
 # Could a visitor feed and still go short?
 
-[L08](sources.md) · [C06, C09, C11–C13](claims.md) · [Founding chronology](daphne.md) · [Introduction](../../content/docs/00-introduction.md#daphne)
+[L08](sources.md) · [C06, C09, C11–C13](claims.md) · [Founding chronology](daphne.md) · [Public evidence account](../../content/docs/appendix-a-daphne-evidence.md)
 
 Boag and Grant (1984), printed pages below. Subtract 242 for the PDF page. Read the absence of breeding on pp. 278–279 within the earlier field window. The publication year does not extend that window through the first nests reported by L01.
 

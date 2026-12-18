@@ -1,6 +1,6 @@
 # Did the residents leave more food before the visitors bred?
 
-[L01](sources.md) · [C06–C10](claims.md) · [Introduction](../../content/docs/00-introduction.md#daphne)
+[L01](sources.md) · [C06–C10](claims.md) · [Public evidence account](../../content/docs/appendix-a-daphne-evidence.md)
 
 The first breeding predates the sustained change in seed supply. A dip in the resident’s dietary share does precede breeding in the annual series. Neither establishes a change in what visitors could obtain. All references below use the printed pagination of Grant and Grant (1996). Subtract 342 for the PDF page.
 
