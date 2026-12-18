@@ -217,3 +217,53 @@ Clarified [finding 2](research/reviews/001_scope.md) beside the [definition of s
 - Computation — Check L16’s inconsistent Fig. 4 color key and L17’s typeset Eq. (4) if used. Neither inspected comparison gives the specified finite-interval mean.
 - Framework — Keep the birds only if they clarify the evidence. If an explicit comparison survives, specify rarity, the common early interval, comparable resource quantities and uncertainty before interpreting growth.
 - Publication — Confirm the proposed GitHub and site addresses before entering release metadata or offering public links.
+
+## 10. [Critically read one source — L01 — Finch Communities in a Climatically Fluctuating Environment](prompts/02_evidence/source_01.md)
+
+[Daphne timing and denominators](research/daphne.md) — First breeding in December 1982 preceded the sustained crop reversal. Neither absolute release nor a rain cue is established.
+
+**Decisions**
+
+- Keep first nesting separate from early local increase. Treat the social cue as a rival and resident-first feeding as an assumption.
+- Use the printed chapter and record the Archive metadata separately from its DOI.
+
+**Checks**
+
+- Matched chapter title, authors, copyright, page boundaries and PDF metadata. Inspected rendered chapter text and figures, including Fig. 1, Fig. 6, Figs. 9–14, Table I, Fig. 17 and the December date on p. 383.
+- Compared annual sampling windows, inclusion rules and denominators. No absolute intake or matched local growth estimate reconstructed.
+
+**Open**
+
+- Evidence — Check earlier access and lean-season limits, both corrections, founding chronology and composition, recruitment, losses and immigration. L01 gives no absolute release, isolated cue or matched no-shift mean.
+- Computation — Check L16’s inconsistent Fig. 4 color key and L17’s typeset Eq. (4) if used. Neither inspected comparison gives the specified finite-interval mean.
+- Framework — Keep the birds only if they clarify the evidence. If an explicit comparison survives, specify rarity, the common early interval, comparable resource quantities and uncertainty before interpreting growth.
+- Publication — Confirm the proposed GitHub and site addresses before entering release metadata or offering public links.
+
+**Manual**
+
+- content/docs/00-introduction.md
+- content/docs/98-references.md
+
+## 11. [Critically read one source — L08 — The classical case of character release: Darwin’s finches (Geospiza) on Isla Daphne Major, Galápagos](prompts/02_evidence/source_02.md)
+
+[Who could feed on Daphne?](research/feeding.md) — Visitors already used Tribulus. The largest local medium ground finches could use it too. Winning a contest cannot undo earlier depletion.
+
+**Decisions**
+
+- Retain resident priority only as an illustration of earlier depletion. Keep exact handling rates, visitor sampling dates and inferred crop failures out of the book.
+
+**Checks**
+
+- Matched scan to journal metadata. Checked pp. 278–282 against field methods and feeding classes. Recomputed Table 10 yields and hours. The fortis time differs from print. L09 and L10 full texts unavailable for sample attribution.
+
+**Open**
+
+- Evidence — Prior access established. Lean-season adequacy, feeding order and matched growth remain unknown. Check both corrections, founding chronology and composition, recruitment, losses and immigration. No isolated cue or absolute release yet.
+- Computation — Check L16’s inconsistent Fig. 4 color key and L17’s typeset Eq. (4) if used. Neither inspected comparison gives the specified finite-interval mean.
+- Framework — Keep the birds only if they clarify the evidence. If an explicit comparison survives, specify rarity, the common early interval, comparable resource quantities and uncertainty before interpreting growth.
+- Publication — Confirm the proposed GitHub and site addresses before entering release metadata or offering public links.
+
+**Manual**
+
+- content/docs/00-introduction.md
+- content/docs/98-references.md

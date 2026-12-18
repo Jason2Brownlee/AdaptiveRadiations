@@ -2,13 +2,13 @@
   {
     "id": "L01",
     "work": "Grant, P. R., and Grant, B. R. (1996). Finch Communities in a Climatically Fluctuating Environment.",
-    "edition": "In Cody and Smallwood, Long-Term Studies of Vertebrate Communities, Academic Press. Locate by chapter and figures. L07 ref. 23 gives pp. 343–390. Check printed end page.",
-    "file": "No file supplied. Web access only.",
-    "origin": "2026-12-18. https://www.sciencedirect.com/topics/agricultural-and-biological-sciences/daphne · https://doi.org/10.1016/B978-012178075-3/50013-1",
-    "access": "Selected publisher excerpts. Direct chapter page inaccessible.",
-    "locators": "Heading G on species number, around Fig. 17. Text and captions around Figs. 10–14, dry-season sampling and dietary responses. Survival subsection.",
-    "finding": "At founding the authors report no depressed resident densities or unusual food abundance. They suggest a breeding cue before departure. They also describe increased small-seed use by fortis across periods and earlier Tribulus use by visitors.",
-    "limit": "Timing matters. The dry-season analysis excludes 1983 and includes magnirostris only after 1984. No matched demand or introductions in these excerpts. Check transcription, founder sexes and original figures."
+    "edition": "Chapter 12 in M. L. Cody and J. A. Smallwood (eds.), Long-Term Studies of Vertebrate Communities, Academic Press, 1996, printed pp. 343–390. Chapter URL from project record https://doi.org/10.1016/B978-012178075-3/50013-1 .",
+    "file": "Finch Communities in a Climatically Fluctuating Environment.pdf — SHA-256 b7d0e53c57d858d285f934d25814e72184b2470419bf2f920735127c7625e2f0",
+    "origin": "User attachment inspected 2026-12-18. PDF creator Internet Archive Scribe, keywords https://archive.org/details/longtermstudieso0000unse , producer Quartz. Metadata names the volume and editors. Printed p. 343 confirms chapter, authors, publisher and year. Scan lineage identifiable, actual download route unknown. Earlier screening used ScienceDirect topic excerpts.",
+    "access": "Full chapter scan, 48 pages. Read rendered pp. 343–384 (PDF 1–42), checked references on 385 and last page 390 (PDF 43, 48). Cited works not independently checked here.",
+    "locators": "§II.B–C pp. 346–348, §III.A–C Figs. 1, 4, 6, 9–10 pp. 350, 354, 356–360, §III.D Table I and Figs. 11–14 pp. 361–366, §III.E pp. 367–369, §III.G pp. 370–373 Fig. 17, §IV.C p. 378, §V p. 383. See [timing and denominators](daphne.md).",
+    "finding": "Biological observations. Earlier visitors used Tribulus. Early rains began in November 1982 and breeding in December. The resident Tribulus share dipped in 1982 with a rust-affected crop. Persistent small-seed dominance in biomass dates to 1983. The Grants favor a possible social cue before departure over release from competition.",
+    "limit": "Uncontrolled series. Normal resident abundance and superiority in contests leave prior depletion possible. Shares cannot show absolute removal. The newcomer could itself change resident diets. Breeding counts mix recruitment and arrivals. Keep timing and growth separate. A closed feeding model loses departure, cues, changing crops and immigration."
   },
   {
     "id": "L02",
@@ -79,13 +79,13 @@
   {
     "id": "L08",
     "work": "Boag, P. T., and Grant, P. R. (1984). The classical case of character release: Darwin’s finches (Geospiza) on Isla Daphne Major, Galápagos.",
-    "edition": "Biological Journal of the Linnean Society 22, 243–287. Michigan Deep Blue journal scan.",
-    "file": "No file supplied. Web access only.",
-    "origin": "2026-12-18. https://deepblue.lib.umich.edu/bitstream/handle/2027.42/75575/j.1095-8312.1984.tb01679.x.pdf · https://doi.org/10.1111/j.1095-8312.1984.tb01679.x",
-    "access": "Selected PDF text via OCR.",
-    "locators": "Title page and discussion ‘Why are Daphne fortis small?’ pp. 278–282, text around Table 10 and concluding account.",
-    "finding": "Reports earlier visitor use of hard seeds, especially Tribulus, overlap with larger fortis and different handling costs. Raises unreliable large-seed supply and metabolic cost as limits.",
-    "limit": "Pre-founding observations published later. A proposed constraint on staying is not a measured early decline. Check scan before extracting numbers."
+    "edition": "Biological Journal of the Linnean Society 22(3), July 1984, 243–287. Journal scan.",
+    "file": "The classical case of character release(1).pdf",
+    "origin": "User upload, 2026-12-18. Download origin unknown. PDF title, printed byline, journal and pagination match https://doi.org/10.1111/j.1095-8312.1984.tb01679.x and https://academic.oup.com/biolinnean/article-abstract/22/3/243/2666306 . Earlier source route https://deepblue.lib.umich.edu/bitstream/handle/2027.42/75575/j.1095-8312.1984.tb01679.x.pdf does not identify this copy. SHA-256 cf57be8d61195b0c6d6859c850e402e3b7a4e69caf3b8fd7a49525625d3bdda5.",
+    "access": "Selected passages from supplied full scan. Checked page images for Tables 6–7, p. 279 and Table 10 including notes.",
+    "locators": "Printed pp. 243, 250, 253–255, 256–257, 260–262, 266–268, 274, 278–283 and cited entries pp. 284–285. PDF pages = print minus 242. Figs. 4, 5, 7, 12 and Tables 1, 6–7, 10. See [feeding audit](feeding.md).",
+    "finding": "Daphne visitors (magnirostris) ate hard seeds, mostly Tribulus. Largest local fortis could exploit it too. January 1976–June 1978 core series. Dominance and faster estimated extraction challenge guaranteed resident priority. Sparse food could still limit daily intake.",
+    "limit": "L09 visitor dates and sampling and L10 handling sites unresolved. Hard class includes Bursera. No paired contest or removal series. Table 10 assumes mean masses, nonbreeding needs and no search. Printed fortis hours do not reproduce. Fig. 12 assumes exclusive large-seed use. Crop unreliability and energetic exclusion remain hypotheses."
   },
   {
     "id": "L09",

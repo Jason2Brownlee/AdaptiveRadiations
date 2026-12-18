@@ -1,0 +1,27 @@
+# Could a visitor feed and still go short?
+
+[L08](sources.md) · [C06, C09, C11–C13](claims.md) · [Founding chronology](daphne.md) · [Introduction](../../content/docs/00-introduction.md#daphne)
+
+Boag and Grant (1984), printed pages below. Subtract 242 for the PDF page. Read the absence of breeding on pp. 278–279 within the earlier field window. The publication year does not extend that window through the first nests reported by L01.
+
+## What did the observers sample?
+
+- **Daphne, p. 250 and pp. 256–257, Fig. 5.** April and December 1973 precede the July 1975 start. Earlier samples can differ in method. The nine comparable periods run from January 1976 to June 1978, normally December–January before breeding, January–March during breeding and May–June afterward. Some 1979 data enter separately. The standard visit included an island census and at least 100 point records of food eaten by ringed birds encountered on nonsystematic island searches. The seed sample came from 50 random one-square-meter quadrats across three grids on the crater’s inner slope, southern plateau and south-facing outer slope. Neither procedure pairs competitors at a patch. The 1977 fall in total seed supply coincided with an increase in hard seeds per unit of resident finch biomass. That ratio cannot demonstrate a failed Tribulus crop.
+- **Visitors, pp. 253–255, Fig. 4, Table 1 and pp. 278–279.** The mixed flock netted in May 1977 included immigrants classified with Santa Cruz medium ground finches. A capture supplies no food record. The explicit Daphne diet report concerns large ground finches (G. magnirostris). Of all their feeding, 54% involved hard seeds, mostly Tribulus. The paper refers to L09 (p. 284) without giving the counts, observation dates, ring status or repeat sampling for that percentage. Do not assign the standard ringed sample to these visitors or identify them with later founders. L01 separately describes earlier unbanded birds. The Genovesa Cordia comparison on p. 279 concerns another island.
+- **Residents, pp. 257, 261–262 and 266–268.** Fig. 7 spans July 1975 to June 1978. Hard seeds accounted for 30.4% of medium ground finch feeding in June 1977. That class includes Bursera as well as Tribulus. Tables 6–7 classify each bird by the hardest class ever observed. The hard group had deeper bills on average than the soft group (9.95 versus 9.28 mm). Of 82 hard feeders, 54 were known males and 12 known females. The female-only comparison across classes was inconclusive. Unequal chances to see a rare food can affect a maximum. The tables do not identify which of the 82 birds ate Tribulus. Page 279 specifically attributes the ability to the largest Daphne G. fortis. It gives no cutoff or proof of exclusivity.
+
+## What can the estimates buy?
+
+Page 279 credits dominance even of brown-plumaged visitors over male fortis and scandens to Boag (1981). It supplies no contest rate or sequence of arrivals at Tribulus. It credits extraction estimates to Grant (1981b, L10, reference p. 285). Table 10 on p. 280 compiles several sources. The site, dates, individual selection and treatment of rejected fruits behind those estimates cannot be recovered from this table.
+
+For an arithmetic check only, the unit is **two woody fruit segments**. The text assumes three kernels in 107 seconds for fortis and four in 48 seconds for magnirostris. With 15.96 calories per kernel these give 26.85 and 79.80 calories per minute of handling. Search and travel are missing. The table assumes complete kernels, 6.178 kcal per gram from an eight-species average, and a nonbreeding passerine at 30 °C with daily kcal given by 1.588 times mass in grams raised to 0.67. Species means of 16 and 30 g stand in for the actual feeders, even though the largest fortis are at issue.
+
+Multiplying the printed daily kernel counts by seconds per batch and dividing by kernels per batch and 3,600 gives 637.64 × 107 / (3 × 3,600) ≈ 6.32 hours and 971.80 × 48 / (4 × 3,600) ≈ 3.24 hours. Table 10 prints 6.05 and 3.23. The first discrepancy exceeds ordinary rounding of the displayed values. Leave the hours out of the book. Neither calculation measures a visitor’s day.
+
+## What would discriminate?
+
+Fig. 12 (p. 281) reserves large seeds for magnirostris by assumption. Applying that category literally to Tribulus would erase the overlap on p. 279. Efficient extraction and dominance challenge a shortage explanation when fruit is plentiful. If patches are sparse, search can still leave too little time to meet a larger daily requirement. Long-term crop reliability was explicitly unknown (pp. 274, 279, 282). The proposed cost of large size and fluctuating selection on fortis (pp. 282–283) establish no visitor deficit or historical cause.
+
+Pair patch stocks and replenishment with timed arrivals, removals, displacement, search, handling and intake through lean periods. Compare local survival and recruitment at comparable supply and breeding opportunity with and without the resident shift. Adequate intake despite depletion weakens a food bottleneck. A shortfall in both settings does not implicate the shift. Resident priority represents prior depletion only. Giving a visitor first access in every encounter also erases prior depletion.
+
+On 18 December 2026 the Oxford issue record confirmed the edition. A targeted check of the Wiley L09 PDF and ScienceDirect L10 article did not yield full texts. Retain only L08’s qualitative report. Reopen L09 for a dated visitor sample or L10 for local handling rates if a later inference requires either.

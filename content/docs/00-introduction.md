@@ -58,6 +58,20 @@ Here we need only ask whether the residents request at most two large seeds. We 
 
 We chose the feeding rule. To say that a diet shift enabled spread in a real population, we need evidence about what the specialist could have obtained without the shift at the time it occurred.
 
+## Why did the visitors stay? {#daphne}
+
+Large ground finches visited Daphne Major every dry season. They already ate the hard seeds of *Tribulus*. As the rains began, visitor numbers usually fell toward zero. In November 1982 the rains came early and heavy. In December the visitors bred on the island (Grant and Grant, 1996, Fig. 1, pp. 365, 371–373, 383).
+
+The Grants suggest that other finches began breeding so quickly that their activity prompted the visitors to sing and build nests before they were ready to leave. We know when breeding began. The observations leave the cue uncertain (Grant and Grant, 1996, p. 373).
+
+Did resident medium ground finches leave more *Tribulus* for the visitors? In the dry season of 1982, *Tribulus* accounted for a smaller share of their seed feeding than in 1981. The Grants used one feeding record per bird each year. Those records give us no count of seeds eaten. Rust had affected the 1982 crop. A smaller share could mean the birds found fewer seeds to begin with. The diet series skips 1983 and resumes in 1984 (Grant and Grant, 1996, Figs. 10–12, pp. 360–364).
+
+The largest medium ground finches on Daphne could also extract seeds from the woody fruit of *Tribulus*. Large ground finches could do it faster, according to estimates compiled by Boag and Grant (1984, pp. 279–280, Table 10). Those estimates leave out the time a bird spends searching for food. In a lean season, could a large bird find enough fruit to meet its higher daily energy needs? The authors propose a shortfall as one possibility. They didn’t measure one (pp. 281–282).
+
+The Grants argue against a decline in competition. Resident numbers weren’t unusually low, and large ground finches had the advantage in contests over food (Grant and Grant, 1996, pp. 372–373). Our program lets residents eat first. That makes sense if they reach a patch before the visitors. A visitor can drive another bird away, but it can’t recover a seed the other bird has eaten. If both arrive together, why give the resident first pick?
+
+A change after December could help feed the young. It couldn’t explain the first nests. And the later counts of breeding males include the effects of further immigration (Grant and Grant, 1996, Fig. 17, pp. 372–373, 383). Would the visitors and their descendants have increased on average if the residents had kept their old diet? Counting breeders alone can’t tell us.
+
 ## How far can two seed sizes take us? {#next-niche}
 
 The appeal of open-ended evolution is the prospect of writing a program in which new ways of making a living keep arising.

@@ -1,25 +1,5 @@
 [
   {
-    "id": "source_01",
-    "phase": "02_evidence",
-    "title": "Critically read one source — L01 — Finch Communities in a Climatically Fluctuating Environment",
-    "task": "Inspect the named edition itself. Match uploaded filename to origin using the file, DOI, metadata or verified retrieval. Distinguish a source URL from where this copy came from. Record the inspected range, printed pages, theorem or figure, assumptions, result, limit, strongest objection and what it changes in sources.json and claims.json. Cite only verified material. Add useful reader-ready evidence and its alphabetical bibliography entry together. Avoid a paper-by-paper diary. If access fails, queue only a specific recovery or narrow the claim. Mark whether the passage concerns a biological observation, inference about a lineage, formal model, computational result or analogy. State what would be lost in transferring it to another setting.\nSubject — L01 — Finch Communities in a Climatically Fluctuating Environment. Test our proposed release of Tribulus against the Grants’ explanation in section G around Fig. 17. Did rain prompt visitors to breed before leaving? Separate observations from inferred cues. Align the first nests with resident density, crop and diet sampling in Figs. 10–14. Check missing seasons, denominators and whether absolute fortis use fell before breeding or local increase. What could rule out competition at unchanged density? Omit founder sex counts.",
-    "done": "a reviewer can find the support and tell exactly how far it reaches",
-    "attach": [
-      "Attach L01_Grant_Grant_1996.pdf, the complete Academic Press chapter in Cody and Smallwood, Long-Term Studies of Vertebrate Communities (1996), pp. 343–390 as cited. Use the printed chapter boundaries and include Figs. 10–14 and 17 with captions and section G. Obtain the chapter from [ScienceDirect](https://doi.org/10.1016/B978-012178075-3/50013-1) or scan the same library edition. Topic excerpts omit context."
-    ]
-  },
-  {
-    "id": "source_02",
-    "phase": "02_evidence",
-    "title": "Critically read one source — L08 — The classical case of character release: Darwin’s finches (Geospiza) on Isla Daphne Major, Galápagos",
-    "task": "Inspect the named edition itself. Match uploaded filename to origin using the file, DOI, metadata or verified retrieval. Distinguish a source URL from where this copy came from. Record the inspected range, printed pages, theorem or figure, assumptions, result, limit, strongest objection and what it changes in sources.json and claims.json. Cite only verified material. Add useful reader-ready evidence and its alphabetical bibliography entry together. Avoid a paper-by-paper diary. If access fails, queue only a specific recovery or narrow the claim. Mark whether the passage concerns a biological observation, inference about a lineage, formal model, computational result or analogy. State what would be lost in transferring it to another setting.\nSubject — L08 — The classical case of character release: Darwin’s finches (Geospiza) on Isla Daphne Major, Galápagos. In the earlier field records, which visitors and which fortis actually fed on Tribulus on Daphne? Trace pp. 278–282 and Table 10 back to observation dates, sites and sampling methods. Separate handling and interference from inferred energy costs and crop failures. Could prior access coexist with a lean-season shortfall? Check whether resident-first feeding is defensible.",
-    "done": "a reviewer can find the support and tell exactly how far it reaches",
-    "attach": [
-      "Attach [j.1095-8312.1984.tb01679.x.pdf](https://deepblue.lib.umich.edu/bitstream/handle/2027.42/75575/j.1095-8312.1984.tb01679.x.pdf), the Michigan Deep Blue journal scan, Biological Journal of the Linnean Society 22 (1984), pp. 243–287, including legible Table 10 and pp. 278–282. Alternatively use the [same journal edition](https://doi.org/10.1111/j.1095-8312.1984.tb01679.x)."
-    ]
-  },
-  {
     "id": "source_03",
     "phase": "02_evidence",
     "title": "Critically read one source — L02 with L03–L04 — The Founding of a New Population of Darwin’s Finches",

@@ -1,10 +1,10 @@
 # Adaptive Radiations
 
-**[Next chat — Critically read one source — L01 — Finch Communities in a Climatically Fluctuating Environment](next.md)** · [New idea](ad_hoc.md) · [Project guide](README.md)
+**[Next chat — Critically read one source — L02 with L03–L04 — The Founding of a New Population of Darwin’s Finches](next.md)** · [New idea](ad_hoc.md) · [Project guide](README.md)
 
 In an adaptive radiation, what evidence would show that a change in resource use on one branch enabled a specialist on another to spread when rare?
 
-**9 finished** · 49 queued before further expansion · synthesis
+**11 finished** · 47 queued before further expansion · synthesis
 
 ## Route to publication
 
@@ -15,8 +15,6 @@ Frame the question → inspect evidence → build and test the argument → expl
 
 ### 02 Evidence
 
-- [Critically read one source — L01 — Finch Communities in a Climatically Fluctuating Environment](prompts/02_evidence/source_01.md)
-- [Critically read one source — L08 — The classical case of character release: Darwin’s finches (Geospiza) on Isla Daphne Major, Galápagos](prompts/02_evidence/source_02.md)
 - [Critically read one source — L02 with L03–L04 — The Founding of a New Population of Darwin’s Finches](prompts/02_evidence/source_03.md)
 - [Critically read one source — L05 — A population founded by a single pair of individuals: establishment, expansion, and evolution](prompts/02_evidence/source_04.md)
 - [Critically read one source — L06 — Ecological Consequences of an Exceptionally Strong El Niño Event on Darwin’s Finches](prompts/02_evidence/source_05.md)
