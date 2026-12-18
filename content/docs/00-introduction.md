@@ -36,19 +36,7 @@ The birds in our program are imaginary. With a real family tree, even a date for
 
 Did the descendants simply take up opportunities that were there all along? Or did they change one another’s opportunities as they diverged? The program lets us spell out what would have to happen for the second explanation to work.
 
-Suppose we want to predict growth before any bird feeds. Start with 100 generalists. Give them eight units of small-seed food and five units of large-seed food, with nothing left over from an earlier step. Each unit represents the same amount of food and can be divided. Each generalist requests 0.04 units of each size. A small-seed specialist requests 0.08 units of small-seed food and no large-seed food.
-
-Introduce one large-seed specialist. The residents eat first, up to their requests, and the newcomer eats up to three units of large-seed food. If it eats three, the founder survives and produces one offspring of its type. Otherwise it dies without offspring. Count immediately after this step, before any resident demographic change. We have stipulated the residents’ requests, not a rule for their survival. The newcomer starts as one bird in 101 and even two focal birds in 102 are rare by the illustrative criterion of at most 10% of the living birds at each census.
-
-The generalists request four units of each food, leaving one large-seed unit. The newcomer dies. Halve both resident requests and they leave three large-seed units. The newcomer now leaves two focal birds with just as many residents.
-
-Instead, replace 50 generalists with 50 small-seed specialists. The residents request six small-seed units and two large-seed units: eight in total, as before. They leave three large-seed units instead of one. The same newcomer leaves two focal birds instead of none. A program given only resident count and total demand must give the same answer in both cases. One answer will be wrong.
-
-Here we need only ask whether the residents request at most two large-seed units. We can calculate how much will remain from those requests. To measure the remainder directly, we would have to wait until the residents had eaten. Replace just 25 generalists instead of 50 and the residents request five small-seed units and three large-seed units. They leave two large-seed units. Access improves but the newcomer still falls short.
-
-If we change the rules and let the newcomer feed first, it gets three large-seed units in both the original and the altered population. The diet shift is no longer needed for growth. This is a different feeding rule, not another outcome under the first rule.
-
-We chose the feeding rule. To say that a diet shift enabled spread in a real population, we need evidence about what the specialist could have obtained without the shift at the time it occurred.
+Can the program predict the sign of growth before a bird feeds? Two populations can have the same number of residents and ask for the same total amount of food, yet leave different quantities for a newcomer. In [§3.1](03-predicting-growth.md#sec-3-1) we work through a case in which the original residents prevent growth and a shift in their requests permits it. Whether the shift matters depends on the feeding and demographic rules we supply.
 
 ## Why did the visitors stay? {#daphne}
 
@@ -56,37 +44,13 @@ Large ground finches visited Daphne Major for years before the rains of 1982–8
 
 [Chapter 2](02-daphne-major.md) asks whether a change in the resident diet made the difference or whether the visitors could have spread without it. The records let us separate what the birds did from what we would need to know about the alternative.
 
-## Who loses a chance to reproduce? {#site-competition}
+## What must the programmer know? {#site-competition}
 
-Can a generalist lose its advantage even if a particular specialist gains nothing? Imagine that competition gets tougher at sites where the generalist can reproduce but the specialist hardly ever does. The generalist stands to lose more there.
+If the rules let each bird feed in a known order, a single measure of requests for its food may decide whether it will grow. If competitors share reproductive sites, we may instead need to know their chances at the sites on offer. [Chapter 3](03-predicting-growth.md) compares these calculations.
 
-Mills et al. (2020, pp. 151–152, Eqs. 1–2) give us a way to check. In their model, parents compete to put offspring on sites. At each site open to offspring, divide a parent’s competitive weight there by the sum of all parents’ weights there. That gives the chance that this parent supplies the offspring. Each parent has the same total weight across the full range of conditions. A specialist concentrates it in a narrow band. How many sites fall in that band matters.
+### What if the competitors change? {#resource-effort}
 
-The authors tried the same hypothetical extreme specialist against two sets of competitors, all generalists and the community after 30,000 simulated generations. Its chances stayed concentrated near the same preferred conditions, with some difference at the peak. For a generalist, chances fell at some sites and rose at others (Mills et al., 2020, Fig. 4a and 4d, pp. 155–156). We can’t tell who gained overall by comparing peaks.
-
-For one founder whose offspring inherit its strategy, we can work out the expected change over one generation. Sum its chances over the 9,980 sites open to offspring. Immigrants take the other 20. Subtract one because the founder itself is gone. To follow another generation, we’d have to count which descendants won sites and who now competes with them. On Daphne, a parent could survive to breed again.
-
-## How much competition does one resource face? {#resource-effort}
-
-We may need even less information than a list of competitors and their diets. Posfai et al. (2017, pp. 028103-1–028103-2, Eqs. 1–4) model cells sharing a continuous supply of nutrients. Each cell has a fixed budget of enzymes to allocate among nutrients. The enzymes determine the cell's capacity to take up a nutrient, not how much of it the cell requests or actually consumes.
-
-Suppose nutrients have equal costs and values, mix uniformly, adjust much faster than populations grow and suffer no loss except uptake. For nutrient $i$, let $s_i$ be the supply rate and $D_i$ the combined enzyme allocation to it across all cells, including the newcomer. The model gives a per-enzyme uptake rate of $s_i/D_i$ when the denominator is positive and the nutrient can reach that balance.
-
-Now introduce a cell type that allocates its entire budget $E>0$ to nutrient $i$. From Eq. 4 we can derive its net growth rate per cell, with constant death rate $\delta>0$:
-
-$$
-h_i=\frac{Es_i}{D_i}-\delta.
-$$
-
-Its numbers increase at that instant exactly when $D_i<Es_i/\delta$. With $k$ introduced cells, subtract their own contribution $kE$ from this threshold to get the bound on resident allocation. If the resident allocations straddle that bound, the sign can change even at equal resident counts and equal total enzyme budgets. In this model a single resource-specific total suffices for that prediction. For a cell that draws growth from several nutrients, we generally need more.
-
-Unlike the site contests in Mills et al. (2020), this model relates uptake to a continuous supply of each nutrient separately. Posfai et al. (2017, Fig. 3, p. 028103-3) show that adding a metabolic strategy can change whether other types coexist at equilibrium. Our threshold is a deduction from their growth equation, not a reported test of a rare founder at matched resident counts.
-
-Other cell types can grow or decline while $D_i$ stays constant. For example, if the newcomer alone uses nutrient $i$ and its uptake exactly balances deaths at constant supply, its numbers and $D_i$ stay fixed.
-
-In this deterministic model, the ratio of final to initial numbers is the exponential of the integral of $h_i$ over the interval. Even identical starting allocations to every nutrient can give opposite signs for that integral if the cells sharing nutrient $i$ grow in one copy and decline in the other. A bound can settle the sign. At constant supply, if we can show that $D_i$ stays below $Es_i/\delta$ throughout the interval, the newcomer grows. For repeated introductions with variable outcomes we still have to average the net changes, including complete losses.
-
-To carry the threshold over to birds, we would need a rule that relates capacity to food requests, supply and actual intake, and intake to surviving birds and offspring. Stored food, delayed feeding, unequal energy requirements and departures could all change that rule.
+A threshold that decides whether a population is growing now may not decide whether it grows over a whole interval. We can sometimes settle that prediction with a bound, without tracking every change in the population. See [§3.4](03-predicting-growth.md#sec-3-4).
 
 ## How far can two seed sizes take us? {#next-niche}
 

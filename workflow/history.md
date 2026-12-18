@@ -739,3 +739,65 @@ Established [Chapter 2](../content/docs/02-daphne-major.md): prior shared use of
 - content/docs/01-enabled-spread.md
 - content/docs/appendix-a-daphne-evidence.md
 - content/docs/98-references.md
+
+## 30. [Establish the chapter argument — Chapter 3 — What must the programmer know before feeding?](prompts/03_framework/core_03.md)
+
+Established [Chapter 3](../content/docs/03-predicting-growth.md): an exact focal-food request threshold settles one-step growth; site-specific win probabilities settle expected one-generation change; feasible nutrient effort settles an instantaneous rate, while integrated growth or a sufficient bound settles a deterministic interval. [Appendix B](../content/docs/appendix-b-nutrient-forecast.md) preserves the verified identical-starting-totals counterexample. Moved C02, C04 and C29–C35 to the chapter, shortened the introduction and Appendix A transfer account, updated glossary and staged two cross-chapter links. Historical necessity remains unidentified.
+
+**Decisions**
+
+- Keep the bird case deterministic and valid at the stated common one-step census; count and total demand are inadequate for the matched pair, but one threshold bit suffices under resident priority. Founder-first is a different rule. No new simulation or mechanism.
+- Retain the L16 conditional one-founder calculation with explicit fixed-N replacement, eligible site conditions, denominator including founder, founder loss and immigration separation. Fig. 4 differences are not net focal growth tests; omit disputed color identities.
+- Keep L17 lossless feasible fast balance separate from food requests; distinguish instantaneous sign, deterministic integrated sign or bound, and mean count changes for stochastic cases. The four-resource construction is reader-visible in Appendix B rather than expanding the chapter.
+- Use illustrative 1% rarity criteria for the hypothetical site comparison and continuous counterexample; no universal rarity threshold. For the site comparison, the mean is not by itself a guarantee that every outcome stays rare.
+- Preserve the previously inspected bibliography and source boundaries; no publications freshly reopened and no published model rerun. Remove ancestry labels from competition calculations but retain focal descent tracking for counting and relatedness for the historical question.
+
+**Checks**
+
+- make begin confirmed session/report id core_03 before edits.
+- Traced relevant current Chapter 1 and 2 dependencies, example.md, C02/C04/C29–C35, L16/L17 recorded locators and reviews 003–004; no new publication inspection.
+- Exact rational arithmetic: all four bird rows, request threshold, fixed resident count, founder-first outcome; equal site weights give 9980/10000−1 = −1/500; same four nutrient totals and feasible ratios, constant total abundance, initial focal rate zero and derivatives −1/32 and +1/32.
+- Moved live claim homes, example links and public feeding/model links; retained historical introduction anchors so prior receipts still resolve; checked existing Mills and Posfai bibliography entries.
+
+**Open**
+
+- Evidence — L05 denominator correction independently verified and recheck closed. Wider Table 4 total (111), Fig. 5 report (113, single Genovesa case not displayed) and prose sample (117) remain unreconciled; no common denominator used. L23 plot discrepancy remains unresolved but explicitly excluded as support for the caption.
+- Evidence — Missing matched local counts per entrant (including losses and later arrivals separated), absolute resource removal and intake before response, comparable conditions with and without reallocation, and timing of breeding/food/departure cues. Retain access and timing limits in Appendix A. Conflict in 1987 totals, pedigree coverage, sex breakdown and death/origin inferences cannot be repaired from the recorded samples; do not use them to estimate growth. L06 abstract only; L12 2024 uninspected; narrowed claims require neither.
+- Publication — Confirm the proposed GitHub and site addresses before entering release metadata or offering public links.
+- Computation — Chapter 3 and Appendix B establish conditional forecasts; no matching L16 or L17 field/rare-focal outcomes measured. If computation is subsequently contemplated, determine if it can change the synthesis; no need to rerun an exact example or either published model merely to illustrate the rule.
+- Framework — Predeclare common intervals, information access, rarity bounds and introduction rules in any actual comparison; retain all outcomes and report exits from rarity. Historical causal signs remain unresolved.
+
+**Manual**
+
+- content/docs/01-enabled-spread.md
+- content/docs/02-daphne-major.md
+
+## 31. [Construct the strongest counterexample](prompts/03_framework/adversary.md)
+
+[Adversarial comparison 006](research/reviews/006_adversary.md): the exact primary effect survives, but the same chronological −1/+1 appears when the later matched pair is +1/+1, even with equal total food, demand and head count (C36). Reduced density/demand and fixed opportunities provide further boundaries. Adequate adult access plus early-rain readiness before departure is the strongest compatible historical rival; C09 remains open. A generalist-count threshold is equivalent to the request threshold at matched prefeeding access. Staged three chapter clarifications and reconciled example, claims, brief and style; no new source or simulation.
+
+**Decisions**
+
+- Retain synthesis and question subtitle. Claim only conditional possibility under matched stock vector, count, demand, and known acquisition/demographic rule; chronological signs alone do not establish necessity at the later state. No new resource needed.
+- Treat sufficient adult access with a common early-rain readiness response before departure as the main natural rival, not an observed alternative cause; lower density is disfavored historically. A measured intake/settlement contrast and full paired local means would discriminate.
+- Do not require a separate request aggregate when a known composition count is an equivalent threshold proxy. Preserve the original bird table and use separately labeled variants.
+
+**Checks**
+
+- Confirmed ZIP next task adversary and ran make begin before edits.
+- Reconstructed the argument from current public entry pages and Chapters 1–3; checked relevant ledger, example, reconciliation, Appendix A transfer and Appendix B. Prior verified source inspections inherited; no new publication read.
+- Exact Fraction arithmetic tested seven matched pairs, including unchanged late state, supply mix, density, demand and closed/open external readiness; matched aggregate requests and rarity, and checked classifier agreement for all 101 primary resident mixtures. No simulation or empirical fit.
+
+**Open**
+
+- Evidence — L05 denominator correction independently verified and recheck closed. Wider Table 4 total (111), Fig. 5 report (113, single Genovesa case not displayed) and prose sample (117) remain unreconciled; no common denominator used. L23 plot discrepancy remains unresolved but explicitly excluded as support for the caption.
+- Evidence — Missing matched local counts per entrant (including losses and later arrivals separated), absolute resource removal and intake before response, comparable conditions with and without reallocation, and timing of breeding/food/departure cues. Retain access and timing limits in Appendix A. Conflict in 1987 totals, pedigree coverage, sex breakdown and death/origin inferences cannot be repaired from the recorded samples; do not use them to estimate growth. L06 abstract only; L12 2024 uninspected; narrowed claims require neither.
+- Publication — Confirm the proposed GitHub and site addresses before entering release metadata or offering public links.
+- Computation — Chapter 3 and Appendix B establish conditional forecasts; no matching L16 or L17 field/rare-focal outcomes measured. If computation is subsequently contemplated, determine if it can change the synthesis; no need to rerun an exact example or either published model merely to illustrate the rule.
+- Framework — Predeclare common intervals, information access, rarity bounds and introduction rules in any actual comparison; retain all outcomes and report exits from rarity. Historical causal signs remain unresolved.
+
+**Manual**
+
+- content/docs/01-enabled-spread.md
+- content/docs/02-daphne-major.md
+- content/docs/03-predicting-growth.md

@@ -8,9 +8,15 @@ description: "Definitions and notation used in the comparisons of rare-type grow
 
 **Ancestry.** Relationship through descent, distinct from similarity in diet or competition for the same food.
 
+**Competitive weight.** A nonnegative weight at a site in the site-contest model. Dividing a parent’s weight there by the total weight of all competing parents gives its win probability. Equal integrated weight across conditions does not imply equal weight at realized sites.
+
 **Demand.** The amount of food requested, expressed in common food units when summing across resources. It need not equal what is eaten.
 
 **Enabling change.** A change that makes the difference between nonpositive and positive mean early net change in the matched comparison, with evidence linking the proposed cause to that difference. [§1.4](01-enabled-spread.md#sec-1-4) distinguishes a candidate enabling effect from other outcomes.
+
+**Effort (enzyme capacity).** The allocation of a cell’s enzyme budget to nutrient uptake. Summing this capacity across the cells using a nutrient gives its aggregate effort, not their actual uptake or demand.
+
+**Fast resource balance.** The approximation that concentrations adjust much faster than populations. In a lossless well-mixed nutrient model with feasible uptake, supply equals aggregate uptake at each resource. See [§3.3](03-predicting-growth.md#sec-3-3).
 
 **Focal founder.** An individual of the type introduced at the beginning of the comparison. The focal count includes living founders and their living descendants retaining the trait in the population under study, not independent arrivals.
 
@@ -24,7 +30,11 @@ description: "Definitions and notation used in the comparisons of rare-type grow
 
 **Local recruitment.** Here, locally born young subsequently joining the breeding population. This is distinct from independent immigration and from a census of living focal birds.
 
+**Net per-capita growth rate.** The instantaneous continuous change in abundance divided by abundance, with units of inverse time. Its sign alone need not determine finite count change; see [§3.4](03-predicting-growth.md#sec-3-4).
+
 **Rare.** A type present at a small share of the living population, according to a criterion specified before the comparison. At most 10% at each defined census is the criterion for the invented bird examples, not a general biological threshold.
+
+**Remainder.** Food left after consumption. It can be calculated before feeding when the stocks, requests and acquisition rules are known, but measured only after feeding.
 
 **Resident.** An organism already in the population before the focal founders are introduced.
 
@@ -40,3 +50,19 @@ description: "Definitions and notation used in the comparisons of rare-type grow
 - $F(t)$: living focal count in the study population at census time $t$.
 - $T$: specified common end census time, measured from introduction.
 - $g=(F(T)-k)/k$: net count change per introduced founder over that interval.
+
+### Bird feeding and site contests
+
+- $Q_l$: total resident requests for large-seed food in food units.
+- $R_l$: large-seed food remaining after residents feed, in food units.
+- $A_l$: focal intake of large-seed food, in food units.
+- $x_a$: condition at site $a$; $w_j(x_a)$: parent $j$'s competitive weight there.
+- $p_f(x_a)$: focal parent's win probability at an eligible site; $\mathcal A$: set of eligible offspring sites.
+
+### Continuous nutrient competition
+
+- $n_j$: abundance of cell type $j$; $E$: common per-cell enzyme budget.
+- $s_i$: supply rate of nutrient $i$; $c_i$: its concentration; $r_i(c_i)$: uptake rate per unit effort.
+- $\alpha_{ji}$: per-cell enzyme allocation of type $j$ to nutrient $i$.
+- $D_i=\sum_j n_j\alpha_{ji}$: aggregate effort on nutrient $i$, including the focal type; $U_i$: resident effort on that nutrient.
+- $\delta$: mortality rate; $h_j$: net per-capita growth rate of type $j$ (inverse time).
