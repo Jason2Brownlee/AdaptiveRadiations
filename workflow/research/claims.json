@@ -22,8 +22,8 @@
     "claim": "An order of lineage splits alone cannot establish that a diet shift enabled spread on another branch.",
     "kind": "conditional argument",
     "basis": "The same dates could accompany increased external seed supply or changed competition. Dates alone specify neither resource use nor growth without the shift.",
-    "limit": "Concerns what can be inferred from dates alone. Evidence for any particular history remains to be assessed.",
-    "home": "content/docs/00-introduction.md#radiation",
+    "limit": "Lineage dates and shared ancestry do not supply local diet, removal, intake or growth evidence. Chapter 2 establishes prior overlap and local recruitment independently; the causal comparison remains unidentified.",
+    "home": "content/docs/02-daphne-major.md#sec-2-1",
     "status": "supported"
   },
   {
@@ -50,7 +50,7 @@
     "kind": "biological observation",
     "basis": "L01 pp. 365, 371–373 and L08 pp. 250, 254, 278–279 for earlier use. L02 pp. 229–232, Figs. 1–2 and Table 1. Annual presence in 1973–1994. Unusually early rains in November 1982, first egg after 43% of fortis had begun breeding. November–December rain and the breeding season appear under 1983.",
     "limit": "L02 pp. 231–232 distinguish a suspected 1923 event, nest building in 1974 and song in 1979–1981 from confirmed breeding. The egg does not date the first nest, decision to stay or first breeding ever. Earlier feeding concerns unbanded birds, not necessarily the later parents.",
-    "home": "content/docs/appendix-a-daphne-evidence.md#sec-a-3",
+    "home": "content/docs/02-daphne-major.md#sec-2-3",
     "status": "supported"
   },
   {
@@ -59,7 +59,7 @@
     "kind": "inference about a lineage",
     "basis": "L02 pp. 232, 237–238 and L01 pp. 371–373 give one conjecture from the same episode. Early rain, residents breeding before the first recorded visitor egg, no exceptional caterpillar count at onset. Compare similar rain, food and readiness with different timing of resident activity and track song, departure and nesting. L23 pp. 105–106 adds rapid food growth as a possible joint influence. The team missed the first rains. No test isolates the cue.",
     "limit": "An egg follows the onset of nesting. The order of first responses is unresolved. Both groups might respond directly to rain. No measure of physiological readiness. Forced residence removes this possible cause.",
-    "home": "content/docs/appendix-a-daphne-evidence.md#sec-a-3",
+    "home": "content/docs/02-daphne-major.md#sec-2-3",
     "status": "open"
   },
   {
@@ -68,7 +68,7 @@
     "kind": "biological observation",
     "basis": "L01 pp. 358–366, Figs. 9–14 and Table I. Rust in 1982. One record per bird-year, seed categories divided by seed records. Fig. 12 bridges 1982 to 1984. Fig. 13 compares seven years each side.",
     "limit": "A lower share can accompany unchanged intake or a smaller crop. No timed removal rates. A later shift could follow competition from the newcomer (p. 367). Never convert shares to requests.",
-    "home": "content/docs/appendix-a-daphne-evidence.md#sec-a-2",
+    "home": "content/docs/02-daphne-major.md#sec-2-2",
     "status": "qualified"
   },
   {
@@ -77,7 +77,7 @@
     "kind": "inference about a lineage",
     "basis": "L01 §III.G pp. 372–373 argues against release from competition using resident abundance (Fig. 6 p. 356) and dominance. Neither tests prior seed depletion. Compare accessible stock, removal, visitor intake and local growth with and without reallocation. L08 pp. 279–282 allows a shortage even with dominance. Test patch depletion separately from displacement. L02 pp. 237–238 compares hard seeds across periods and seasonal caterpillar samples. Neither measures accessible Tribulus at onset.",
     "limit": "Hold supply, head count, total demand and breeding opportunities comparable. No gain in access rules out this pathway. Positive mean without reallocation defeats necessity even if competition matters. A resident-first rule assumes an order the field evidence does not establish.",
-    "home": "content/docs/appendix-a-daphne-evidence.md#sec-a-2",
+    "home": "content/docs/02-daphne-major.md#sec-2-5",
     "status": "open"
   },
   {
@@ -86,7 +86,7 @@
     "kind": "conditional argument from biological observations",
     "basis": "L01 Fig. 17 p. 372 and p. 383. L02 pp. 230–233, Table 1. Some 1991 young bred in 1992, others were present then and bred in 1993. Probable immigrants bred during 1987–1992. Origin of unbanded birds unresolved after March 1992. The exponential fit uses six seasons with a full breeding response.",
     "limit": "The best objection is extensive nest coverage and banding. They identify local recruits but miss living nonbreeders in a breeder series. Annual fledgling totals are not simultaneous survivors. Even a complete single cohort would lack matched attempts with and without the diet shift.",
-    "home": "content/docs/appendix-a-daphne-evidence.md#sec-a-4",
+    "home": "content/docs/02-daphne-major.md#sec-2-4",
     "status": "supported"
   },
   {
@@ -95,7 +95,7 @@
     "kind": "biological observation",
     "basis": "L08 p. 279. Fig. 7 and Tables 6–7, pp. 261–262, 266–268, show hard-seed use and bill differences.",
     "limit": "Maximum observed class includes Bursera (p. 257). No individual Tribulus list, sex restriction or feeding assignment for Santa Cruz immigrants (pp. 253–254). A uniform resident diet loses this variation.",
-    "home": "content/docs/appendix-a-daphne-evidence.md#sec-a-1",
+    "home": "content/docs/02-daphne-major.md#sec-2-1",
     "status": "qualified"
   },
   {
@@ -104,7 +104,7 @@
     "kind": "inference about a lineage",
     "basis": "L08 pp. 279–283, Table 10 and qualitative Fig. 12. Higher predicted nonbreeding needs at greater mass. Compare time to locate and process enough kernels with time available.",
     "limit": "Dominance and faster extraction could suffice at high density. No measured daily deficit or established crop failure. Table excludes search and fortis hours disagree with inputs. Fixed rations erase seasonal variation.",
-    "home": "content/docs/appendix-a-daphne-evidence.md#sec-a-2",
+    "home": "content/docs/02-daphne-major.md#sec-2-2",
     "status": "open"
   },
   {
@@ -113,7 +113,7 @@
     "kind": "analogy",
     "basis": "L08 p. 279 reports even brown-plumaged magnirostris dominant over male fortis and scandens. Compare L01 pp. 372–373. A previously eaten seed is unavailable even to a dominant bird.",
     "limit": "Assumes sequential use without replacement. Loses displacement during encounters. Neither dominance nor overlap establishes an island-wide feeding order. The threshold in C04 depends on that order.",
-    "home": "content/docs/appendix-a-daphne-evidence.md#sec-a-5",
+    "home": "content/docs/02-daphne-major.md#sec-2-2",
     "status": "qualified"
   },
   {
@@ -122,7 +122,7 @@
     "kind": "inference about a lineage",
     "basis": "L02 pp. 232, 234 Tables 1 and 4. L04 p. 965 replaces Fig. 3 after L03 p. 1307. L05 pp. 360, 364–366, 369, 371 Table 3 identifies no new breeders in 1984, then 6509 and 6501 in 1986 and 6505 in 1987.",
     "limit": "Social pedigree. None of the original five genotyped. L04 shows 11 initial young against 17 fledged, without a brood key. L05 Table 3 gives six breeders in 1987 against eight implied by p. 369 and L02. No founding sex inference or census from later contribution.",
-    "home": "content/docs/appendix-a-daphne-evidence.md#sec-a-4",
+    "home": "content/docs/02-daphne-major.md#sec-2-4",
     "status": "qualified"
   },
   {
@@ -131,7 +131,7 @@
     "kind": "biological observation",
     "basis": "L02 pp. 229–231, Fig. 1, p. 233 Mean Morphology and pp. 237–238. Most vanished within a year, often near wet onset. Four other birds captured alongside two original colonists did not stay to breed. L01 p. 371 reports some deaths.",
     "limit": "Sightings and captures do not enumerate arrival groups. Even a bird staying through drought might not breed. Assuming every missing bird died or every nonbreeder departed misclassifies fates.",
-    "home": "content/docs/appendix-a-daphne-evidence.md#sec-a-4",
+    "home": "content/docs/02-daphne-major.md#sec-2-4",
     "status": "supported"
   },
   {
@@ -140,7 +140,7 @@
     "kind": "conditional argument",
     "basis": "C10, C14 and C15. L02 pp. 230–234, Figs. 1–3 as corrected by L04 p. 965, Tables 1–2. Entry precedes breeding. Conditioning on breeding drops some starters. Local survivors, later arrivals and later breeders cannot be linked for each entry group at a common elapsed time. L05 pp. 360, 364–369, 371. Selecting the two contributing ancestors excludes three other breeders and all nonbreeders. Even 6505 disappears if we require breeding descendants. See C17–C18.",
     "limit": "Even assuming reliable parentage, missing attempts cannot be scored as zero. Count all entrants before settlement and trace living local founders and descendants retaining the trait, excluding new immigrants. A closed replay supplies that information by design. No sign or necessity follows here.",
-    "home": "content/docs/appendix-a-daphne-evidence.md#sec-a-4",
+    "home": "content/docs/02-daphne-major.md#sec-2-4",
     "status": "supported"
   },
   {
@@ -149,7 +149,7 @@
     "kind": "biological observation and conditional inference",
     "basis": "L02 Table 1 p. 232, L04 p. 965, L05 pp. 363–366, 369 Table 3 and Fig. 3. Four breeders with no new breeders of either origin. Three first-season young subsequently bred.",
     "limit": "Assumes correct identification. Later breeding implies survival through 1984, not continuous residence. L05 pp. 375–376 Table 6 measures persistence only in later nonbreeder samples. A closed population would assume away movement.",
-    "home": "content/docs/appendix-a-daphne-evidence.md#sec-a-4",
+    "home": "content/docs/02-daphne-major.md#sec-2-4",
     "status": "qualified"
   },
   {
@@ -158,7 +158,7 @@
     "kind": "inference about a lineage",
     "basis": "L05 pp. 362, 365–369: both local siblings favor the Rábida–Albany proxy; 6509 typed directly, 6501 inferred from 12 offspring. Page 367 prose reports 117 genotyped presumed immigrants, 23 breeders, 22 fully genotyped breeders, of whom 20 favor the proxy by the >50% criterion, one Santa Cruz and one unassigned. The printed Table 4 totals (38 Santiago proxy, 27 Santa Cruz, 20 Marchena, 14 Isabela, 1 Genovesa, 11 unassigned) sum to 111. Separately Fig. 5, p. 368, reports 113; its four panels total 22+20+31+40=113 and omit the single Genovesa case. L24 §4(d), p. 1068: of 117 unbanded captures in 1988–1998, 22 bred; 18 assigned to Santa Cruz, one to Santiago and three unassigned. L23 Fig. 6.7 caption p. 114 agrees; the light breeder bars do not (about 47% Santa Cruz and 38% unassigned versus 18/22 and 3/22, and positive Pinta versus zero). L23/L24 panel includes direct Santiago and Pinta samples.",
     "limit": "The wider L05 table, figure and prose sample sizes are not reconciled; do not use a common denominator or infer the cause. No direct Santiago sample in L05; later panel includes ten Santiago birds. Equal breeder subset sizes do not establish identical individuals. One compatible father need not be unique. Four of 85 tested offspring mismatch assigned fathers. Unknown local birth treated as immigration in L05. An exact lineage tag in code supplies information that assignment lacks. Neither analysis is an arrival census or observed route. L23 caption restates L24, not independent corroboration. Do not pool later captures or infer why the plot disagrees.",
-    "home": "content/docs/appendix-a-daphne-evidence.md#sec-a-4",
+    "home": "content/docs/02-daphne-major.md#sec-2-4",
     "status": "qualified"
   },
   {
@@ -167,7 +167,7 @@
     "kind": "biological observation",
     "basis": "L22 pp. 55, 99 Fig. 8.3 upper panel, mg/m² by year. L01 pp. 358–360 Figs. 9–10. L02 p. 237 compares longer periods.",
     "limit": "Size classes and annual samples cannot supply December Tribulus availability. Neither a falling share nor vines in 1983 date absolute losses before laying.",
-    "home": "content/docs/appendix-a-daphne-evidence.md#sec-a-2",
+    "home": "content/docs/02-daphne-major.md#sec-2-2",
     "status": "qualified"
   },
   {
@@ -176,7 +176,7 @@
     "kind": "biological observation",
     "basis": "L02 p. 238. December 61 against 65, 15 and 125 in April 1979, March 1980 and April 1981.",
     "limit": "Raw counts. Sampling effort and exact days unspecified there. Different months and plants could conceal a local outbreak. No estimate of prey delivered per nest.",
-    "home": "content/docs/appendix-a-daphne-evidence.md#sec-a-3",
+    "home": "content/docs/02-daphne-major.md#sec-2-3",
     "status": "qualified"
   },
   {
@@ -185,7 +185,7 @@
     "kind": "inference about a lineage",
     "basis": "L02 pp. 232, 237–238 Table 1 and L05 Table 3. L06 abstract suggests a resident comparison only. Test provisioning and repeat nesting at matched wet-season duration and adult food access.",
     "limit": "Requires adequate adult food. A long wet season alone could extend breeding. No brood-specific exposure established. A seed-only program loses nestling diet and a resident population multiplier includes arrivals.",
-    "home": "content/docs/appendix-a-daphne-evidence.md#sec-a-3",
+    "home": "content/docs/02-daphne-major.md#sec-2-3",
     "status": "open"
   },
   {
@@ -194,7 +194,7 @@
     "kind": "biological observation",
     "basis": "L23 p. 106, Causes. Assistants arrived in December. L02 p. 232 dates the egg.",
     "limit": "The gap covers onset. It does not imply that all December activity was missed. A program could record the first response directly.",
-    "home": "content/docs/appendix-a-daphne-evidence.md#sec-a-3",
+    "home": "content/docs/02-daphne-major.md#sec-2-3",
     "status": "supported"
   },
   {
@@ -203,7 +203,7 @@
     "kind": "inference about a lineage",
     "basis": "L23 pp. 105–106. Compare marked birds before and after rain at similar resident activity but different rates of increase in food. Record departures separately from nests.",
     "limit": "No reserve measurements or dated Croton pulse in the passage. Rain could influence both species directly. Forcing birds to remain removes this alternative.",
-    "home": "content/docs/appendix-a-daphne-evidence.md#sec-a-3",
+    "home": "content/docs/02-daphne-major.md#sec-2-3",
     "status": "open"
   },
   {
@@ -212,7 +212,7 @@
     "kind": "inference about a lineage",
     "basis": "L23 pp. 106, 118 and Fig. 6.2 p. 108. Parents of 6501 and 6509 and most of their young reported dead. Compare L05 Table 3 for 1984 breeding.",
     "limit": "No fate criteria or dates within 1984 there. Disappearance could include emigration. Treating the family as all entrants would discard other visitors.",
-    "home": "content/docs/appendix-a-daphne-evidence.md#sec-a-4",
+    "home": "content/docs/02-daphne-major.md#sec-2-4",
     "status": "qualified"
   },
   {
@@ -221,7 +221,7 @@
     "kind": "biological observation",
     "basis": "L23 Fig. 6.11 p. 120. January–March 1985 and 1986, 164 medium and 15 large ground finches, one feeding observation per identified bird.",
     "limit": "Some large ground finches were immigrants. Later overlap cannot date first access or supply absolute feeding requests for a program.",
-    "home": "content/docs/appendix-a-daphne-evidence.md#sec-a-1",
+    "home": "content/docs/02-daphne-major.md#sec-2-1",
     "status": "qualified"
   },
   {
@@ -230,7 +230,7 @@
     "kind": "inference about a lineage",
     "basis": "L13 pp. 371–372, Fig. 1a–b and online Methods, Estimation of genetic distance and phylogeny reconstruction. Trace Daphne fortis_M and Genovesa magnirostris_G to the same internal node, also ancestral in this tree to scandens and others, before joining tree finches or either outgroup. Approximate likelihood over autosomal variants summarizes relationships across loci.",
     "limit": "Sampling and conflicting locus histories limit finer resolution (C27). Neither is shown as ancestor of the other. Genovesa birds cannot stand in for the Daphne founders. Transferring the names to simulated diets supplies no descent, feeding order or date.",
-    "home": "content/docs/appendix-a-daphne-evidence.md#sec-a-1",
+    "home": "content/docs/02-daphne-major.md#sec-2-1",
     "status": "qualified"
   },
   {
@@ -239,7 +239,7 @@
     "kind": "inference about a lineage",
     "basis": "L13 pp. 372–373, network discussion, Fig. 2b and online Methods, ABBA–BABA analysis. With Genovesa magnirostris, Wolf and Pinta difficilis and L. noctis as outgroup, discordant patterns occur at unequal frequencies (34% and 27%). Under a simple unstructured ancestor, incomplete lineage sorting alone predicts symmetry. Authors infer exchange between the difficilis populations. Autosomal and Z trees also disagree in placement of highland difficilis.",
     "limit": "Ancestral subdivision can also cause asymmetry. This test omits fortis and cannot identify exchange between the focal species. A program with inheritance only down isolated branches loses the possibility of gene transfer across branches.",
-    "home": "content/docs/appendix-a-daphne-evidence.md#sec-a-1",
+    "home": "content/docs/02-daphne-major.md#sec-2-1",
     "status": "qualified"
   },
   {
@@ -248,7 +248,7 @@
     "kind": "biological observation",
     "basis": "L08 pp. 278–280, Table 10. Visitor feeding and extraction by the largest local fortis establish overlap. Compiled handling estimates favor magnirostris. L01 pp. 360–365, Figs. 10–12 document resident use separately from L13 ancestry.",
     "limit": "Handling estimates omit search. These are not paired meals or measurements of release. Assigning exclusive seed sizes erases overlap. Giving residents first access imposes an order the tree and feeding records cannot supply.",
-    "home": "content/docs/appendix-a-daphne-evidence.md#sec-a-1",
+    "home": "content/docs/02-daphne-major.md#sec-2-1",
     "status": "qualified"
   },
   {

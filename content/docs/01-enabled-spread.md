@@ -91,6 +91,6 @@ There is also a question of time. A comparison with day one cannot answer what w
 
 When testing a possible new way of making a living, construct the two starting populations explicitly. Record the inputs and the requests before feeding, then the intake and living focal counts. The same total demand can hide a change in the food available to the newcomer. Whether it matters depends on what that food lets the newcomer do.
 
-Look first for the nonpositive-to-positive change in mean net numbers. Growth in both copies defeats necessity there; insufficient evidence for the original mean leaves the proposed enabling effect open. In the natural case we also need records of actual food removal, acquisition and local demographic outcomes. [Appendix A](appendix-a-daphne-evidence.md) shows why breeding records from Daphne Major are not enough to make that comparison.
+Look first for the nonpositive-to-positive change in mean net numbers. Growth in both copies defeats necessity there; insufficient evidence for the original mean leaves the proposed enabling effect open. In the natural case we also need records of actual food removal, acquisition and local demographic outcomes. [Chapter 2](02-daphne-major.md) shows why breeding records from Daphne Major are not enough to make that comparison.
 
 We have bypassed the origin of the specialist by introducing it. An early gain does not establish persistence, the formation of a species or the emergence of further opportunities. It is one possible transition, not continuing innovation.

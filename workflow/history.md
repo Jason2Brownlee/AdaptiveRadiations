@@ -710,3 +710,32 @@ Established [Chapter 1](../content/docs/01-enabled-spread.md) with the matched e
 
 - content/docs/00-introduction.md
 - content/docs/appendix-a-daphne-evidence.md
+
+## 29. [Establish the chapter argument — Chapter 2 — Did the resident diet shift enable spread on Daphne Major?](prompts/03_framework/core_02.md)
+
+Established [Chapter 2](../content/docs/02-daphne-major.md): prior shared use of Tribulus and later local recruitment are established, but neither the matched local growth signs nor preceding absolute release is identified. Table 2.1 separates dated observations from missing causal links. C03 and C06–C28 now point to the chapter; Appendix A preserves the detailed evidence. Added glossary terms, an abstract-only citation and staged shorter introduction and reader links.
+
+**Decisions**
+
+- Keep the natural case separate from the stipulated digital birds. Prior feeding overlap defeats a simple first-arrival account; local recruitment defeats immigration alone, without showing that the shift was necessary. Rain/food/cue responses, supply change and delayed settlement remain plausible.
+- Use a categorical observation/unknown timeline (Table 2.1) for the technical core, preserving the reserved editorial figure for its visual pass. No new literature or estimates needed.
+
+**Checks**
+
+- Read Chapter 1 and traced its matched early-count and rarity requirements into the new chapter. Checked C03 and C06–C28 against the inherited reconciled sources and Appendix A §§A.1–A.4, including dates, the distinction between shares/mass and removals/intake, the reported counterevidence, and local recruitment versus entry cohorts. Retained edition, abstract-only, sample, and visual conflict limits.
+- Checked the chapter’s proposed comparator and two links required for attribution, alternative accounts, table date order, citations and reader navigation. No new publication inspection, simulation or independent census; the historical signs remain unidentified.
+
+**Open**
+
+- Evidence — L05 denominator correction independently verified and recheck closed. Wider Table 4 total (111), Fig. 5 report (113, single Genovesa case not displayed) and prose sample (117) remain unreconciled; no common denominator used. L23 plot discrepancy remains unresolved but explicitly excluded as support for the caption.
+- Evidence — Missing matched local counts per entrant (including losses and later arrivals separated), absolute resource removal and intake before response, comparable conditions with and without reallocation, and timing of breeding/food/departure cues. Retain access and timing limits in Appendix A. Conflict in 1987 totals, pedigree coverage, sex breakdown and death/origin inferences cannot be repaired from the recorded samples; do not use them to estimate growth. L06 abstract only; L12 2024 uninspected; narrowed claims require neither.
+- Computation — L16 needs realized site mix, founder insertion and updated competition for a matched finite interval; L17 requires feasible fast balance. For a finite sign, establish the sign of integrated net growth, possibly by a bound. Neither establishes a matched rare-focal mean; capacity, requests, realized uptake and reproductive counts are distinct.
+- Publication — Confirm the proposed GitHub and site addresses before entering release metadata or offering public links.
+- Framework — Fixed the bird example and illustrative rarity window. For other models specify their own matched common intervals, information access and rarity limits; report any exit from rarity without selecting replays. Historical causal signs remain unresolved.
+
+**Manual**
+
+- content/docs/00-introduction.md
+- content/docs/01-enabled-spread.md
+- content/docs/appendix-a-daphne-evidence.md
+- content/docs/98-references.md

@@ -6,7 +6,7 @@ description: "Separate the history of contact, food use, settlement, and local r
 
 Large ground finches began breeding on Daphne Major during the rains of 1982–83. They had visited the island for years. Did the resident finches change their diets in a way that made breeding and subsequent growth possible for the visitors?
 
-We can separate that question into several parts. The records of the two species' ancestry, feeding, and breeding come from different samples. No one comparison establishes the whole sequence.
+We can separate that question into several parts. The records of the two species' ancestry, feeding, and breeding come from different samples. No one comparison establishes the whole sequence. [Chapter 2](02-daphne-major.md) draws the historical inference from these records; here we examine their sampling, provenance and limits.
 
 ## A.1 Were the birds related, and could they use the same food? {#sec-a-1}
 

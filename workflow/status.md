@@ -1,10 +1,10 @@
 # Adaptive Radiations
 
-**[Next chat — Establish the chapter argument — Chapter 2 — Did the resident diet shift enable spread on Daphne Major?](next.md)** · [New idea](ad_hoc.md) · [Project guide](README.md)
+**[Next chat — Establish the chapter argument — Chapter 3 — What must the programmer know before feeding?](next.md)** · [New idea](ad_hoc.md) · [Project guide](README.md)
 
 In an adaptive radiation, what evidence would show that a change in resource use on one branch enabled a specialist on another to spread when rare?
 
-**28 finished** · 45 queued before further expansion · synthesis
+**29 finished** · 44 queued before further expansion · synthesis
 
 ## Open decisions and checks
 
@@ -16,11 +16,11 @@ In an adaptive radiation, what evidence would show that a change in resource use
 
 ## Latest work
 
+- [Establish the chapter argument — Chapter 2 — Did the resident diet shift enable spread on Daphne Major?](prompts/03_framework/core_02.md) — Established [Chapter 2](../content/docs/02-daphne-major.md): prior shared use of Tribulus and later local recruitment are established, but neither the matched local growth signs nor preceding absolute release is identified. Table 2.1 separates dated observations from missing causal links. C03 and C06–C28 now point to the chapter; Appendix A preserves the detailed evidence. Added glossary terms, an abstract-only citation and staged shorter introduction and reader links.
 - [Establish the chapter argument — Chapter 1 — What would show that a resident change enabled spread?](prompts/03_framework/core_01.md) — Established [Chapter 1](../content/docs/01-enabled-spread.md) with the matched early-count criterion, stipulated distributions, exact digital-bird comparison and sign classification; moved C01/C05 there, added [glossary](../content/docs/97-glossary.md), and staged the introduction and §A.4 reader edits. Detailed feeding calculations remain at the introduction feeding anchor until Chapter 3.
 - [Fix a running example and its visual vocabulary](prompts/03_framework/example.md) — Fixed the [running example](research/example.md) and visual ownership: 100 residents, one founder, divisible seed-food units, exact one-step feeding and count comparison, reduced-demand and smaller-shift controls, founder-first boundary, and separate C05 outcome laws. Explicit rarity and information-access rules retain all outcomes. No new biological result, simulation or diagram; staged two inline introduction replacements.
 - [Map one argument onto the chapters](prompts/03_framework/map.md) — Mapped three dependency-ordered chapters into the brief: the matched early-growth criterion, the Daphne Major historical comparison, and the prefeeding computational decision. Preserve Appendix A for detailed source criticism; no new chapter files yet. Move the open-endedness motivation forward in the introduction; keep the existing results until their canonical chapters exist.
 - [Recheck — L05 wider assignment denominator](prompts/02_evidence/follow_0023_02.md) — [L05 denominator recheck 005](research/reviews/005_l05_denominator_recheck.md) — Sound. Recomputed Table 4 as 111, Fig. 5 as separately reported 113; p. 367 directly supports 20/22 fully typed presumed immigrant breeders favoring the Santiago proxy. C18, founding, reconciliation and Appendix A preserve the panel and sample boundaries. No manuscript edits or further repairs; proceed to chapter mapping.
 - [Correct the wider L05 assignment denominator](prompts/02_evidence/follow_0023_01.md) — Corrected [C18](research/claims.md), [founding notes](research/founding.md) and aligned L05 source/reconciliation records. Table 4 printed totals sum to 111; Fig. 5 separately reports 113 and omits the single Genovesa assignment from its panels. Page 367 prose supports 20/22 fully genotyped presumed immigrant breeders assigned to the Santiago proxy. No reader edits; focused recheck next.
-- [Recheck — Challenge the evidence and project type](prompts/02_evidence/recheck_0020.md) — [Evidence recheck 004](research/reviews/004_evidence_recheck.md) — Both previous manuscript repairs pass. New ledger-only finding: L05 Table 4 sums to 111, not the 113 separately reported in Fig. 5; retain the verified 20/22 breeder subset. Queue a narrow correction and focused recheck, then map. Title and synthesis scope stand.
 
 [Full history](history.md) · [Plan](plan.md)

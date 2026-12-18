@@ -13,6 +13,16 @@ The classical case of character release: Darwin’s finches (*Geospiza*) on Isla
 
 ---
 
+**Gibbs, H. L., and Grant, P. R. (1987).**
+
+Ecological Consequences of an Exceptionally Strong El Niño Event on Darwin’s Finches. *Ecology*, 68(6), 1735–1746.
+
+<https://doi.org/10.2307/1939865>
+
+*Inspected edition:* Indexed abstract only; no full-text findings or printed-page locators used. <https://pubmed.ncbi.nlm.nih.gov/29357173/>
+
+---
+
 **Grant, P. R., and Grant, B. R. (1995).**
 
 The Founding of a New Population of Darwin’s Finches. *Evolution*, 49(2), 229–240.

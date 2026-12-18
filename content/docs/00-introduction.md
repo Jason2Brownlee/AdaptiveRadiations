@@ -52,13 +52,9 @@ We chose the feeding rule. To say that a diet shift enabled spread in a real pop
 
 ## Why did the visitors stay? {#daphne}
 
-Large ground finches visited Daphne Major every dry season and already ate the hard seeds of *Tribulus*. Some resident medium ground finches could eat the same seeds. The two species belong to Darwin’s finch radiation.
+Large ground finches visited Daphne Major for years before the rains of 1982–83. They could already eat some of the same hard seeds as the residents. Why did some stay and breed then?
 
-Heavy rains began in November 1982. The first large ground finch egg of the study was recorded on December 15. The Grants propose that the visitors might have become ready to breed while still on the island, influenced by food and the activity of resident finches. The team missed the first rains.
-
-The resident diet changed, but the records do not establish how many large seeds residents left for the visitors before nesting. Five visitors bred and raised 17 fledglings that season. Later recruitment from one pair establishes local reproduction, not positive mean growth across all groups of visitors.
-
-[Appendix A — What the Daphne Major Evidence Establishes](appendix-a-daphne-evidence.md) separates ancestry, food use, settlement and recruitment. The evidence leaves open whether a change in the resident diet enabled spread. Our digital birds assume an order of feeding and a relationship between food and reproduction that the field records do not establish.
+[Chapter 2](02-daphne-major.md) asks whether a change in the resident diet made the difference or whether the visitors could have spread without it. The records let us separate what the birds did from what we would need to know about the alternative.
 
 ## Who loses a chance to reproduce? {#site-competition}
 
