@@ -1,0 +1,96 @@
+---
+title: "Chapter 1: What would show that a resident change enabled spread?"
+weight: 10
+description: "Use matched introductions and early net change to distinguish an enabling diet shift from one that merely helps."
+---
+
+*How would we know whether a rare specialist needed a change in its competitors' diets to spread?*
+
+Introduce the same specialist into two otherwise comparable populations, one with the change and one without. If its numbers grow on average only in the altered population, we have a candidate enabling effect. If they grow on average in both, the change was unnecessary for growth from that starting state. To explain the effect by competition for food, we also need to establish what the newcomer could obtain in each case.
+
+## 1.1 What we count {#sec-1-1}
+
+We want to know whether existing organisms can change which other ways of living are possible. This is a small part of the question of open-ended evolution. Rather than wait for a new trait to arise, we introduce an organism that already has it. Can its type increase in number while still rare?
+
+Call the organisms already present the residents, and the introduced organisms the focal founders. By spread we mean positive mean early net change in the number of living focal founders and their living descendants retaining the focal trait, per introduced founder. We count members in the population under study, not independent arrivals of the same type.
+
+Let $k>0$ be the number of founders and $F(t)$ the living focal count at census time $t$. Start the clock just after introduction so that $F(0)=k$. At a specified early census time $T$, the net change per founder is
+
+$$
+g = \frac{F(T)-k}{k}.
+$$
+
+This is a count change per introduced bird over the whole interval, not a rate per day. A lost founder contributes no living founder at the end. Its living descendants can still contribute. A complete loss gives $g=-1$. In a local study, a bird that leaves the study population and remains away at the census is a local loss, which does not imply death. A bird whose fate is unknown is not a confirmed loss.
+
+A rising share need not mean spread. If two focal birds among 100 become one among 20, the share rises from 2% to 5% but the focal count falls.
+
+For repeated introductions we use the mean of $g$ over all attempts, with the same starting founder count and introduction conditions. The quantity of interest is the expected change under those conditions, not the result of the most successful attempt. A deterministic outcome is also its own mean.
+
+Choose the early interval and a criterion for rarity of the focal type before observing the outcomes. If other individuals of the same type arrive, they may affect its rarity even though they do not enter the tracked founders’ count. A short common interval should keep the focal type rare, where possible. Include complete losses and rapid increases rather than discarding either. If some attempts leave the rare regime, report that departure and the full common-interval result. We cannot then interpret the whole comparison as growth while rare. A shorter common interval chosen in advance for another comparison could address that problem.
+
+## 1.2 Why count every attempt? {#sec-1-2}
+
+The mean net change does not tell us how likely a gain is.
+
+Consider two invented one-step outcome distributions, each starting with one focal founder and 100 residents held fixed through the end census. For this example, rare means at most 10% of the living birds at each census. Even six focal birds would be only six in 106, so none of the possible outcomes leaves the rare regime.
+
+In the first distribution the five equally likely final counts are 6, 0, 0, 0 and 0. The mean change per founder is $(5-4)/5=+0.2$ birds. There is only a one-in-five chance of increasing.
+
+In the second distribution the five equally likely final counts are 2, 2, 0, 0 and 0. The mean change is $(2-3)/5=-0.2$ birds. The chance of an increase has doubled to two in five even though the mean has become negative.
+
+These are stipulated probability distributions, not five observed replays or outcomes of the feeding rules below. In the first, the occasional large gain outweighs the frequent losses. In the second, gains are more frequent but too small to outweigh the losses. Neither the fraction of successful introductions nor the size of the largest gain answers our question by itself.
+
+## 1.3 Compare two starting populations {#sec-1-3}
+
+Suppose we have 100 digital birds, all generalists that eat both small and large seeds. Save this population. In a copy, replace 50 generalists with 50 small-seed specialists. Then introduce one identical large-seed specialist into each population.
+
+[Table 1.1](#table-1-1) shows what we match. A food unit is a divisible seed equivalent of the same food value in either category. We begin with no food left over and supply eight small-seed units and five large-seed units in each population. No further food arrives during the step.
+
+###### Table 1.1 — The two matched introductions {#table-1-1}
+
+| Starting quantity | Original | Altered |
+| --- | ---: | ---: |
+| Generalists | 100 | 50 |
+| Small-seed specialists | 0 | 50 |
+| Large-seed founders | 1 | 1 |
+| Founder share | 1/101 | 1/101 |
+| Total resident requests (food units) | 8 | 8 |
+
+*Invented populations. Only the resident composition differs: the generalists request 0.04 food units of each size per bird, and the small-seed specialists request 0.08 small-seed units only.*
+
+Adding rather than replacing residents would change their count and the founder's starting share. A replacement alone need not match total demand, however. Demand here is food requested, not food actually eaten. If five large-seed units are available, requests for six and nine units can both produce an intake of five units.
+
+Keep the acquisition and demographic rules unchanged as well. In this example the residents feed first, up to their requests from each food stock, with no substitution. The newcomer can then take up to three large-seed units. If it eats three, it survives and produces one offspring of its type; otherwise it dies without offspring. The residents remain fixed until after the end census. No other arrivals, departures or changes of trait occur.
+
+Under these stipulated rules, the original residents leave one large-seed unit and the altered residents leave three. The final focal counts are zero and two, giving mean changes of −1 and +1 per founder. Both remain within the illustrative rarity criterion of at most 10% at each census. We obtain this result from the chosen rules, not from a measured evolutionary run.
+
+There is a rival explanation worth testing. Keep the 100 generalists but halve both of their requests per bird. They now request four units in total rather than eight, and the newcomer again has enough food to leave two focal birds. Merely reducing total demand can enable growth too. The equal-demand comparison isolates a redistribution of requests; the reduced-demand comparison tests a different cause. See the [feeding calculation](00-introduction.md#radiation) for the food quantities that establish these outcomes. If instead we let the newcomer feed first, it gets its three units in both copies. Under that different acquisition rule the diet shift is unnecessary.
+
+## 1.4 Which signs settle the comparison? {#sec-1-4}
+
+Compare the mean change in the original population with that in the altered population. [Table 1.2](#table-1-2) distinguishes a change in the direction of growth from a change in its magnitude.
+
+###### Table 1.2 — Interpretation of established mean changes {#table-1-2}
+
+| Original | Altered | Interpretation at this starting state |
+| --- | --- | --- |
+| Zero or negative | Positive | Candidate enabling effect |
+| Positive | Positive | Change unnecessary for spread |
+| Positive | Zero or negative | Change prevents positive mean growth |
+| Zero or negative | Zero or negative | Neither permits spread |
+
+In the second row, even a much larger positive mean in the altered copy does not show that the diet change enabled spread. The original copy meets the growth criterion without it. In the first row, individual introductions may still increase in the original population. The claim concerns the mean, not the impossibility of any individual success.
+
+With variable outcomes, we need estimates of the two means and their uncertainty. A positive estimate with an uncertainty interval that includes zero does not establish a positive mean. To establish the candidate reversal, we need defensible evidence that the original mean is at most zero and the altered mean is above zero. A difference between the means alone cannot do this. Leave any required sign unresolved when the evidence cannot settle it. If we already establish positive mean growth without the change, necessity at that state is defeated even if the altered mean is uncertain.
+
+The first row still leaves a question of mechanism. To attribute an enabling effect to changed access to food, establish that the allocation change alters what the newcomer can obtain and that this difference accounts for the demographic response. In the digital example that link follows from the feeding and survival rules. A real population may have different feeding orders, more food supplied from outside, or different breeding opportunities. We cannot assume those mechanisms away.
+
+There is also a question of time. A comparison with day one cannot answer what would have happened much later in the absence of the shift. Other conditions could have changed during the intervening generations. The relevant comparison is the same rare type facing the conditions at the proposed transition, with and without the resident change. Without an adequate comparison, the historical cause remains unidentified.
+
+## What this means in practice {#practical-meaning}
+
+When testing a possible new way of making a living, construct the two starting populations explicitly. Record the inputs and the requests before feeding, then the intake and living focal counts. The same total demand can hide a change in the food available to the newcomer. Whether it matters depends on what that food lets the newcomer do.
+
+Look first for the nonpositive-to-positive change in mean net numbers. Growth in both copies defeats necessity there; insufficient evidence for the original mean leaves the proposed enabling effect open. In the natural case we also need records of actual food removal, acquisition and local demographic outcomes. [Appendix A](appendix-a-daphne-evidence.md) shows why breeding records from Daphne Major are not enough to make that comparison.
+
+We have bypassed the origin of the specialist by introducing it. An early gain does not establish persistence, the formation of a species or the emergence of further opportunities. It is one possible transition, not continuing innovation.

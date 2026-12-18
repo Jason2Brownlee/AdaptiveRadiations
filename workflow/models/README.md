@@ -2,7 +2,7 @@
 
 [Research record](../research/README.md) · [Recorded runs](results/) · [Source](src/)
 
-The [digital birds](../../content/docs/00-introduction.md#rewind) are a thought experiment. No study or run has been specified. Use this runner only if a calculation can settle a named uncertainty. When a study is implemented, document the runtime, dependencies and result path here.
+The [digital birds](../../content/docs/01-enabled-spread.md#sec-1-3) are a thought experiment. No study or run has been specified. Use this runner only if a calculation can settle a named uncertainty. When a study is implemented, document the runtime, dependencies and result path here.
 
 ## Interface for the implementing chat
 

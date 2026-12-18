@@ -20,7 +20,7 @@ The author supplied the recollections in `preface_notes` in the [brief](research
 
 Choose one proposed transition within a documented adaptive radiation. Establish why it belongs there. Identify two branches, their common ancestry, their ecological differences and their opportunity to interact. Ask when they used the same resource, what changed on the first branch and what the second could obtain as a result. Look for evidence about the same specialist’s prospects without the shift. Check changes in external supply and the timing of contact. A family tree, a sequence of appearances and different diets can all be genuine while that last comparison remains unknown.
 
-Treat ordinary competition as a possible explanation for the transition. The radiation supplies the history to explain. Remove the ancestry labels from the proposed program and ask which prediction changes. If none does, keep the ecological explanation and say what the historical evidence adds or leaves unresolved. Require separate evidence for species formation. Drop the [birds](../content/docs/00-introduction.md#rewind) if they distort the case.
+Treat ordinary competition as a possible explanation for the transition. The radiation supplies the history to explain. Remove the ancestry labels from the proposed program and ask which prediction changes. If none does, keep the ecological explanation and say what the historical evidence adds or leaves unresolved. Require separate evidence for species formation. Drop the [birds](../content/docs/01-enabled-spread.md#sec-1-3) if they distort the case.
 
 ## Compare one change
 

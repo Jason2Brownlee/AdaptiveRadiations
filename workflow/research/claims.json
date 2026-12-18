@@ -3,16 +3,16 @@
     "id": "C01",
     "claim": "If mean early change is positive in both copies, the replacement was unnecessary for positive mean growth at that starting state.",
     "kind": "conditional argument",
-    "basis": "Spread here means positive mean early change in focal numbers per introduced individual. The original copy meets this criterion without the replacement.",
-    "limit": "Matched introductions, all attempts and one common early interval. A larger mean can accompany a smaller chance of increase. The comparison leaves other dates, the cause of any delay and persistence open.",
-    "home": "content/docs/00-introduction.md#rewind",
+    "basis": "The matched comparison and definition in Chapter 1, §§1.1 and 1.4: the original copy meets the positive mean count-change criterion without replacement. Nonpositive-to-positive is a candidate enabling effect; attribution requires evidence for the mechanism.",
+    "limit": "Matched introductions, all attempts including losses and fast growth, one common early interval and predeclared rarity criterion. If the rare regime is left, report the limit without filtering. A larger mean can accompany a smaller chance of increase. Uncertain signs, other dates, the cause of any delay and persistence remain open.",
+    "home": "content/docs/01-enabled-spread.md#sec-1-4",
     "status": "supported"
   },
   {
     "id": "C02",
     "claim": "In the stipulated one-step bird example, reallocating the same total requests can turn nonpositive growth into positive growth for the same rare specialist.",
     "kind": "exact example",
-    "basis": "C04: match count, supplies (8 small, 5 large), total requests 8 and one introduced bird. Change requests (4,4) to (6,2), leaving 1 versus 3 large seeds. Under stipulated feeding and reproduction, final focal counts 0 versus 2; net per founder −1 versus +1.",
+    "basis": "Exact table in example.md: match 100 residents, stocks (8 small, 5 large divisible food units), total requests 8 and one founder. Replace 50 G with 50 S to change requests (4,4) to (6,2), leaving 1 versus 3 large-food units. Final focal counts 0 versus 2, net per founder −1 versus +1.",
     "limit": "Existence result under resident-first depletion, common food units and the stipulated one-step rule. Neither an empirical observation nor a necessity claim about Daphne (C09).",
     "home": "content/docs/00-introduction.md#radiation",
     "status": "supported"
@@ -30,7 +30,7 @@
     "id": "C04",
     "claim": "In the one-step example, resident count and total demand cannot always predict growth. One question about large-seed requests suffices.",
     "kind": "exact example",
-    "basis": "Scope review 001, finding 1. With eight small and five large seeds, requests (4,4) and (6,2) total eight but leave one and three large seeds. One founder leaves zero or two focal birds respectively. Growth requires and follows from at most two large seeds requested. Requests (5,3) improve access without growth.",
+    "basis": "Exact table in example.md: equal N=100 and Q=8, allocations (4,4) and (6,2) give −1 versus +1 birds per founder. Growth iff resident large-food requests ≤2 units. A 25-for-25 swap (5,3) improves access without growth; founder-first gives +1 in both copies.",
     "limit": "Fixed supplies, residents first, known requests before feeding and stipulated threshold. No historical inference or universal requirement to track diets.",
     "home": "content/docs/00-introduction.md#radiation",
     "status": "supported"
@@ -40,8 +40,8 @@
     "claim": "A positive mean can coexist with frequent losses. An increase can be more likely in a setting with a negative mean.",
     "kind": "exact example",
     "basis": "Scope review 001, finding 2. With one founder, five equally likely final counts of 6, 0, 0, 0, 0 give (5 − 4)/5 = +0.2 and a 1/5 chance of increase. Counts of 2, 2, 0, 0, 0 give (2 − 3)/5 = −0.2 and a 2/5 chance.",
-    "limit": "Stipulated outcomes over the same short interval with even six birds rare. Neither distribution estimates a historical probability.",
-    "home": "content/docs/00-introduction.md#rewind",
+    "limit": "Separate stipulated equiprobable outcome laws, not outputs of the feeding rule or measured replays. Fixed 100 residents, one step, ≤10% focal share at both censuses; 6/106 qualifies. Neither distribution estimates a historical probability.",
+    "home": "content/docs/01-enabled-spread.md#sec-1-2",
     "status": "supported"
   },
   {

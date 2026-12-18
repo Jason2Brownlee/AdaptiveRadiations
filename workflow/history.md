@@ -650,3 +650,63 @@ Mapped three dependency-ordered chapters into the brief: the matched early-growt
 **Manual**
 
 - content/docs/00-introduction.md
+
+## 27. [Fix a running example and its visual vocabulary](prompts/03_framework/example.md)
+
+Fixed the [running example](research/example.md) and visual ownership: 100 residents, one founder, divisible seed-food units, exact one-step feeding and count comparison, reduced-demand and smaller-shift controls, founder-first boundary, and separate C05 outcome laws. Explicit rarity and information-access rules retain all outcomes. No new biological result, simulation or diagram; staged two inline introduction replacements.
+
+**Decisions**
+
+- Retain the invented digital birds as ordinary competition, not a radiation model; choose 100 fixed residents and illustrative ≤10% census rarity, food units divisible so per-resident request mapping is exact.
+- Reserve editorial figures f01–f04 by chapter, separate observed natural chronology from invented quantities; no figure asset until its visual pass.
+- A prospective common window and rarity definition must not condition on observed outcomes; unresolved growth signs and the historical release comparison stay unresolved.
+
+**Checks**
+
+- make begin confirmed example.
+- Exact rational arithmetic in Python checked all four resident-first rows, founder-first acquisition and threshold cases, and both C05 means, increase probabilities and rarity bounds (including losses and six-bird endpoint).
+- Checked chapter map and claims against the agreed running example; no external source reinspection or simulation required.
+
+**Open**
+
+- Evidence — L05 denominator correction independently verified and recheck closed. Wider Table 4 total (111), Fig. 5 report (113, single Genovesa case not displayed) and prose sample (117) remain unreconciled; no common denominator used. L23 plot discrepancy remains unresolved but explicitly excluded as support for the caption.
+- Evidence — Missing matched local counts per entrant (including losses and later arrivals separated), absolute resource removal and intake before response, comparable conditions with and without reallocation, and timing of breeding/food/departure cues. Retain access and timing limits in Appendix A. Conflict in 1987 totals, pedigree coverage, sex breakdown and death/origin inferences cannot be repaired from the recorded samples; do not use them to estimate growth. L06 abstract only; L12 2024 uninspected; narrowed claims require neither.
+- Computation — L16 needs realized site mix, founder insertion and updated competition for a matched finite interval; L17 requires feasible fast balance. For a finite sign, establish the sign of integrated net growth, possibly by a bound. Neither establishes a matched rare-focal mean; capacity, requests, realized uptake and reproductive counts are distinct.
+- Publication — Confirm the proposed GitHub and site addresses before entering release metadata or offering public links.
+- Framework — Fixed the bird example and illustrative rarity window. For other models specify their own matched common intervals, information access and rarity limits; report any exit from rarity without selecting replays. Historical causal signs remain unresolved.
+
+**Manual**
+
+- content/docs/00-introduction.md
+
+## 28. [Establish the chapter argument — Chapter 1 — What would show that a resident change enabled spread?](prompts/03_framework/core_01.md)
+
+Established [Chapter 1](../content/docs/01-enabled-spread.md) with the matched early-count criterion, stipulated distributions, exact digital-bird comparison and sign classification; moved C01/C05 there, added [glossary](../content/docs/97-glossary.md), and staged the introduction and §A.4 reader edits. Detailed feeding calculations remain at the introduction feeding anchor until Chapter 3.
+
+**Decisions**
+
+- Use living local focal numbers per founder, not relative share, surviving breeder count or chance of growth. Unknown fate is not confirmed loss. Predeclare a common interval and focal rarity criterion, retain all attempts and disclose exits.
+- Compare the two established mean signs, treating nonpositive-to-positive only as a candidate enabling effect until access and demographic linkage are established. Positive original mean defeats necessity at that state even when the altered sign is uncertain.
+- Preserve the exact stipulated 100-resident bird example and C05 separate probability laws; no new empirical claims, citations, diagrams or simulations. Visual work remains scheduled. Leave C02/C04 feeding arithmetic in its present public home until Chapter 3.
+- New chapter and glossary are bulk files; introduction and Appendix A are manual reader edits. No source rereading required for this conditional argument.
+
+**Checks**
+
+- Confirmed supplied next prompt and make begin identify core_01; read required workflow files, running example, C01/C05 and relevant linked manuscript and evidence records.
+- Recomputed fixed request/remainder and net count rows with exact rational arithmetic: original −1, shifted +1, half demand +1, smaller shift −1; founder-first yields +1 in each.
+- Recomputed both five-outcome laws exactly: +1/5 and −1/5 mean; 1/5 and 2/5 increase probability; maximum share 6/106 < 10%.
+- Traced all four established sign cases, original-positive/altered-unknown boundary, rarity exit, independent arrivals and local loss/unknown fate; distinguished demand, intake and actual acquisition; retained historical identification limit.
+- Reconciled live canonical claim homes and links, retaining historical receipts and still-current feeding and source locators.
+
+**Open**
+
+- Evidence — L05 denominator correction independently verified and recheck closed. Wider Table 4 total (111), Fig. 5 report (113, single Genovesa case not displayed) and prose sample (117) remain unreconciled; no common denominator used. L23 plot discrepancy remains unresolved but explicitly excluded as support for the caption.
+- Evidence — Missing matched local counts per entrant (including losses and later arrivals separated), absolute resource removal and intake before response, comparable conditions with and without reallocation, and timing of breeding/food/departure cues. Retain access and timing limits in Appendix A. Conflict in 1987 totals, pedigree coverage, sex breakdown and death/origin inferences cannot be repaired from the recorded samples; do not use them to estimate growth. L06 abstract only; L12 2024 uninspected; narrowed claims require neither.
+- Computation — L16 needs realized site mix, founder insertion and updated competition for a matched finite interval; L17 requires feasible fast balance. For a finite sign, establish the sign of integrated net growth, possibly by a bound. Neither establishes a matched rare-focal mean; capacity, requests, realized uptake and reproductive counts are distinct.
+- Publication — Confirm the proposed GitHub and site addresses before entering release metadata or offering public links.
+- Framework — Fixed the bird example and illustrative rarity window. For other models specify their own matched common intervals, information access and rarity limits; report any exit from rarity without selecting replays. Historical causal signs remain unresolved.
+
+**Manual**
+
+- content/docs/00-introduction.md
+- content/docs/appendix-a-daphne-evidence.md

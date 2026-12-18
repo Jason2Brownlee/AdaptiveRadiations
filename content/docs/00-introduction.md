@@ -18,27 +18,13 @@ How many could a newcomer have eaten while all those generalists were feeding?
 
 ## A simulation we can rewind {#rewind}
 
-Go back to the first day and put a few large-seed specialists among the generalists. Suppose we replay those first few days many times and find that, on average, their numbers grow. What took so long in the original population? Perhaps we were waiting for a bird that could live on large seeds alone.
+Go back to the first day and introduce a rare large-seed specialist among the generalists. If it can spread among them, perhaps the population was just waiting for that kind of bird to appear.
 
-Now suppose the average change is negative when we introduce the birds on day one and positive when we introduce them much later. Did the small-seed specialists make the difference? There might simply be fewer birds to feed.
+Now make a copy of the population and replace some generalists with an equal number of small-seed specialists. Introduce the same newcomer into both copies. Keep the supply of food and the total amount requested by the residents the same.
 
-We can ask a sharper question. Make two copies of the original population. In one copy, replace some generalists with an equal number of small-seed specialists. Leave everything else alone, including the seeds on the ground and the daily supply of each size. Add the same few large-seed specialists to both copies.
+Does the newcomer increase in number on average only after the switch, or was growth possible without it? [Chapter 1](01-enabled-spread.md) establishes what we must compare. Even if more introductions fail than succeed, the occasional large gain can outweigh those losses.
 
-What do we mean by *spread*? A group can gain a larger share of a shrinking population even as it loses members. We want to know whether its numbers grow on average while it is rare.
-
-Replay the same short interval in each copy. Count the surviving founders and their living descendants that share the trait. Subtract the number of founders, then divide by that same number. We say the type spreads if this change per founder is positive on average across all replays, including those with no survivors.
-
-How often does the count increase? The mean alone can’t tell us.
-
-Start with one founder in a population where even six birds of its type would be rare. Suppose five equally likely replays end with 6, 0, 0, 0 and 0 birds of that type. One gain of five outweighs four losses of one. The mean change is +0.2 birds per founder even though most introductions fail.
-
-Now suppose the five equally likely replays end with 2, 2, 0, 0 and 0. Across the five replays we gain two birds and lose three. The mean change is −0.2 birds per founder, yet the chance of an increase has doubled from one in five to two in five.
-
-If the mean is positive in both copies, the newcomers can spread among the generalists even if the swap helps them grow faster. For the swap to have enabled spread here, the mean would have to be zero or negative without it and positive with it.
-
-Even with a zero or negative mean on day one, individual introductions may succeed. To ask whether the specialist needed the shift to spread later, we have to compare the same specialist with and without the shift under the conditions it faced then.
-
-Perhaps the replacements simply want less of everything. In our program, demand is how much food the birds request. Intake is how much they eat. If only five large seeds are available, birds that request six and birds that request nine can both eat five. What happens if we keep total demand fixed and shift some of it to small seeds?
+The two introductions help us ask whether a diet shift can matter at all. To explain a transition much later in the population's history, we would need the comparison under the conditions at that later time.
 
 ## Where the biology comes in {#radiation}
 
@@ -50,13 +36,17 @@ The birds in our program are imaginary. With a real family tree, even a date for
 
 Did the descendants simply take up opportunities that were there all along? Or did they change one another’s opportunities as they diverged? The program lets us spell out what would have to happen for the second explanation to work.
 
-Suppose we want to predict growth before any bird feeds. Give the same number of residents eight small seeds and five large ones, all worth the same amount of food. The residents eat first. One rare newcomer then eats up to three large seeds. In this one step, it leaves two living birds of its type if it eats three seeds and none otherwise.
+Suppose we want to predict growth before any bird feeds. Start with 100 generalists. Give them eight units of small-seed food and five units of large-seed food, with nothing left over from an earlier step. Each unit represents the same amount of food and can be divided. Each generalist requests 0.04 units of each size. A small-seed specialist requests 0.08 units of small-seed food and no large-seed food.
 
-If the residents request four small seeds and four large ones, they leave just one large seed. Halve both requests and they leave three. The newcomer’s type now increases with just as many mouths to feed.
+Introduce one large-seed specialist. The residents eat first, up to their requests, and the newcomer eats up to three units of large-seed food. If it eats three, the founder survives and produces one offspring of its type. Otherwise it dies without offspring. Count immediately after this step, before any resident demographic change. We have stipulated the residents’ requests, not a rule for their survival. The newcomer starts as one bird in 101 and even two focal birds in 102 are rare by the illustrative criterion of at most 10% of the living birds at each census.
 
-Now try six small seeds and two large ones. The residents request eight seeds in all, just as they did in the first case. Yet they leave three large seeds instead of one. A program given only the resident count and total demand must give the same answer in both cases. One answer will be wrong.
+The generalists request four units of each food, leaving one large-seed unit. The newcomer dies. Halve both resident requests and they leave three large-seed units. The newcomer now leaves two focal birds with just as many residents.
 
-Here we need only ask whether the residents request at most two large seeds. We can calculate how many will remain from those requests. To measure the remainder directly, we would have to wait until the residents had eaten. And if they request five small seeds and three large ones, they leave two large seeds. That improves on one, but the newcomer still falls short.
+Instead, replace 50 generalists with 50 small-seed specialists. The residents request six small-seed units and two large-seed units: eight in total, as before. They leave three large-seed units instead of one. The same newcomer leaves two focal birds instead of none. A program given only resident count and total demand must give the same answer in both cases. One answer will be wrong.
+
+Here we need only ask whether the residents request at most two large-seed units. We can calculate how much will remain from those requests. To measure the remainder directly, we would have to wait until the residents had eaten. Replace just 25 generalists instead of 50 and the residents request five small-seed units and three large-seed units. They leave two large-seed units. Access improves but the newcomer still falls short.
+
+If we change the rules and let the newcomer feed first, it gets three large-seed units in both the original and the altered population. The diet shift is no longer needed for growth. This is a different feeding rule, not another outcome under the first rule.
 
 We chose the feeding rule. To say that a diet shift enabled spread in a real population, we need evidence about what the specialist could have obtained without the shift at the time it occurred.
 
