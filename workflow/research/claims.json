@@ -46,10 +46,10 @@
   },
   {
     "id": "C06",
-    "claim": "Large ground finches visited and used Tribulus before breeding on Daphne Major in December 1982.",
+    "claim": "Large ground finches had used Tribulus on Daphne Major before the first recorded egg of the study on December 15, 1982.",
     "kind": "biological observation",
-    "basis": "L01 pp. 347, 363, 365, 371–373, 383. Fig. 1 p. 350 groups November–December rain with 1983. Fig. 17 starts in 1983. L08 pp. 250, 254, 278–279 reports earlier Daphne feeding. The 54% covers all hard seeds, mostly Tribulus. Exact visitor sampling dates are unspecified.",
-    "limit": "Earlier feeding summarized from unbanded birds. Wet-season disappearance does not trace individual departures or establish adequate intake. No exact nest day inferred.",
+    "basis": "L01 pp. 365, 371–373 and L08 pp. 250, 254, 278–279 for earlier use. L02 pp. 229–232, Figs. 1–2 and Table 1. Annual presence in 1973–1994. Unusually early rains in November 1982, first egg after 43% of fortis had begun breeding. November–December rain and the breeding season appear under 1983.",
+    "limit": "L02 pp. 231–232 distinguish a suspected 1923 event, nest building in 1974 and song in 1979–1981 from confirmed breeding. The egg does not date the first nest, decision to stay or first breeding ever. Earlier feeding concerns unbanded birds, not necessarily the later parents.",
     "home": "content/docs/00-introduction.md#daphne",
     "status": "supported"
   },
@@ -57,8 +57,8 @@
     "id": "C07",
     "claim": "Early rain may have prompted breeding through the activity of other finches before visitors were ready to leave.",
     "kind": "inference about a lineage",
-    "basis": "L01 §III.G pp. 371–373. Repeated visits, usual decline at wet onset, unusually early heavy rains and first breeding. Authors report neither unusually abundant food nor depressed resident densities.",
-    "limit": "Timing fits. Readiness and response without the cue are unknown. Rain also changes food. Holding retention fixed in a program removes this explanation.",
+    "basis": "L02 pp. 232, 237–238 and L01 pp. 371–373 give one conjecture from the same episode. Early rain, residents breeding before the first recorded visitor egg, no exceptional caterpillar count at onset. Compare similar rain, food and readiness with different timing of resident activity and track song, departure and nesting.",
+    "limit": "An egg follows the onset of nesting. The order of first responses is unresolved. Both groups might respond directly to rain. No measure of physiological readiness. Forced residence removes this possible cause.",
     "home": "content/docs/00-introduction.md#daphne",
     "status": "open"
   },
@@ -75,17 +75,17 @@
     "id": "C09",
     "claim": "A change in resident diet freed enough Tribulus to enable local spread.",
     "kind": "inference about a lineage",
-    "basis": "L01 §III.G pp. 372–373 argues against release from competition using resident abundance (Fig. 6 p. 356) and dominance. Neither tests prior seed depletion. Compare accessible stock, removal, visitor intake and local growth with and without reallocation. L08 pp. 279–282 allows a shortage even with dominance. Test patch depletion separately from displacement.",
+    "basis": "L01 §III.G pp. 372–373 argues against release from competition using resident abundance (Fig. 6 p. 356) and dominance. Neither tests prior seed depletion. Compare accessible stock, removal, visitor intake and local growth with and without reallocation. L08 pp. 279–282 allows a shortage even with dominance. Test patch depletion separately from displacement. L02 pp. 237–238 compares hard seeds across periods and seasonal caterpillar samples. Neither measures accessible Tribulus at onset.",
     "limit": "Hold supply, head count, total demand and breeding opportunities comparable. No gain in access rules out this pathway. Positive mean without reallocation defeats necessity even if competition matters. A resident-first rule assumes an order the field evidence does not establish.",
     "home": "content/docs/00-introduction.md#daphne",
     "status": "open"
   },
   {
     "id": "C10",
-    "claim": "The increase in breeding males cannot identify mean early local change per founder.",
+    "claim": "Breeder counts cannot identify mean early local change per entrant, even with records of local recruitment.",
     "kind": "biological observation",
-    "basis": "L01 Fig. 17 p. 372 and §V p. 383 attribute growth to local recruitment and further immigration. No breeding in 1985, 1988 or 1989. Breeding assumed for territorial males in 1994.",
-    "limit": "The series omits nonbreeders as a class of interest and lacks matched attempts including losses. A program counting only founders and descendants excludes later arrivals by design.",
+    "basis": "L01 Fig. 17 p. 372 and p. 383. L02 pp. 230–233, Table 1. Some 1991 young bred in 1992, others were present then and bred in 1993. Probable immigrants bred during 1987–1992. Origin of unbanded birds unresolved after March 1992. The exponential fit uses six seasons with a full breeding response.",
+    "limit": "The best objection is extensive nest coverage and banding. They identify local recruits but miss living nonbreeders in a breeder series. Annual fledgling totals are not simultaneous survivors. Even a complete single cohort would lack matched attempts with and without the diet shift.",
     "home": "content/docs/00-introduction.md#daphne",
     "status": "supported"
   },
@@ -115,5 +115,32 @@
     "limit": "Assumes sequential use without replacement. Loses displacement during encounters. Neither dominance nor overlap establishes an island-wide feeding order. The threshold in C04 depends on that order.",
     "home": "content/docs/00-introduction.md#daphne",
     "status": "qualified"
+  },
+  {
+    "id": "C14",
+    "claim": "Some first-season young became local breeders. The observed pedigree traces these recruits to one original pair.",
+    "kind": "inference about a lineage",
+    "basis": "L02 pp. 232, 234, 237, Tables 1 and 4. L03 p. 1307 repeats the inverted Fig. 3. L04 p. 965 explicitly replaces both diagrams. With unrelated founders, related pairings imply recruitment by 1987. First-season young still bred in 1993.",
+    "limit": "No exact first recruitment year from these rows. Parentage inferred from pairs. Later offspring shown only if recruited. First-generation symbols cannot safely reconcile the Table 1 totals. Neither notice resolves L01 p. 372 versus L02 p. 232 on sex. Selecting successful ancestors drops other entrants.",
+    "home": "content/docs/00-introduction.md#daphne",
+    "status": "qualified"
+  },
+  {
+    "id": "C15",
+    "claim": "Some contemporaries of the first breeders did not stay to breed. Disappearance alone cannot tell us which birds flew home.",
+    "kind": "biological observation",
+    "basis": "L02 pp. 229–231, Fig. 1, p. 233 Mean Morphology and pp. 237–238. Most vanished within a year, often near wet onset. Four other birds captured alongside two original colonists did not stay to breed. L01 p. 371 reports some deaths.",
+    "limit": "Sightings and captures do not enumerate arrival groups. Even a bird staying through drought might not breed. Assuming every missing bird died or every nonbreeder departed misclassifies fates.",
+    "home": "content/docs/00-introduction.md#daphne",
+    "status": "supported"
+  },
+  {
+    "id": "C16",
+    "claim": "The published record cannot supply every attempt, including complete losses, and an early local count per entrant excluding subsequent arrivals.",
+    "kind": "conditional argument",
+    "basis": "C10, C14 and C15. L02 pp. 230–234, Figs. 1–3 as corrected by L04 p. 965, Tables 1–2. Entry precedes breeding. Conditioning on breeding drops some starters. Local survivors, later arrivals and later breeders cannot be linked for each entry group at a common elapsed time.",
+    "limit": "Even assuming reliable parentage, missing attempts cannot be scored as zero. Count all entrants before settlement and trace living local founders and descendants retaining the trait, excluding new immigrants. A closed replay supplies that information by design. No sign or necessity follows here.",
+    "home": "content/docs/00-introduction.md#daphne",
+    "status": "supported"
   }
 ]

@@ -2,7 +2,7 @@
 
 [Search](search.md) · [Access and editions](sources.md) · [Brief](brief.json) · [Queue](../plan.md)
 
-Selection on 18 December 2026 uses the recorded screening evidence. All nine reviews remain pending. Suggested filenames identify requested copies. Record actual provenance on receipt. Keep papers outside the project.
+Selection on 18 December 2026 uses the recorded screening evidence. All nine reviews were pending at selection. See [status](../status.md) for the current queue. Suggested filenames identify requested copies. Record actual provenance on receipt. Keep papers outside the project.
 
 ## One proposed transition
 
@@ -14,7 +14,7 @@ The Grants’ proposed alternative in L01 puts the timing of rain relative to de
 |---|---|
 | L01 | The authors’ case against competitive release alongside the sampling gaps in their diet series. Check the printed chapter before relying on the excerpts. |
 | L08 | Earlier feeding by visitors versus adequate food to stay through a lean period. Check the strongest food limitation argument even if the breeding cue is plausible. |
-| L02 with L03 and L04 | The original chronology and who was at risk of leaving. Both notices qualify the same paper. Inspect each before relying on corrected details. Their subjects remain unknown. |
+| L02 with L03 and L04 | The original chronology and who was at risk of leaving. Use the [corrected pedigree](founding.md) for descent. Both errata concern Fig. 3, and only L04 shows it upright. |
 | L05 | Whether apparent expansion reflects local reproduction, continued immigration or selection of successful ancestors in hindsight. Pedigree evidence can change which birds count. |
 | L06 | Whether seasonal averages conceal changes in external food supply between settlement and later breeding. |
 | L12, chapter 6 | Whether the later account revises the proposed trigger or identifies additional observations. It cannot supply independent replication by retelling the event. |

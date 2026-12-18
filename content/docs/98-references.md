@@ -13,6 +13,18 @@ The classical case of character release: Darwin’s finches (*Geospiza*) on Isla
 
 ---
 
+**Grant, P. R., and Grant, B. R. (1995).**
+
+The Founding of a New Population of Darwin’s Finches. *Evolution*, 49(2), 229–240.
+
+<https://doi.org/10.1111/j.1558-5646.1995.tb02235.x>
+
+*Inspected edition:* The 1995 journal article and both errata. Citations use printed pages. Figure 3 on p. 234 appeared upside down. The first erratum (*Evolution*, 49(6), p. 1307, 1995) repeated the error. Use the second (*Evolution*, 50(2), p. 965, 1996).
+
+[1995 erratum](https://doi.org/10.1111/j.1558-5646.1995.tb04465.x) · [1996 erratum](https://doi.org/10.1111/j.1558-5646.1996.tb03910.x)
+
+---
+
 **Grant, P. R., and Grant, B. R. (1996).**
 
 Finch Communities in a Climatically Fluctuating Environment. In M. L. Cody and J. A. Smallwood (eds.), *Long-Term Studies of Vertebrate Communities*, chapter 12, pp. 343–390. Academic Press.

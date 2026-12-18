@@ -1,6 +1,6 @@
 # Handoff procedure for the model
 
-The author never edits a status file, queue, prompt or ledger. These directions are for the chat that has the working ZIP. Read the included tools before execution. Use Python 3.11+ and Make from the root of the extracted project. The queue and manuscript checks need only the Python standard library. If Make is unavailable, use the Python equivalents at the end.
+The author never edits a status file, queue, prompt or ledger. These directions are for the chat that has the working ZIP. Trust the bundled tools unless modifying or debugging them. Use Python 3.11+ and Make from the root of the extracted project. The queue and manuscript checks need only the Python standard library. If Make is unavailable, use the Python equivalents at the end.
 
 ## Start once, before changing files
 

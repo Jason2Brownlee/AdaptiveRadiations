@@ -267,3 +267,31 @@ Clarified [finding 2](research/reviews/001_scope.md) beside the [definition of s
 
 - content/docs/00-introduction.md
 - content/docs/98-references.md
+
+## 12. [Critically read one source — L02 with L03–L04 — The Founding of a New Population of Darwin’s Finches](prompts/02_evidence/source_03.md)
+
+[Which visitors enter the comparison?](research/founding.md) — The first egg dates to December 15, 1982. Young from one original pair later bred. The corrected pedigree cannot supply a fixed-time local count for every arrival group.
+
+**Decisions**
+
+- Use L04 p. 965 for Fig. 3. L03 p. 1307 repeats the inversion. Neither changes Table 1. Kept unresolved counts, composition and the exact first recruitment year out of the book.
+- Treat L01 and L02 as accounts of a single event. Earlier resident breeding fits the proposed cue. A shared response to rain remains possible.
+- Use the visitors captured alongside breeders and the 1991 young present before breeding to show why each end of the count matters. Clarified the L05 comparison in the queue.
+
+**Checks**
+
+- Confirmed source_03 in the current project and matched the supplied source_02 update to files already present. Ran make begin before editing.
+- Checked printed pp. 229–240, both errata in full and L01 pp. 371–373. Matched copy digests and publication data. Compared L04 with the Oxford page image.
+- Compared Figs. 1–3, Tables 1, 2 and 4 and the corrected figure against the text. Checked the conflicting survival denominators, claim anchors, DOI links in the bibliography and exclusion of disputed figures. Ran the manuscript checker and make manuscript.
+
+**Open**
+
+- Evidence — L05 may refine early recruitment, parentage, losses and immigration. First recruitment year and founding composition remain uncertain. No complete visitor series, matched local mean, isolated breeding cue or measured release from competition. Check food at onset separately from later broods. Lean-season adequacy and feeding order remain unknown.
+- Computation — Check L16’s inconsistent Fig. 4 color key and L17’s typeset Eq. (4) if used. Neither inspected comparison gives the specified finite-interval mean.
+- Framework — Keep the birds only if they clarify the evidence. If an explicit comparison survives, specify rarity, the common early interval, comparable resource quantities and uncertainty before interpreting growth.
+- Publication — Confirm the proposed GitHub and site addresses before entering release metadata or offering public links.
+
+**Manual**
+
+- content/docs/00-introduction.md
+- content/docs/98-references.md

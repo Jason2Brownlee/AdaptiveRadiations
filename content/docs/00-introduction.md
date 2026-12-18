@@ -60,9 +60,11 @@ We chose the feeding rule. To say that a diet shift enabled spread in a real pop
 
 ## Why did the visitors stay? {#daphne}
 
-Large ground finches visited Daphne Major every dry season. They already ate the hard seeds of *Tribulus*. As the rains began, visitor numbers usually fell toward zero. In November 1982 the rains came early and heavy. In December the visitors bred on the island (Grant and Grant, 1996, Fig. 1, pp. 365, 371–373, 383).
+Large ground finches visited Daphne Major every dry season. They already ate the hard seeds of *Tribulus*. As the rains began, visitor numbers usually fell toward zero. The Grants suspected that the visitors had returned to their home islands, though they found a few dead on Daphne (Grant and Grant, 1996, pp. 365, 371).
 
-The Grants suggest that other finches began breeding so quickly that their activity prompted the visitors to sing and build nests before they were ready to leave. We know when breeding began. The observations leave the cue uncertain (Grant and Grant, 1996, p. 373).
+In November 1982 the rains came early and heavy. The first large ground finch egg recorded in the study was laid on December 15. By then, many resident medium ground finches had already begun breeding (Grant and Grant, 1995, p. 232).
+
+The Grants suggest that other finches began breeding so quickly that their activity prompted the visitors to sing and build nests before they were ready to leave (Grant and Grant, 1995, pp. 237–238, and 1996, p. 373). How could we tell whether the visitors took their cue from the residents or responded directly to the rain?
 
 Did resident medium ground finches leave more *Tribulus* for the visitors? In the dry season of 1982, *Tribulus* accounted for a smaller share of their seed feeding than in 1981. The Grants used one feeding record per bird each year. Those records give us no count of seeds eaten. Rust had affected the 1982 crop. A smaller share could mean the birds found fewer seeds to begin with. The diet series skips 1983 and resumes in 1984 (Grant and Grant, 1996, Figs. 10–12, pp. 360–364).
 
@@ -70,7 +72,13 @@ The largest medium ground finches on Daphne could also extract seeds from the wo
 
 The Grants argue against a decline in competition. Resident numbers weren’t unusually low, and large ground finches had the advantage in contests over food (Grant and Grant, 1996, pp. 372–373). Our program lets residents eat first. That makes sense if they reach a patch before the visitors. A visitor can drive another bird away, but it can’t recover a seed the other bird has eaten. If both arrive together, why give the resident first pick?
 
-A change after December could help feed the young. It couldn’t explain the first nests. And the later counts of breeding males include the effects of further immigration (Grant and Grant, 1996, Fig. 17, pp. 372–373, 383). Would the visitors and their descendants have increased on average if the residents had kept their old diet? Counting breeders alone can’t tell us.
+A change after December could help feed the young. It couldn’t explain the first egg. Some young from that first season went on to breed on Daphne. The Grants traced them all to a single pair (Grant and Grant, 1995, p. 234, corrected Fig. 3).
+
+Which birds belong in our starting count? When the Grants caught some of the first breeders, they also caught visitors that didn’t stay to breed (Grant and Grant, 1995, p. 233). Starting with the parents leaves those visitors out.
+
+The count at the end poses a different problem. Some birds that hatched on Daphne in 1991 were still there in 1992 but didn’t breed until 1993. Counting breeders would miss those birds in 1992 and could include later immigrants (Grant and Grant, 1995, p. 232, Table 1).
+
+Give each group of visitors the same amount of time. How many of them and their descendants are still on Daphne? We’d need that count for every group, even when it was zero. We can’t recover the average change per visitor from these records. Would the visitors have increased on average if the residents had kept their old diet? That remains open.
 
 ## How far can two seed sizes take us? {#next-niche}
 
