@@ -1,10 +1,10 @@
 # Adaptive Radiations
 
-**[Next chat — Work through my chapter notes — Chapter 3 — What must the programmer know before feeding?](next.md)** · [New idea](ad_hoc.md) · [Project guide](README.md)
+**[Next chat — Show how to make the engineering choice](next.md)** · [New idea](ad_hoc.md) · [Project guide](README.md)
 
 In an adaptive radiation, what evidence would show that a change in resource use on one branch enabled a specialist on another to spread when rare?
 
-**45 finished** · 25 queued before further expansion · synthesis
+**47 finished** · 24 queued before further expansion · synthesis
 
 ## Route to publication
 
@@ -15,7 +15,6 @@ Frame the question → inspect evidence → build and test the argument → expl
 
 ### 06 Explanation
 
-- [Work through my chapter notes — Chapter 3 — What must the programmer know before feeding?](prompts/06_explanation/author_chapter_03.md)
 - [Show how to make the engineering choice](prompts/06_explanation/transfer.md)
 - [Ground the Daphne Major case in place, birds and food](prompts/06_explanation/daphne_orientation.md)
 - Review · [Read as a skeptical engineer](prompts/06_explanation/reader_review.md)

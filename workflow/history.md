@@ -1157,3 +1157,58 @@ Addressed the Chapter 2 reader report (headed Chapter 1 but clearly concerning D
 **Manual**
 
 - content/docs/02-daphne-major.md
+
+## 46. [Work through my chapter notes — Chapter 3 — What must the programmer know before feeding?](prompts/06_explanation/author_chapter_03.md)
+
+Addressed the Chapter 3 reader report as a scope and motivation problem: clarified why a prefeeding calculation is a unit test of one competitive interaction, not a complete evolutionary simulation; made the concrete route from an exact feeding test to a repeated population program explicit. Preserved §§3.1–3.4, Tables 3.1/3.2, Figure 3.1, Appendix B, C02/C04/C29–C35, the field-to-model choice and C38. Recorded the scope dispute and queued a bounded runnable-baseline/prospective-experiment task before further explanation. No new evolutionary or historical result.
+
+**Decisions**
+
+- Retain the reference code and comparison models as conditional tests, not promised model implementations; the current synthesis has no full evolutionary simulator, stochastic optimizer or open-endedness test.
+- Treat the request for a runnable model as a substantial new computational objective; keep the current scientific brief and prior no-experiment finding intact pending the separate prototype and scope decision.
+- Recommend a small executable reference baseline and one repeated stochastic competition experiment design, not reproducing Mills and Posfai or adding a bespoke novelty mechanism. A fixed repertoire can saturate or cycle; a finite experiment cannot establish indefinite novelty.
+
+**Checks**
+
+- Read current project, working agreement, operator, style, live brief, status, exact next prompt, notes, Chapter 3, introduction, Appendix B, integrated argument, example, computation decision and model interface.
+- Checked both Tables 3.1/3.2 and all calculation/section/figure anchors remain identical; no claim ledger or evidence disposition changed.
+- Reviewed prior no-computation decision against new reader objective; no publication or existing model was rerun.
+
+**Open**
+
+- Evidence — L05 denominator correction independently verified and recheck closed. Wider Table 4 total (111), Fig. 5 report (113, single Genovesa case not displayed) and prose sample (117) remain unreconciled; no common denominator used. L23 plot discrepancy remains unresolved but explicitly excluded as support for the caption.
+- Evidence — Missing matched local counts per entrant (including losses and later arrivals separated), absolute resource removal and intake before response, comparison under comparable pre-change baseline and external replenishment with and without specified resident behavior change, and timing of breeding/food/departure cues. Retain access and timing limits in Appendix A. Conflict in 1987 totals, pedigree coverage, sex breakdown and death/origin inferences cannot be repaired from the recorded samples; do not use them to estimate growth. L06 abstract only; L12 2024 uninspected; narrowed claims require neither.
+- Publication — Confirm the proposed GitHub and site addresses before entering release metadata or offering public links.
+- Framework — Predeclare common intervals, information access, rarity bounds and introduction rules in any actual comparison; retain all outcomes and report exits from rarity. Historical causal signs remain unresolved.
+- Scope — Decide whether to finish the bounded synthesis as a foundation or pursue the author's desired runnable evolutionary investigation as a separate extension/revised book. The queued prototype task is the first discriminating step; no open-endedness claim or optimizer commitment.
+
+**Manual**
+
+- content/docs/03-predicting-growth.md
+
+## 47. [Build a runnable competition baseline and design the next experiment](prompts/06_explanation/follow_0046_01.md)
+
+Built and recorded the exact one-step digital bird reference ([protocol](models/protocol.md), [bird_reference_01](models/results/bird_reference_01/)) with independent literal rows, all 101 resident mixtures, changed supply/threshold, founder-first and shortage controls; replay matched archived bytes. The [prospective repeated competition experiment](models/repeated_competition.md) specifies a new symmetric resource allocation, reproduction and mutation model, paired endogenous snapshot/unchanged/demand probes, eligibility, rarity guarantee, trial budgets, uncertainty, controls, and finite-opportunity diagnostics. No repeated model implemented or run; no canonical scientific claims, example parameters, or manuscript changed. Recommend a separate computational extension if repeated diversification is the priority; the unchanged synthesis remains resumable at transfer.
+
+**Decisions**
+
+- Latest author note prioritizes repeated ecological diversification as a possible path toward open-ended evolution; optimization is a later application, not the immediate success condition.
+- Keep the current synthesis and its evidence/claim ledger intact. The exact reference is a one-step regression fixture, not a repeated ecological program. Its deterministic verification is sufficient for this task.
+- Propose a separate finite model with two stocks, fixed-size stochastic reproduction via symmetric proportional food sharing and randomly permuted unbiased bounded interval resampling, 21 heritable allocation traits, bounded mutation and a predeclared one-generation rare-type snapshot probe. These are design choices for author review, not new canonical parameters or observed outcomes.
+- Recommend pausing editorial work to start a separate computational extension if the author wants a runnable research process now; alternatively finish the synthesis. Do not commit its brief or queue to a new primary question until the author chooses. Leave transfer as the next task for the unchanged synthesis; the prospective file gives the separate extension handoff.
+
+**Checks**
+
+- Input ZIP extracted into a fresh directory; next.md and initialized report ID match follow_0046_01. Read the project instructions, working agreement, operator, style, brief, status, model guide, research guide, exact example, Chapter 3 §3.1 and relevant computation decision and author note.
+- Ran make begin before editing.
+- Ran python3 -m unittest discover -s workflow/models/src -v: eight independent test methods passed, including four literal rows, 101 primary mixtures and 101 changed-supply mixtures, explicit equality/adjacent threshold boundaries, changed per-type demand, founder-first, shortage, food conservation, invalid input and serialized output.
+- Ran make record and make compare successfully: recorded 214 deterministic observations, archived source/config/environment, byte-identical source/config/data on replay (Python 3.12.16). Ran python3 workflow/models/src/run.py successfully; the trace gives −1,+1,+1,−1 for the four Table 3.1 rows; founder-first all +1; changed-stock pair +1,+1.
+- Checked the prospective model analytically: the specified symmetric resampling gives exact conditional mean offspring proportional to consumption, bounded focal end count ≤6/101 in every eligible one-generation probe arm, and literal artificial U/E/D fixtures −52/153, +8/93, +85/117. No experimental repeated-model outcome is claimed.
+
+**Open**
+
+- Evidence — L05 denominator correction independently verified and recheck closed. Wider Table 4 total (111), Fig. 5 report (113, single Genovesa case not displayed) and prose sample (117) remain unreconciled; no common denominator used. L23 plot discrepancy remains unresolved but explicitly excluded as support for the caption.
+- Evidence — Missing matched local counts per entrant (including losses and later arrivals separated), absolute resource removal and intake before response, comparison under comparable pre-change baseline and external replenishment with and without specified resident behavior change, and timing of breeding/food/departure cues. Retain access and timing limits in Appendix A. Conflict in 1987 totals, pedigree coverage, sex breakdown and death/origin inferences cannot be repaired from the recorded samples; do not use them to estimate growth. L06 abstract only; L12 2024 uninspected; narrowed claims require neither.
+- Publication — Confirm the proposed GitHub and site addresses before entering release metadata or offering public links.
+- Framework — Predeclare common intervals, information access, rarity bounds and introduction rules in any actual comparison; retain all outcomes and report exits from rarity. Historical causal signs remain unresolved.
+- Scope — Exact reference now runnable and independently checked. Decide whether to start a separate computational extension (recommended if repeated diversification is the main objective), revise the prospectively specified model/test, or resume the existing synthesis at transfer. No repeated-model implementation/trials, independent literature comparison, evidence of repeated release, open-endedness or optimization claim yet; the finite repertoire has a known ceiling.

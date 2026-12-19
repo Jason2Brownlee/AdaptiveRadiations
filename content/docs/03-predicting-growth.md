@@ -8,7 +8,9 @@ description: "Predict the focal growth sign from known competition rules, and id
 
 You have saved two copies of a population of digital birds. Both contain 100 residents and one newly introduced large-seed specialist. You know how much food you have scattered and how much food the residents will request in total. Can you tell which copy will support the newcomer without watching a single bird eat?
 
-Sometimes one additional number is enough. But the number depends on how the birds acquire food and how much food they need to leave descendants. If competitors instead share reproductive sites, or their populations change while nutrients arrive, the calculation changes.
+Sometimes one additional number is enough. But why predict growth rather than just run the simulation? We want to isolate the interaction through which a change in the residents can make a previously unsuccessful type viable while rare. The paired introductions give us a small test of that interaction, even if no such specialist has arisen by mutation yet.
+
+The test is not itself an evolutionary simulation: we choose which residents to replace and which specialist to introduce. The number we need for the prediction depends on how the organisms acquire resources and leave descendants. If they share reproductive sites or compete while food arrives continuously, the calculation changes.
 
 ## 3.1 What can we decide before the birds feed? {#sec-3-1}
 
@@ -22,7 +24,7 @@ We programmed the founder to take up to three large units. If it gets all three,
 
 ### Follow the update
 
-Here is the whole feeding and focal count calculation for the step in pseudocode. Inputs are two-element vectors of supplied stocks and pooled resident requests (nonnegative food units, ordered small then large). Residents cannot substitute foods; they take no more than their requests or the stock. The returned value is the change in focal count per introduced bird, with one founder at the start.
+Here is a reference function for testing a single feeding and focal count update. It does not update the residents, generate mutations or advance a population through generations. Inputs are two-element vectors of supplied stocks and pooled resident requests (nonnegative food units, ordered small then large). Residents cannot substitute foods; they take no more than their requests or the stock. The returned value is the change in focal count per introduced bird, with one founder at the start.
 
 ```python
 def net_change(stock, requests):
@@ -197,4 +199,6 @@ Which calculation would we choose for Daphne Major? Evidence of resident depleti
 
 We do not know the requests, time-resolved removals, visitor intake or the response rules needed to make those choices. Shared foods and observed diet shares alone cannot supply them. Nor does a correct conditional forecast tell us what would have happened without an earlier diet shift. If residents fed before the visitor arrived, the stock at arrival may already be an effect of their behavior. As [§1.4](01-enabled-spread.md#sec-1-4) shows, imposing equal arrival stock can erase that effect. To test that earlier change we must match the conditions before it acts and the external inputs thereafter, and separately link food access, acquisition and the demographic response to compare growth with and without the change.
 
-The attraction of the simple calculation is that we know what makes the answer change. A richer model is useful if it captures an interaction that changes the prediction, not because it can be tuned to reproduce the recorded settlement. None of these calculations explains the origin of a resource or trait, the formation of species, the persistence of a lineage or the continuation of innovation.
+If we wanted to build an evolutionary program, Table 3.1 would make a good first set of unit tests. We would then need to supply feeding and demographic rules for all individuals, inheritance, mutation and a repeated population update. At a saved state we could make matched copies, change the residents' resource use in one, introduce the same candidate type in both and track its early count. The test would tell us whether the change enables that candidate to spread under the specified conditions. We could repeat the comparison at other saved states without making the resident change or the appearance of the candidate an assumed outcome of evolution.
+
+That is a way to investigate one possible ingredient of continuing innovation, not a demonstration of open-ended evolution. Even repeated spread among a fixed repertoire of feeding strategies could end in stable coexistence or a cycle. Nor does a successful test establish persistence, speciation or the cause of settlement on Daphne Major. The useful starting point is a competition rule whose consequences we can check, not another mechanism added in the hope that novelty will emerge.

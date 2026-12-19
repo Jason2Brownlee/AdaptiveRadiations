@@ -34,3 +34,12 @@ These are testable exact inputs, expected outputs and proofs, not recorded runs.
 ## Disposition
 
 Set report.experiment to false and omit the optional experiment tasks. Preserve the existing manuscript, exact trace, derivations, and conditional conclusions. Keep the historical evidence gap open, not a pending computational work item. Reopen only for a specified discriminating observation, new independently supported inputs, or a concrete defect in the existing derivations.
+
+## Subsequent reader question — a different computational objective
+
+The Chapter 3 reader report raises interest in a runnable repeated population process, stochastic search and open-ended evolution. This does not overturn the exact no-experiment conclusion above for the existing synthesis. It raises a new objective for which computation could be the main deliverable. The queued prototype task is separate: the four-row feeding trace is a reference check, not a complete ecological generation; changing residents from fixed inputs to evolving individuals requires explicitly new food allocation, demographic, inheritance and mutation rules. The current brief makes no claim about the origin of traits, repeated innovation or optimization. Establish a tested reference and a discriminating prospective experiment before choosing whether to expand or separate the project. No model run or claim of open-endedness is recorded here.
+
+
+## Follow-up — exact executable and proposed extension
+
+The bounded follow-up implemented the existing deterministic reference and verified its four rows, both threshold proxies, changed supply and order, and shortage controls as [bird_reference_01](../models/protocol.md). This is an executable check of stipulated arithmetic, not a new scientific claim. Archive and byte-stable replay are in the model guide. The [separate prospective model and experiment](../models/repeated_competition.md) specifies symmetric all-type competition, stochastic reproduction and bounded mutation; no repeated-model run was made. The recommendation is to preserve the synthesis and start a separate computational extension if the author prioritizes repeated diversification. The original transfer task remains next for the unchanged synthesis, pending that choice. The current canonical evidence, claims and scope are not revised.

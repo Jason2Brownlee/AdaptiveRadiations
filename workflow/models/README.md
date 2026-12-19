@@ -2,7 +2,10 @@
 
 [Research record](../research/README.md) · [Recorded runs](results/) · [Source](src/)
 
-The [digital birds](../../content/docs/01-enabled-spread.md#sec-1-3) are a thought experiment. The [computation decision](../research/computation.md) establishes why no experimental branch is needed: the exact trace and derivations settle the conditional predictions, while the historical comparison requires missing observations. No study or run has been specified. The model guide below remains available if a new discriminating test becomes warranted.
+The [digital birds](../../content/docs/01-enabled-spread.md#sec-1-3) are a thought experiment. The [computation decision](../research/computation.md) establishes why no experimental branch is needed to settle the existing synthesis: the exact trace and derivations settle the conditional predictions, while the historical comparison requires missing observations. A later reader-requested feasibility task implements the literal reference without changing those conclusions.
+
+- [Exact one-step reference and reproduction instructions](protocol.md) · [Recorded run bird_reference_01](results/bird_reference_01/). Run `python3 workflow/models/src/run.py` from the project root to see the trace; `make compare` replays the controls and checks archived bytes.
+- [Prospective repeated competition model and matched experiment](repeated_competition.md) — separate scope decision; not implemented or run. A fixed repertoire cannot establish open-endedness.
 
 ## Interface for the implementing chat
 

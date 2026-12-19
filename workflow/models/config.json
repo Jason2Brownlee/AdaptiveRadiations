@@ -1,0 +1,14 @@
+{
+  "run_id": "bird_reference_01",
+  "seed": 2411,
+  "generated": [],
+  "cases": [
+    {"name": "original", "generalists": 100, "specialists": 0, "stock": [8, 5]},
+    {"name": "diet_shift", "generalists": 50, "specialists": 50, "stock": [8, 5]},
+    {"name": "half_demand", "generalists": 100, "specialists": 0, "stock": [8, 5], "demand_scale": "1/2"},
+    {"name": "smaller_shift", "generalists": 75, "specialists": 25, "stock": [8, 5]}
+  ],
+  "changed_supply": [6, 7],
+  "mixture_residents": 100,
+  "shortage_stock": [1, 1]
+}
