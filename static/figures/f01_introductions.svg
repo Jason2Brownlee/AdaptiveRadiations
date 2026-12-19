@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 746" role="img" aria-labelledby="title desc">
+  <title id="title">Matching before feeding versus resetting food at entry</title>
+  <desc id="desc">An exact stipulated comparison. Both copies begin with 100 generalists, eight small and five large food units. Replacing 50 generalists with 50 small-seed specialists changes pre-entry removal of large food from four to two units at equal total requests. At entry the original has one large unit left and the altered copy three. With no reset, identical founders give net changes minus one and plus one. In a separate test, setting both entry stocks to three by adding two units only to the original gives plus one in both copies.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0 L7 4 L0 8 Z" fill="#52677A"/></marker>
+    <g id="g"><rect x="-8" y="-8" width="16" height="16" fill="#52677A"/></g>
+    <g id="s"><path d="M0 -10 L10 0 L0 10 L-10 0 Z" fill="#B75A1B"/></g>
+    <g id="l"><circle r="10" fill="white" stroke="#087F83" stroke-width="2.5"/></g>
+  </defs>
+  <rect width="720" height="746" fill="#FFFFFF"/>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#182532">
+    <rect x="24" y="22" width="672" height="91" fill="#FFFFFF" stroke="#087F83" stroke-width="2"/>
+    <text x="360" y="48" text-anchor="middle" font-weight="bold">Match before the resident change</text>
+    <use href="#g" x="160" y="73"/><text x="178" y="79">100 generalists in each copy</text>
+    <text x="360" y="103" text-anchor="middle">Stock: 8 small, 5 large food units</text>
+    <path d="M360 113 V128 H188 V145" fill="none" stroke="#52677A" stroke-width="2" marker-end="url(#arrow)"/>
+    <path d="M360 128 H532 V145" fill="none" stroke="#52677A" stroke-width="2" marker-end="url(#arrow)"/>
+    <text x="188" y="169" text-anchor="middle" font-weight="bold">Original</text>
+    <text x="532" y="169" text-anchor="middle" font-weight="bold">Altered</text>
+    <use href="#g" x="132" y="196"/><text x="149" y="203">100 G</text>
+    <use href="#g" x="429" y="196"/><text x="446" y="203">50 G</text>
+    <use href="#s" x="546" y="196"/><text x="563" y="203">50 S</text>
+    <text x="360" y="235" text-anchor="middle" font-weight="bold">8 total food units requested in each</text>
+    <path d="M188 248 V268" stroke="#52677A" stroke-width="2" marker-end="url(#arrow)"/>
+    <path d="M532 248 V268" stroke="#52677A" stroke-width="2" marker-end="url(#arrow)"/>
+    <text x="188" y="293" text-anchor="middle">Remove 4 large units</text>
+    <text x="532" y="293" text-anchor="middle">Remove 2 large units</text>
+    <path d="M188 303 V321" stroke="#52677A" stroke-width="2" marker-end="url(#arrow)"/>
+    <path d="M532 303 V321" stroke="#52677A" stroke-width="2" marker-end="url(#arrow)"/>
+    <path d="M24 333 H696" stroke="#087F83" stroke-width="2" stroke-dasharray="7 5"/>
+    <rect x="219" y="319" width="282" height="28" fill="white"/>
+    <text x="360" y="340" text-anchor="middle" fill="#087F83" font-weight="bold">Entry: count clock starts</text>
+    <text x="188" y="376" text-anchor="middle" font-weight="bold">1 large unit left</text>
+    <text x="532" y="376" text-anchor="middle" font-weight="bold">3 large units left</text>
+    <use href="#l" x="118" y="402"/><text x="138" y="409">1 founder (L)</text>
+    <use href="#l" x="462" y="402"/><text x="482" y="409">1 founder (L)</text>
+    <path d="M360 161 V216 M360 267 V311 M360 355 V418" stroke="#E4E9ED" stroke-width="1"/>
+    <rect x="24" y="430" width="672" height="135" fill="white" stroke="#52677A" stroke-width="2"/>
+    <text x="360" y="457" text-anchor="middle" font-weight="bold">A. Leave entry food as it is</text>
+    <text x="188" y="489" text-anchor="middle">Eats 1 of 3 needed</text>
+    <text x="532" y="489" text-anchor="middle">Eats all 3 needed</text>
+    <path d="M360 470 V549" stroke="#E4E9ED"/>
+    <text x="188" y="520" text-anchor="middle">0 living focal birds</text>
+    <text x="532" y="520" text-anchor="middle">2 living focal birds</text>
+    <text x="188" y="548" text-anchor="middle" font-weight="bold">Net −1</text>
+    <text x="532" y="548" text-anchor="middle" fill="#087F83" font-weight="bold">Net +1</text>
+    <rect x="24" y="578" width="672" height="144" fill="white" stroke="#B75A1B" stroke-width="2" stroke-dasharray="8 5"/>
+    <text x="360" y="605" text-anchor="middle" font-weight="bold">B. Instead, reset entry food to 3 large units</text>
+    <text x="188" y="635" text-anchor="middle">Add 2 units</text>
+    <text x="532" y="635" text-anchor="middle">Add 0 units</text>
+    <path d="M360 616 V704" stroke="#E4E9ED"/>
+    <text x="188" y="663" text-anchor="middle">Eats 3; 2 focal birds</text>
+    <text x="532" y="663" text-anchor="middle">Eats 3; 2 focal birds</text>
+    <text x="188" y="694" text-anchor="middle" fill="#087F83" font-weight="bold">Net +1</text>
+    <text x="532" y="694" text-anchor="middle" fill="#087F83" font-weight="bold">Net +1</text>
+  </g>
+</svg>

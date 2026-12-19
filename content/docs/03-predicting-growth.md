@@ -6,24 +6,36 @@ description: "Predict the focal growth sign from known competition rules, and id
 
 *How little information do we need to decide whether the same rare specialist will grow in two populations?*
 
-If food is supplied in known quantities, the residents feed first and the newcomer's intake determines its count at the next census, a threshold on requests for its preferred food may suffice. We need more information when competitors share access differently or their numbers change during the interval. The calculation depends on the rules, not on whether the competitors belong to the same family tree.
+You have saved two copies of a population of digital birds. Both contain 100 residents and one newly introduced large-seed specialist. You know how much food you have scattered and how much food the residents will request in total. Can you tell which copy will support the newcomer without watching a single bird eat?
+
+Sometimes one additional number is enough. But the number depends on how the birds acquire food and how much food they need to leave descendants. If competitors instead share reproductive sites, or their populations change while nutrients arrive, the calculation changes.
 
 ## 3.1 What can we decide before the birds feed? {#sec-3-1}
 
-Return to the matched introductions in [§1.3](01-enabled-spread.md#sec-1-3). We hold 100 residents fixed through a single feeding and focal demographic step. Start with zero food left over, supply eight small and five large food units, and introduce one large-seed specialist. The food units represent equal amounts of food and are divisible. There is no further supply, arrival, departure or change of trait within the step.
+Return to the two introductions in [§1.3](01-enabled-spread.md#sec-1-3). With no leftover food, supply eight small and five large food units to each copy before feeding. These are divisible seed equivalents of equal food value. Hold the 100 residents fixed through one feeding step and the end census. There are no subsequent inputs, arrivals, departures or changes of trait during the step.
 
-Each generalist requests 0.04 small and 0.04 large units; each small-seed specialist requests 0.08 small units and no large units. The programmer supplies the stock, the request mapping and the feeding and count update rules. The resident composition is a starting state we choose to vary. We know the residents' pooled requests before feeding.
+Each generalist requests 0.04 units of each kind. Each small-seed specialist requests 0.08 small units and no large units. Replace half of the generalists with small-seed specialists in one copy. Every resident still requests 0.08 units in total.
 
-Let $Q_l$ be the residents' total request for large-seed food in food units. Since the residents feed first, without substitution, their realized intake of that food is $\min(5,Q_l)$. The remainder is
+Imagine following the founder into the original copy. The residents eat first, taking four of the five large units. The founder can find only one. In the altered copy, half the residents have redirected their requests to small food. The residents eat only two large units, leaving three for the founder.
 
-$$
-R_l=5-\min(5,Q_l)=\max(5-Q_l,0).
-$$
+We programmed the founder to take up to three large units. If it gets all three, it survives and has one offspring of its type. If not, it dies without offspring. That is a stipulated demographic rule, not an estimate of a real bird's needs.
 
-The founder can take up to three large-seed units, so its intake is $A_l=\min(3,R_l)$. Only if it eats three does it survive and produce one offspring retaining its trait. Otherwise it dies without offspring. Thus the end count $F(1)$ is either two or zero. With one founder, the net change $g=F(1)-1$ is +1 exactly when $Q_l\leq 2$, and −1 otherwise. Equality at two requests gives positive growth here, not zero growth.
+### Follow the update
 
-[Table 3.1](#table-3-1) traces the consequences of four starting states using the same feeding order. We can compute every remainder before the birds feed.
+Here is the whole feeding and focal count calculation for the step in pseudocode. Inputs are two-element vectors of supplied stocks and pooled resident requests (nonnegative food units, ordered small then large). Residents cannot substitute foods; they take no more than their requests or the stock. The returned value is the change in focal count per introduced bird, with one founder at the start.
 
+```python
+def net_change(stock, requests):
+    eaten = [min(b, q) for b, q in zip(stock, requests)]
+    left = [b - x for b, x in zip(stock, eaten)]
+    acquired = min(3, left[1])
+    end_count = 2 if acquired == 3 else 0
+    return end_count - 1
+```
+
+Use exact arithmetic for this example; an implementation with rounded floating-point requests needs to handle the boundary explicitly. Notice the order: the resident intake determines the food remaining; the newcomer takes from that remainder; its own intake determines the living count. The inputs have two components (Python indices zero and one). Nothing in the update asks which birds share an ancestor.
+
+[Table 3.1](#table-3-1) traces the four cases at stock (8, 5). In the first two rows, count, total requests, supplied stock, founder share, other rules and census interval match. Notice how the large-food remainder changes.
 ###### Table 3.1 — Requests, access and count change {#table-3-1}
 
 | Resident case | Requests | Total | Large left | Focal intake | End count | Net change |
@@ -35,87 +47,126 @@ The founder can take up to three large-seed units, so its intake is $A_l=\min(3,
 
 *Exact calculations under invented rules. Requests are ordered (small, large). Requests, remainder and intake are food units; counts are birds; net change is birds per introduced bird over one step. The replacements are one-for-one with small-seed specialists. The half-demand control keeps all 100 generalists but halves each component of their request. In these four cases resident intake equals requests; this need not hold in general.*
 
-The original and 50-replacement populations have the same resident count and total requests, eight units. Yet the changes are −1 and +1. No predictor using only those two inputs can return the correct sign for both. Asking whether $Q_l\leq 2$ resolves the ambiguity under the fixed rules: one yes-or-no distinction suffices.
+The same total request of eight units gives a loss of one focal bird in the original copy and a gain of one in the altered copy. A predictor told only the resident count and total requests receives identical inputs for these different outcomes. It cannot get both signs right.
 
-There is an equally simple alternative if we know how many generalists are present. If that count is $N_G$, then $Q_l=N_G/25$ under the stipulated request rule, and growth occurs exactly when $N_G\leq 50$. Either predictor uses one aggregate available before feeding. In a list of residents, counting generalists or accumulating their large-food requests takes one pass and one accumulator for this example. If the aggregate is maintained as the population changes, the threshold decision takes constant time; maintaining the aggregate is separate work. If the program already maintains that count, it need not store a separate total of requests or calculate the remainder. If requests vary within a feeding type, however, the count alone may no longer give the threshold classification. If the common stock changes, recalculate the threshold before using either predictor (see [§1.4](01-enabled-spread.md#sec-1-4)). The example shows that total count and total demand can be insufficient, not that every successful predictor has to represent food requests explicitly.
+The other rows tell us why the distinction matters. Halving the original requests also leaves three large units for the founder. That enables growth by reducing demand rather than reallocating an equal demand. Replacing just 25 residents improves access, from one large unit to two, but the founder still dies. More food does not always change the sign.
 
-Halving both requests also permits growth, but changes total demand instead of its distribution. Replacing just 25 generalists increases the remainder from one to two, yet the founder still dies. Improved access is not necessarily enough. If instead we allow the founder to feed first, it obtains its three units in all four cases and the outcome is +1 throughout. That is a separate change of acquisition rule, not another result under resident priority. In that rule no resident diet information is needed for the one-step sign.
+### Can we skip the update?
 
-In all these cases one founder starts among 100 residents and at most two focal birds remain at the end. The share at either census is at most 2/102 (or zero after loss), within the example's declared rarity criterion of 10%. Each result is deterministic, hence its own mean; there is no sampling uncertainty or simulated evolutionary history. A computed remainder is a prediction available before feeding, whereas a measured remainder, measured intake and living end count require their respective events. Unknown requests or an uncertain acquisition rule could leave the sign unidentified.
+Let $Q_l$ be the total large-food request. Because the residents eat first, the large-food remainder $R_l$ is the supplied five units minus what they take:
+
+$$
+R_l=5-\min(5,Q_l)=\max(5-Q_l,0).
+$$
+
+The founder gets three units exactly when $R_l$ is at least three. Equivalently, it grows if and only if $Q_l\leq 2$. At exactly two units of resident requests it gains one bird, not zero. If the only output we want is the sign of the count change, we can replace the whole calculation with that comparison.
+
+There is an equally good shortcut. Under the original per-type request mapping, every generalist contributes 0.04 large units and every small-seed specialist contributes zero. If there are $N_G$ generalists, $Q_l=N_G/25$. The same decision can be made by testing $N_G\leq 50$. We do not need a separate resource-request variable if the program already keeps that count.
+
+Either aggregate is available before feeding and costs one pass through the residents with one accumulator if we start with their records. If the aggregate is already maintained, the decision takes constant time, apart from maintaining it. The two-resource feeding trace additionally uses both request aggregates. Counting generalists will not necessarily work if individuals of the same type make different requests or if their request rule changes, as in the half-demand control. Nor can we reuse the same threshold if the stock changes: with seven large units we can permit four units of requests and still leave three (see [§1.4](01-enabled-spread.md#sec-1-4)).
+
+Change the feeding rule instead. If the newcomer feeds first, it obtains three of the five large units in every row of Table 3.1. It grows in each copy, whatever the resident requests. Under this new rule, no information about resident diet is necessary for the one-step sign. The original threshold is not a general law of competition.
+
+Each case begins at a focal share of 1/101 and ends with at most 2/102, within our illustrative rarity limit of 10% at each census. The changes (−1 or +1 birds per introduced bird over one step) are deterministic and hence are also their means. There is no sampling uncertainty in this invented update. In a program with unknown requests or uncertain acquisition rules, the sign could remain unresolved.
+
+We have separated what the programmer supplies (stock, mapping from types to requests, feeding order and demographic rule), what is set at the start (resident composition and founder) and what follows (intake, remainder and living counts). We could compute a remainder before feeding; we cannot *observe* that remainder or actual intake until the relevant feeding event has occurred. A predictor given observed end-of-step values has different information from one making a forecast.
 
 ## 3.2 What if competitors share reproductive sites? {#sec-3-2}
 
-The request threshold rests on a particular acquisition rule. Mills et al. (2020, pp. 151–153, Eqs. 1–4) consider a different ordinary competition calculation. Parents compete to place offspring into sites with different conditions. A parent has a competitive weight as a function of site condition, with the same integral of weight over the full continuous range for every parent. A specialist concentrates that weight around its preferred condition. This is a normalized weight over possible conditions, not a finite stock of food. The authors use a Gaussian-shaped weight on a periodic unit interval: a narrow curve assigns more weight near its preferred condition and less elsewhere. Neither the normalization nor the width identifies the number of actual sites with favorable conditions.
+In the bird example the resident gets its food before the founder gets a chance. Suppose instead we assign each reproductive site to one of the competing parents by a weighted lottery. No parent has first access. Will a measure of total competitive effort tell us how many sites the newcomer can win?
 
-Equal integrated weight does not imply equal weight at the supplied sites. Let $x_a$ be the condition at site $a$, and $w_j(x_a)$ be parent $j$'s weight there. With global dispersal and a positive total weight, Eq. 1 gives the probability that the focal parent wins an eligible site:
+Mills et al. (2020, pp. 151–153, Eqs. 1–4) model a population in which parents compete to place offspring at sites of different environmental conditions. Every parent has the same integrated competitive weight (normalized to one) over the continuous range of possible conditions. Their weight curves are Gaussian-shaped on a periodic unit interval. A specialist concentrates its weight in a narrow band; a generalist spreads its weight widely. Equal area under these curves is not equal weight at every site, or even equal summed weight over the actual sites.
+
+Follow one prospective offspring at a site with condition $x_a$. Each parent $j$ has weight $w_j(x_a)$ there. With global dispersal and positive total weight, the focal parent's probability of winning that eligible site (Eq. 1) is
 
 $$
 p_f(x_a)=\frac{w_f(x_a)}{\sum_j w_j(x_a)}.
 $$
 
-The denominator includes the focal parent. Even at identical total integrated weight, changing resident strategies can change the denominator at a particular site. We must distinguish the curves over possible conditions from the actual site sample over which reproduction occurs.
+The focal weight is its share of all the competitive weight at that site, including its own. If the residents concentrate their weight elsewhere, this share may rise even though total integrated weight is unchanged. Conversely, a generalist losing weight at a particular condition need not benefit our newcomer much; other competitors may win instead.
 
-In Fig. 4a and 4d (Mills et al., 2020, pp. 155–156), the authors compare hypothetical strategies against generalists and a community assembled after 30,000 simulated generations. The same extreme specialist in panel a has a narrow peak in both comparisons, with some difference in height. The generalist in panel d gains chances at some conditions and loses them at others. The text and caption reverse the color assignments, so we do not identify the curves by color. A loss for a generalist may benefit other competitors rather than this focal specialist. Neither a peak nor its height difference tells us the sign of total focal gain.
+In Fig. 4a (Mills et al., 2020, pp. 155–156), the same extreme specialist has a narrow peak against both generalists and a community assembled after 30,000 simulated generations, with some difference in peak height. In panel d the generalist gains chances at some conditions and loses them at others. The text and caption reverse the color assignments, so we cannot identify the curves by color. The sites sample conditions unevenly. The question for our founder is not how high its best peak is, but how many offspring it can expect across the sites actually offered.
 
-To use the model for our comparison, specify an insertion rule: replace one resident parent with the same focal founder in each of two communities of 10,000 parents. Match the parental count, the founder's strategy and starting share, the actual site conditions, the update and immigration rules, and a one-generation interval. This is a proposed matched calculation, not the authors' reported Fig. 4 test. With 20 sites assigned to independent immigrants, let $\mathcal A$ be the remaining 9,980 sites eligible for offspring. Assuming faithful trait transmission, the expected net count change per founder is
+### Count expected wins, not peaks
+
+To make a matched test in this model, replace one resident with the same focal parent in each of two communities of 10,000 parents. Match that count, the focal strategy and starting share, the site sample, inheritance, immigration and other update rules, and the one-generation interval. This is a proposed calculation rather than the comparison reported in Fig. 4.
+
+Suppose 20 new sites are assigned to independent immigrants. Call the remaining 9,980 eligible sites $\mathcal A$. At each such site the founder either wins one offspring retaining its trait or none (assuming faithful transmission). Summing the probabilities gives its expected offspring count, even if the wins are not independent. The old generation is replaced, so subtract the founder:
 
 $$
 \mathbb{E}[g]=\sum_{a\in\mathcal A}p_f(x_a)-1.
 $$
 
-This follows by adding the expectation of the indicator of each site win, whether or not wins are independent. Subtract one because the founder belongs to the replaced generation. Independent immigrants do not enter its descendant count. If all parents have identical weights at every site, each win probability is 1/10,000 and the expected net change is $9980/10000-1=-0.002$, not zero. The founder needs more than one expected win for a positive change. Before assigning immigrant sites uniformly at random, the corresponding unconditional sum over all sites uses a factor of $9980/10000$. Equality of expected wins to one is zero net growth. For a group of $k$ focal parents, sum the win probabilities across all $k$ of them at each eligible site, subtract $k$ from the sum over sites and divide by $k$. Each site has at most one winner, so this counts each offspring only once.
+More than one expected win means positive mean count growth, exactly one means zero. For example, if every parent has identical weight at each site, the probability is 1/10,000 at each. The expected gain is $9980/10000-1=-0.002$ individuals per founder (a count, not a rate); it is not zero. Independent immigrants are not the founder's descendants.
 
-For a single generation, we need the focal weight and aggregate competing weight at the eligible site conditions, together with the founder loss rule, not every parent's identity once those weights are known. If the immigrant sites are not yet assigned, use the unconditional expectation under the specified allocation law instead of treating a subsequently observed assignment as a known input. The sum, or a bound that settles its comparison with one, suffices. If we continue, the competitors and their weights must be updated as descendants and immigrants occupy sites. In an overlapping-generation model we would also need surviving founders, departures and deaths, not just offspring wins.
+If immigrant sites have not yet been randomly assigned, we cannot use their eventual observed assignment as an input. With a uniformly random assignment of 20 sites, sum over all sites and multiply the expected wins by 9980/10000 before subtracting one. For $k$ focal founders, add the $k$ focal probabilities at each eligible site, subtract $k$ from the summed expected wins and divide by $k$. At most one parent wins each site, so the sum counts each offspring once.
 
-A prospective use of this model could define rare as at most 1% of the population at both generation censuses, including independent immigrants of the same type in the type share but not in the descendant count. One founder starts at 1/10,000. The expected count calculation includes zero wins and all large gains; it does not guarantee that every realization remains rare. Report exits from the rare regime rather than deleting them. If outcomes leave the rare regime, the full mean is not purely a rare-growth result. A complete generation is the shortest census interval in this update rule. A known state and site sample permit a conditional expectation without sampling trials. Fig. 4 does not establish the two matched expected signs, or that all outcomes would be rare.
+For this one-generation forecast we need the focal weight and the total weight at each eligible site condition (or sufficient information to bound the sum relative to one), plus the founder loss rule. We need not keep every parent's identity once those aggregates are known. If we advance another generation, we must update competitors' weights as offspring and immigrants occupy sites. With overlapping generations we would also have to account for surviving founders, deaths and departures.
+
+Choose an early census and rarity criterion in advance, for example one generation and at most 1% of the population at both censuses. The initial share is 1/10,000. Count other immigrants of the same type toward rarity but not toward the tracked descent count. An expected number of wins cannot guarantee that every outcome remains rare. Keep all outcomes, including zero wins, and report any exit from the rare regime. If such exits occur, the full mean is not purely a rare-growth result. The probability calculation is a conditional expectation given the stated inputs, not a set of simulated trials. Fig. 4 does not establish the two matched means or their signs.
 
 ## 3.3 What if food arrives continuously? {#sec-3-3}
 
-Posfai et al. (2017, pp. 028103-1–028103-2, Eqs. 1–4) describe competition between cells for a continuous supply of nutrients. Each cell divides a fixed enzyme budget among nutrients. The budget is a capacity for uptake rather than a request or an amount consumed. Nutrients mix uniformly and each contributes additively to growth. Consider equal enzyme costs and nutrient values, fixed strategies, a common enzyme budget $E>0$ per cell and a common constant mortality rate $\delta>0$ (inverse time).
+Return to our food competition problem, but now imagine that new food arrives continuously and organisms grow while it arrives. How much food does the focal specialist obtain per unit of time?
 
-For each nutrient $i$, let $s_i$ be its input rate, $\alpha_{ji}$ the effort per cell of type $j$ allocated to that nutrient, and $n_j$ the abundance of that type. The resource-specific total effort is
+Posfai et al. (2017, pp. 028103-1–028103-2, Eqs. 1–4) model cells in a well-mixed supply of nutrients. Each cell has a fixed enzyme budget to divide among resources. Think of enzymes as equipment for acquiring nutrients. A specialist puts its equipment into one resource; another type might split its equipment between two. This is a capacity to take up food, not a request for a stated amount or an amount already consumed.
+
+Take the case of fixed strategies, equal enzyme costs and nutrient values, a common enzyme budget $E>0$ per cell and a common constant mortality rate $\delta>0$ (per unit time). Write $s_i$ for the input rate of nutrient $i$, $\alpha_{ji}$ for the effort allocated to it by one cell of type $j$, and $n_j$ for that type's abundance. Each cell's nonnegative efforts sum to $E$. The total effort on nutrient $i$ is
 
 $$
 D_i=\sum_j n_j\alpha_{ji}.
 $$
 
-Every type satisfies $\sum_i\alpha_{ji}=E$, with nonnegative allocations, abundances and supplies. In nutrient-equivalent growth units, the uptake rate per unit effort is $r_i(c_i)$ at concentration $c_i$. At a fast resource balance with no losses except uptake, Eq. 1 reduces to $s_i=D_i r_i(c_i)$. This yields $r_i(c_i)=s_i/D_i$; the actual uptake per cell of type $j$ on nutrient $i$ is $\alpha_{ji}s_i/D_i$. Supply is a flow, effort a capacity, and uptake a flow that depends on both. Thus Eqs. 2–4 give the net growth rate per cell
+Multiply each type's abundance by its per-cell effort on the resource and add them up.
 
-$$
-h_j=\sum_i\alpha_{ji}\frac{s_i}{D_i}-\delta.
-$$
+Suppose nutrient concentrations adjust quickly enough that the supply of each nutrient balances its uptake, with no loss except uptake by the cells. In nutrient-equivalent growth units, each unit of effort on nutrient $i$ then takes up $s_i/D_i$ units per unit time. If twice as much equipment draws on the same incoming supply, the uptake per unit of equipment is halved. The uptake rate per cell of type $j$ on this nutrient is $\alpha_{ji}s_i/D_i$.
 
-The balance must be feasible: for every nutrient term used, $D_i>0$ and $s_i/D_i$ must be attainable by the uptake function at a finite concentration. For the paper's normalized Monod uptake function, the ratio must lie in $[0,1)$. Positive supply with zero effort has no lossless balance; zero divided by zero is not a prediction. If both supply and effort are zero, that unused nutrient can be omitted from the uptake calculation; we have not determined its concentration from the balance equation. Slow resource adjustment, storage or degradation would require additional state or a different calculation.
-
-Introduce $k>0$ cells that allocate their entire budget to nutrient $i$. Write $U_i$ for resident effort on it. The initial total is $D_i=U_i+kE$, including the founders. With positive supply and mortality, the instantaneous focal rate is
+Introduce $k>0$ focal cells that devote their entire budget to nutrient $i$. If the residents' effort there is $U_i$, then initially $D_i=U_i+kE$; remember the founders' own equipment even when they are rare. With this balance, the focal net growth rate per cell is
 
 $$
 h_f=\frac{Es_i}{D_i}-\delta.
 $$
 
-It is positive exactly when $D_i<Es_i/\delta$, or equivalently $U_i<Es_i/\delta-kE$. Equality is zero net rate. If the latter bound is nonpositive, no nonnegative resident effort permits positive instantaneous growth. Omitting the founder's effort, even when rare, can change the result or make the balance infeasible. With zero focal supply the rate is $-\delta$.
+Take the share of nutrient supply available to one focal cell and subtract the mortality rate. The sign of this instantaneous rate is positive exactly when $D_i<Es_i/\delta$ (equivalently $U_i<Es_i/\delta-kE$). Equality gives zero net rate, unlike equality at the bird request threshold. If the resident-effort bound is nonpositive, even zero resident effort cannot give positive growth. If the focal supply is zero, the rate is $-\delta$. A positive supplied nutrient and finite positive effort would give a positive rate at feasible balance if mortality were zero, but our threshold assumes positive mortality.
 
-At matched resident abundance, starting founder count, common budget, nutrient input rates and mortality, combined capacity across all nutrients is identical. In fact, summing the abundance equations over all types gives $dN/dt=\sum_i s_i-\delta N$, where $N=\sum_j n_j$ is total abundance. At feasible lossless balance every supplied nutrient is taken up. Total capacity is $EN$. Matched total initial abundance and total input through time therefore give equal total abundance and capacity trajectories, without requiring equal resource-specific effort trajectories. Yet reallocating capacity can move the focal resource's total across its threshold, if both states admit a fast balance. For this instantaneous sign one resource-specific total suffices. A type growing from several nutrients generally needs the relevant totals for each contribution to the sum. Unlike the bird threshold, this comparison decides a rate, not the count at an end census.
+The division is only valid for a feasible fast resource balance: positive effort where we use the ratio, and an uptake rate attainable at a finite concentration. For the paper's normalized Monod uptake function, the ratio must be in $[0,1)$. Positive supply with no consumers admits no such lossless balance; a resource with neither supply nor effort may be omitted from uptake, not assigned a concentration by dividing zero by zero. Storage, degradation or slowly adjusting concentrations would require different equations or additional state. [§B.3](appendix-b-nutrient-forecast.md#sec-b-3) gives the balance derivation for a cell using any number of nutrients.
+
+Compare the same rare specialist at equal resident abundance, founder count, budget, nutrient supplies and mortality. The total enzyme capacity across nutrients is identical. Even total abundance and total capacity can follow identical trajectories under these balances (see [§B.3](appendix-b-nutrient-forecast.md#sec-b-3)). But shifting effort away from the focal nutrient reduces its competition and can move the focal rate across zero if both states admit the balance. An obligate specialist (one that uses only one nutrient) needs just its nutrient's total effort for the instantaneous prediction; types using several nutrients need the relevant uptake contributions or a sufficient bound on their sum.
+
+This is a prediction of the rate now, not of the change in living counts at a later census.
 
 ## 3.4 When do starting totals stop being enough? {#sec-3-4}
 
-For the continuous deterministic equations with no further introduction or trait switching, $n_f(0)=k>0$ and $dn_f/dt=h_f n_f$. For a common interval $T>0$ over which the fast balance remains feasible, the net count change per founder is
+Suppose you know the focal rate is positive when cells are introduced. During the next interval, more competitors may grow on its nutrient, consuming part of the incoming supply. Even the focal descendants add to the total effort. Can you still predict the sign at the end?
+
+For deterministic continuous growth, beginning at $n_f(0)=k>0$ with no further introduction or trait switching, the abundance changes according to $dn_f/dt=h_f(t)n_f$. The rate is the change per cell per unit time. For a common early interval $T>0$ with feasible fast balances throughout,
 
 $$
 g=\exp\left(\int_0^T h_f(t)\,dt\right)-1.
 $$
 
-The sign of the accumulated net rate decides the sign of $g$; a sign at the start alone does not. In particular, $D_i(t)$ includes the changing focal abundance. At fixed positive focal supply a bound $0<D_i(t)\leq B<Es_i/\delta$ throughout the interval implies $\int_0^T h_f(t)\,dt\geq T(Es_i/B-\delta)>0$. A bound or other sufficient information can decide the sign without reconstructing every population trajectory.
+The integral accumulates the net rate across the interval. If it is positive, the final abundance exceeds the starting abundance; if zero, the abundance is unchanged; if negative, the abundance has declined. A positive starting rate alone cannot decide that integral.
 
-Allocation need not change just because other populations change. For example, with unit budgets and mortality $1/2$, let the sole user of nutrient 1 be one focal cell at supply $1/2$. Let 199 other cells use only nutrient 2 at supply 90. The initial per-effort uptake rates $1/2$ and $90/199$ are feasible. The founder stays at abundance one while the other population initially declines at $90-199/2$. Thus $D_1$ remains one even as total abundance changes. Conversely, even the initial totals for *every* nutrient can fail to decide the finite sign. [Appendix B](appendix-b-nutrient-forecast.md) compares two starting states with identical total abundance, supply, budgets and initial effort per nutrient, but different strategies sharing effort across nutrients. The focal rate starts at zero in both states and then becomes negative in one and positive in the other. The difference persists over a sufficiently short common interval while the founder stays rare. The initial aggregation loses information about how the competing populations will change.
+But we need not follow every cell. At fixed positive supply, if we know that the total effort $D_i(t)$ never exceeds a positive bound $B$ below $Es_i/\delta$, then the rate is at least $Es_i/B-\delta>0$ throughout. This proves positive growth over the interval. The integral or a sufficient bound on it is the information we need, not necessarily the entire trajectory.
 
-For random starting states with deterministic conditional paths, the overall mean is the mean of the exponentiated integrals minus one, not the exponential of the mean integral minus one. For stochastic births, deaths and possible extinction, count living founders and trait-bearing descendants at the common end census and average the net changes, including complete losses, as in [§1.1](01-enabled-spread.md#sec-1-1). A mean log-growth rate is not the criterion for mean count growth. Declare rarity and the common observation interval before the comparisons; if any outcomes leave the rare regime, retain them and qualify the interpretation.
+Nor must all resource totals change whenever populations change. Take a focal cell that is the sole user of nutrient 1, with unit budget, supply and mortality both $1/2$ in the normalized model. It stays at abundance one: intake balances its losses. Let 199 residents use only nutrient 2, supplied at rate 90. The starting per-effort uptake rates, $1/2$ and $90/199$, are both feasible. The residents initially decline at $90-199/2$ cells per unit time, but none takes effort onto or off nutrient 1. Its total effort remains one. In this case the focal starting rate of zero continues to give the correct finite prediction while the balance holds.
 
-The coexistence result reported by Posfai et al. (2017, Fig. 3, p. 028103-3) compares sets of metabolic strategies and their eventual equilibria. Adding a strategy can change which other types coexist without introducing a new nutrient. That result is not a matched introduction at fixed resident count, and coexistence is not evidence of early positive focal growth only after a resident change. The thresholds and forecast argument here are deductions from their equations, not new runs of their model.
+### The same totals can hide different futures
+
+[§§B.1–B.2](appendix-b-nutrient-forecast.md#sec-b-1) construct two starting states with identical total abundances, supplies, budgets and initial effort totals for every nutrient. In both, the focal specialist starts with zero net rate. Follow the competitors that divide their effort between the focal nutrient and a second nutrient.
+
+- In state A, their second nutrient provides relatively high uptake per unit of effort. The competitors grow. They bring more effort to the focal nutrient, reducing the focal rate below zero.
+- In state B, their second nutrient provides relatively low uptake per unit of effort. The competitors shrink. Their pressure on the focal nutrient falls, raising the focal rate above zero.
+
+The two states give opposite finite count signs over a sufficiently short common interval, with feasible balances and the focal share at most 1%. The exact initial allocations and derivative calculation are in [Table B.1](appendix-b-nutrient-forecast.md#table-b-1) and [§B.2](appendix-b-nutrient-forecast.md#sec-b-2). The proof establishes such an interval, not an arbitrary later endpoint. The opening resource totals conceal which types hold the effort and how those types will change. Tracking type abundances and allocations can restore that information, or a bound might settle the decision more cheaply.
+
+If starting states are random but each path is deterministic, average the changes after exponentiating each path's accumulated rate, not the rates before exponentiating. In a stochastic birth and death process, a founder may even leave no descendants; there may be no finite log-growth value for that outcome. Average the living count changes, including complete losses, as in [§1.1](01-enabled-spread.md#sec-1-1). Declare a common interval and rarity criterion before the comparison, retain all outcomes and report any exits from rarity.
+
+Posfai et al. (2017, Fig. 3, p. 028103-3) compare different sets of metabolic strategies and the populations that coexist at equilibrium. Adding a strategy can change which other types coexist without adding a nutrient. That is not a matched rare introduction at fixed resident count, and eventual coexistence does not show that a rare type could grow early only after a resident change. Our thresholds and finite forecast are deductions from the published competition equations, not new runs of the authors' model.
 
 ## What this means in practice {#practical-meaning}
 
-Start with the cheapest sufficient information, given the specified outcome and acquisition rule. [Table 3.2](#table-3-2) distinguishes what we need to know and what the calculation decides. In all three cases total population size or a common total allocation alone need not settle the focal outcome.
+Suppose you are writing a program to test whether a resident change enabled a rare type to spread. Start with the simplest calculation licensed by the rules. [Table 3.2](#table-3-2) shows what extra information we need beyond the common inputs and what each calculation actually decides.
 
 ###### Table 3.2 — Information for the focal growth decision {#table-3-2}
 
@@ -128,10 +179,12 @@ Start with the cheapest sufficient information, given the specified outcome and 
 
 *These are conditional calculations, not a ranking of biological accuracy. Food requests, site weights and enzyme capacity are different quantities; none is a measured intake or count. The site and nutrient models do not report the matched rare-founder test from Chapter 1.*
 
-Strip out the ancestry labels and keep the feeding traits, site weights or enzyme allocations and the rules unchanged. Every calculation remains identical. We still need descent information to identify focal descendants and exclude independent arrivals in an open population. The history of related branches makes the natural case a question about adaptive radiation, but no extra rule for species formation is needed for these competition predictions.
+A single threshold on requests (or an equivalent type count) is enough in the first row. If we change the rules to site contests, we need weights at the sites actually encountered, or a bound on expected wins. If uptake is governed by fast nutrient balance, start with the relevant resource-specific effort. Trace how effort changes or prove a bound when we need the finite sign and the initial conditions alone do not decide it.
 
-On Daphne Major, shared use of a food and a change in its observed share in the resident diet give us neither the requests nor the allocation-to-intake and intake-to-count rules. We need to establish whether earlier resident removals actually limited the visitors' acquisition at comparable supply, whether that acquisition affected local survival, settlement and reproduction, and how the same kind of visitor would have fared without the change. [Chapter 2](02-daphne-major.md) identifies those missing observations. A conditional forecast under known rules is not that historical counterfactual.
+Remove the family-tree labels and keep each type's traits, site weights or enzyme allocations and the update rules. None of these predictions changes. In an open population we still need descent information to separate the founders' descendants from independent arrivals. Ancestry places the historical episode within an adaptive radiation; it need not be another variable in these competition rules.
 
-If the simple request calculation suffices, use it; a type count with a fixed request mapping is just as good. If access depends on encounter or contest conditions, represent those conditions. If the sign depends on changes through time, track the relevant state or establish a sufficient bound. Before adding detail, ask whether two states indistinguishable to the simpler calculation could give different answers under the same rules.
+Which calculation would we choose for Daphne Major? Evidence of resident depletion *before* visitors feed, plus a measured relation between acquisition and local counts, could justify a resource-specific availability calculation. Evidence that birds contest access directly would favor a calculation of their opportunities to acquire food at actual encounters instead of automatic resident priority. Changing crops and replenishment might require a time-dependent resource state. If visitors already obtained adequate adult food, the [settlement comparison in Table 2.2](02-daphne-major.md#table-2-2) suggests tracking readiness, departure and reproduction rather than refining feeding arithmetic.
 
-The biological observations tell us which assumptions to challenge first, not which model to declare correct. Prior consumption would make a depletion calculation useful; direct contests would call for measured access or encounters rather than automatic resident priority. Changing crop and replenishment could require time-dependent resource state. If visitors already fed adequately, a [settlement comparison](02-daphne-major.md#table-2-2) would need readiness and departure rules rather than a more elaborate feeding calculation. In each case the acquisition and demographic rules must be supported independently of the outcome they are used to explain. A more detailed model does not recover unobserved inputs or the missing unaltered comparison. None of these choices explains how a new resource or trait arose, how species form, whether the focal lineage persists or whether opportunities for further innovation keep arising.
+We do not know the requests, time-resolved removals, visitor intake or the response rules needed to make those choices. Shared foods and observed diet shares alone cannot supply them. Nor does a correct conditional forecast tell us what would have happened without an earlier diet shift. If residents fed before the visitor arrived, the stock at arrival may already be an effect of their behavior. As [§1.4](01-enabled-spread.md#sec-1-4) shows, imposing equal arrival stock can erase that effect. To test that earlier change we must match the conditions before it acts and the external inputs thereafter, and separately link food access, acquisition and the demographic response to compare growth with and without the change.
+
+The attraction of the simple calculation is that we know what makes the answer change. A richer model is useful if it captures an interaction that changes the prediction, not because it can be tuned to reproduce the recorded settlement. None of these calculations explains the origin of a resource or trait, the formation of species, the persistence of a lineage or the continuation of innovation.

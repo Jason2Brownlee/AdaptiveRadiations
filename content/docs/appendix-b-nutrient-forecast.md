@@ -40,3 +40,21 @@ This is $-1/32$ in A and $+1/32$ in B, in inverse time squared. The rates are sm
 Feasibility persists for sufficiently short time by continuity. Choose rarity as at most 1% of total abundance throughout this illustrative interval. Both focal shares start at 0.5%, and continuity permits the same interval to satisfy that criterion in both states. There are no other arrivals or trait switches, and fractional abundance is the deterministic model variable. No stochastic cell trajectories or specific numerical end time have been inferred.
 
 Even all four aggregate totals at introduction cannot distinguish these forecasts. Knowing which populations hold the effort can matter for future competition. Conversely, a bound that fixes the sign of the integrated focal rate would be enough without resolving the underlying strategy trajectories.
+
+## B.3 Deriving the fast-balance rate and total abundance {#sec-b-3}
+
+The threshold in [§3.3](03-predicting-growth.md#sec-3-3) comes from the well-mixed, lossless fast-resource limit of Posfai et al. (2017, Eqs. 1–4). Write $r_i(c_i)$ for uptake rate per unit enzyme effort at concentration $c_i$. With the notation and common budget, mortality and equal-cost/value assumptions of §3.3, the balance is $s_i=D_i r_i(c_i)$, where $D_i=\sum_j n_j\alpha_{ji}$. For each used nutrient require $D_i>0$ and $s_i/D_i$ in the attainable range of $r_i$ at finite concentration; the normalized Monod function requires $0\leq s_i/D_i<1$. A nutrient with zero supply and effort is omitted; positive supply and zero effort cannot balance.
+
+The uptake contribution of one cell of type $j$ is $\alpha_{ji}r_i(c_i)=\alpha_{ji}s_i/D_i$. Nutrient contributions are additive, so its net rate is
+
+$$
+h_j=\sum_i\alpha_{ji}\frac{s_i}{D_i}-\delta.
+$$
+
+A specialist allocating all $E$ to one nutrient has exactly the single term used in §3.3. For total abundance $N=\sum_j n_j$, use $dn_j/dt=n_j h_j$ and sum over types. The summed uptake on nutrient $i$ is $(s_i/D_i)\sum_j n_j\alpha_{ji}=s_i$. Hence
+
+$$
+\frac{dN}{dt}=\sum_i s_i-\delta N.
+$$
+
+Each cell has budget $E$, so total capacity is $EN$. At matched $N(0)$, total input through time and common constant mortality, total abundance and total capacity follow the same trajectories despite potentially different $D_i(t)$. This equality requires feasible lossless balances throughout the interval. It does not settle the sign on any single nutrient. §§B.1–B.2 exhibit the failure even at identical initial capacity on every nutrient.

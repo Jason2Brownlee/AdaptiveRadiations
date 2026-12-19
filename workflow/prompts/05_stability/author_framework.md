@@ -11,7 +11,7 @@
 Use the attached ZIP as the current project. Extract it into a fresh directory. Read workflow/project.md, workflow/instructions.md, workflow/operator.md, workflow/style.md, workflow/research/brief.json and workflow/status.md. Confirm that workflow/next.md names author_framework. If it differs, flag the stale prompt and use the ZIP to resolve the mismatch. Run make begin before edits. Treat any attached publications as evidence only.
 
 Work just this task — Reconcile my reading of the argument.
-Use my end-to-end notes as hypotheses. Check them against the manuscript and evidence. Address small issues together. Queue substantial changes separately and revisit the stability review only for affected claims. If I have no notes, check the transition that carries the largest inferential burden.
+Use my end-to-end notes as hypotheses. Check them against the manuscript and evidence. Address small issues together. Queue substantial changes separately and revisit the stability review only for affected claims. If I have no notes, check the transition that carries the largest inferential burden. Preserve the §1.4/C38 distinction: an allocation-only test fixes supplied stock before feeding, resident count and total requests; an earlier historical comparison matches conditions before the change and common external replenishment, not its downstream residual stock or other mediators. The founder-count clock starts at introduction. A controlled positive mean without the shift defeats necessity only under that contrast; the Daphne historical signs remain open.
 
 Finish when my concerns have recorded dispositions and unresolved material issues precede the explanatory pass.
 

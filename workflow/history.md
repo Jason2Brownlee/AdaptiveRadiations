@@ -852,3 +852,204 @@ Established [Chapter 3](../content/docs/03-predicting-growth.md): an exact focal
 
 - content/docs/_index.md
 - content/docs/00-introduction.md
+
+## 34. [Test the framework from first principles](prompts/05_stability/foundation_review.md)
+
+[Foundation review 007](research/reviews/007_foundation.md): repair the proposed historical comparison, not the conditional predictions. Matching stocks at introduction after earlier resident depletion can block the hypothesized pathway; distinguish the intervention baseline, exogenous supply and controlled allocation-only contrast from the later founder-count clock. Exact two-stage witness and independent checks of C01–C37 and the existing numerical examples recorded. Historical signs remain unidentified.
+
+**Decisions**
+
+- Keep the conditional one-step, site and nutrient results, the readiness rival, and the negative historical conclusion. No new source or scientific run is warranted.
+- Queue one correction distinguishing baseline matching from controlling a mediator; use the two-stage exact witness in review 007 as the acceptance test. Do not start repair in this review.
+
+**Checks**
+
+- Read the current public entry points, introduction, all chapters, appendices, glossary and bibliography; reconstructed independently before comparing with the integrated argument and prior recommendations.
+- Checked C01–C37 and the source ledger against the pages and detailed research records; source observations inherited, no source publications attached or freshly inspected. Inspected model directory; no scientific implementation or recorded results exist.
+- Ran exact Python Fraction checks of bird table/variants and all 101 mixtures, C05 outcome means, neutral site expectation and Appendix B effort/rate derivatives; independently checked readiness and two-stage mediator boundary. No simulation, fitted model or site rendering.
+
+**Open**
+
+- Evidence — L05 denominator correction independently verified and recheck closed. Wider Table 4 total (111), Fig. 5 report (113, single Genovesa case not displayed) and prose sample (117) remain unreconciled; no common denominator used. L23 plot discrepancy remains unresolved but explicitly excluded as support for the caption.
+- Evidence — Missing matched local counts per entrant (including losses and later arrivals separated), absolute resource removal and intake before response, comparable conditions with and without reallocation, and timing of breeding/food/departure cues. Retain access and timing limits in Appendix A. Conflict in 1987 totals, pedigree coverage, sex breakdown and death/origin inferences cannot be repaired from the recorded samples; do not use them to estimate growth. L06 abstract only; L12 2024 uninspected; narrowed claims require neither.
+- Publication — Confirm the proposed GitHub and site addresses before entering release metadata or offering public links.
+- Framework — Predeclare common intervals, information access, rarity bounds and introduction rules in any actual comparison; retain all outcomes and report exits from rarity. Historical causal signs remain unresolved.
+- Foundation — Required repair and focused recheck: distinguish before-resident-change intervention baseline from post-change stock at entry; do not match a stock, demand, abundance or condition caused by the change when asking for its historical effect. Equal count/total demand isolate reallocation; label narrower controlled contrasts. See [review 007, finding 1](research/reviews/007_foundation.md).
+
+## 35. [Distinguish the intervention baseline from the growth census](prompts/05_stability/follow_0034_01.md)
+
+Repaired [review 007, finding 1](workflow/research/reviews/007_foundation.md): §1.4 now separates the causal intervention baseline from the founder-count clock and supplies the exact two-stage witness (new C38). Matched initial stock (8,5), 100 residents and total requests 8 yield entry residuals 1/3 large units and −1/+1; imposed common residual 3 gives +1/+1. §2.5 and Appendix A distinguish externally supplied/replenished resources from endogenous stocks, later demand/abundance, and other mediators. The one-step allocation-only contrast, C36, C37 and Table 3.1 are unchanged; C09 and the historical signs remain open. Reconciled the live brief, claims, linked research records, guide, style and pending prompts. No historical total-effect model, new evidence or teaching pass.
+
+**Decisions**
+
+- Treat count, total requests and stock supplied before resident feeding as deliberate controls in the allocation-only comparison, not universally valid historical adjustments.
+- Define the earlier intervention by changed behavior rather than observed diet share. Match pre-change stock/residents and exogenous replenishment and external conditions thereafter; standardize the externally assigned introduction and founder-count interval, allow downstream states to differ.
+- Promote the stipulated two-stage witness to C38, distinct from C36 (external stock/density/demand sensitivity) and C37 (external readiness). A reset of residual stock is a controlled contrast, not a general test of historical necessity.
+- Deliver Chapters 1 and 2 together as interdependent bulk edits; Appendix A and glossary edits staged for manual application. No new author decision required.
+
+**Checks**
+
+- Confirmed exact active task follow_0034_01 in attached ZIP and ran make begin before edits.
+- Independent Fraction arithmetic: original/shift requests (4,4)/(6,2), sum 8 each; componentwise residual (4,1)/(2,3), focal outcome (intake,end count,g) (1,0,−1)/(3,2,+1); imposed common large stock 3 gives (3,2,+1) in each. Rarity ≤10% at both censuses (1/101, max 2/102).
+- Recomputed the four original table signs −1,+1,+1,−1, C36 later stock/density/half-demand pairs +1/+1, C37 closed/open pairs −1/−1 and +1/+1. Verified Chapter 3 byte-identical, Chapter 2 Table 2.2 unchanged, C36 and C37 JSON records unchanged, C09 open.
+- Reviewed related current evidence notes, glossary, project/style, brief, claim ledger, example/argument and future tasks for timing and causal scope; corrected stale chapter-focus copies in pending chapter prompts. Source access inherited; no papers freshly read, no scientific model run, no Hugo rendering (layouts intentionally omitted).
+
+**Open**
+
+- Evidence — L05 denominator correction independently verified and recheck closed. Wider Table 4 total (111), Fig. 5 report (113, single Genovesa case not displayed) and prose sample (117) remain unreconciled; no common denominator used. L23 plot discrepancy remains unresolved but explicitly excluded as support for the caption.
+- Evidence — Missing matched local counts per entrant (including losses and later arrivals separated), absolute resource removal and intake before response, comparison under comparable pre-change baseline and external replenishment with and without specified resident behavior change, and timing of breeding/food/departure cues. Retain access and timing limits in Appendix A. Conflict in 1987 totals, pedigree coverage, sex breakdown and death/origin inferences cannot be repaired from the recorded samples; do not use them to estimate growth. L06 abstract only; L12 2024 uninspected; narrowed claims require neither.
+- Publication — Confirm the proposed GitHub and site addresses before entering release metadata or offering public links.
+- Framework — Predeclare common intervals, information access, rarity bounds and introduction rules in any actual comparison; retain all outcomes and report exits from rarity. Historical causal signs remain unresolved.
+- Foundation — Repair staged (C38, §1.4 and §2.5, Appendix A, dependent records). Focused recheck required against corrected project: pre-change matching and exogenous replenishment versus endogenous entry stock, separate founder clock, exact −1/+1 versus imposed common residual +1/+1, unchanged Table 3.1/C36/C37, C09 open. See [review 007, finding 1](research/reviews/007_foundation.md).
+
+**Manual**
+
+- content/docs/appendix-a-daphne-evidence.md
+- content/docs/97-glossary.md
+
+## 36. [Recheck — Test the framework from first principles](prompts/05_stability/recheck_0034.md)
+
+[Foundation recheck 008](research/reviews/008_foundation_recheck.md): review 007 finding 1 passes. C38 independently reproduces −1/+1 after pre-entry feeding from a matched baseline, +1/+1 when imposing common residual 3, and −1/−1 at imposed residual 1. Distinct clocks, external replenishment versus endogenous stocks, and controlled count/requests versus downstream mediators are consistent across corrected manuscript, brief, ledger and prompts. Table 3.1 and C36/C37 retain their results; C09 and both historical signs remain open. No further repair or source/model work required before author reading and explanation.
+
+**Decisions**
+
+- Close review 007 finding 1 as sound against the supplied corrected snapshot; retain the historical nonidentification and all existing access, sampling and forecast boundaries.
+- Retain the allocation-only controlled example, C36, C37 and C38 as distinct comparisons; never infer historical total effect or general necessity from a controlled residual or a conditional sign.
+- Proceed to scheduled author_framework; do not start explanation, alter manuscript or queue unnecessary repairs.
+
+**Checks**
+
+- Read public entry pages, introduction, all three chapters, appendices, glossary and bibliography; reconstructed the current logic before prior review recommendations. Confirmed recheck_0034 in next.md and plan, matching the issued prompt; ran make begin before edits.
+- Independently executed exact Fraction calculations of C38 pre-entry requests/removals/remainders and outcomes, imposed residual 3 and 1, plus common external +2 replenishment (distinct remaining stocks 3/5); Table 3.1, all 101 mixtures, C36/C37, C05, C31 and Appendix B derivatives agree with recorded values.
+- Checked C01–C38 and recorded source locators/access against all chapters and appendices, evidence notes, example, argument and brief; matched L05 wider totals 111/113 and L24 breeder fractions from recorded counts without new source verification.
+- Verified the Appendix A and glossary manual-file hashes against receipt 35. Checked pending prompts for timing and causal scope; C09 remains open. Scientific implementation/results absent; no publication reinspection, model experiment or site rendering.
+
+**Open**
+
+- Evidence — L05 denominator correction independently verified and recheck closed. Wider Table 4 total (111), Fig. 5 report (113, single Genovesa case not displayed) and prose sample (117) remain unreconciled; no common denominator used. L23 plot discrepancy remains unresolved but explicitly excluded as support for the caption.
+- Evidence — Missing matched local counts per entrant (including losses and later arrivals separated), absolute resource removal and intake before response, comparison under comparable pre-change baseline and external replenishment with and without specified resident behavior change, and timing of breeding/food/departure cues. Retain access and timing limits in Appendix A. Conflict in 1987 totals, pedigree coverage, sex breakdown and death/origin inferences cannot be repaired from the recorded samples; do not use them to estimate growth. L06 abstract only; L12 2024 uninspected; narrowed claims require neither.
+- Publication — Confirm the proposed GitHub and site addresses before entering release metadata or offering public links.
+- Framework — Predeclare common intervals, information access, rarity bounds and introduction rules in any actual comparison; retain all outcomes and report exits from rarity. Historical causal signs remain unresolved.
+
+## 37. [Reconcile my reading of the argument](prompts/05_stability/author_framework.md)
+
+[Author reading dispositions](research/author_framework.md): the Chapter 2 → Chapter 3 bridge survives; the same apparent −1/+1 can arise in the matched feeding comparison or across external readiness states, while both later readiness copies grow. A small closing-paragraph edit makes conditional prediction versus historical identification explicit. No historical sign, claim, model experiment or stability result changes. Optional short reference-update pseudocode is reserved for the existing Chapter 3 explanatory task.
+
+**Decisions**
+
+- No end-to-end manuscript notes were supplied; tested the highest-burden bridge rather than inventing objections.
+- Retain C09 and both Daphne historical growth signs open; retain C38's distinct intervention and founder-count clocks without new stability repair.
+- Treat a short worked update as potential teaching support only; no separate model, optimizer, numerical study or expansion. Refined the pending teach_03 assignment, keeping the normal queue.
+
+**Checks**
+
+- Confirmed workflow/next.md and plan head name author_framework; ran make begin before changes.
+- Read current introduction, Chapters 1–3, relevant appendix material, live brief, ledger and previous evidence/recheck records; compared the Chapter 2 practical transition against §1.3/C02, Table 2.2/C37, §1.4/C38, C09 and Chapter 3's conditional information choice.
+- Checked the matched outcome and selected chronological contrast directly from the stipulated rules; C38 timing, historical open signs and claim homes preserved. No fresh source inspection or model run.
+- Staged one manual paragraph replacement; retained all numerical cases, definitions, claim scopes and normal queue except the optional teaching refinement.
+
+**Open**
+
+- Evidence — L05 denominator correction independently verified and recheck closed. Wider Table 4 total (111), Fig. 5 report (113, single Genovesa case not displayed) and prose sample (117) remain unreconciled; no common denominator used. L23 plot discrepancy remains unresolved but explicitly excluded as support for the caption.
+- Evidence — Missing matched local counts per entrant (including losses and later arrivals separated), absolute resource removal and intake before response, comparison under comparable pre-change baseline and external replenishment with and without specified resident behavior change, and timing of breeding/food/departure cues. Retain access and timing limits in Appendix A. Conflict in 1987 totals, pedigree coverage, sex breakdown and death/origin inferences cannot be repaired from the recorded samples; do not use them to estimate growth. L06 abstract only; L12 2024 uninspected; narrowed claims require neither.
+- Publication — Confirm the proposed GitHub and site addresses before entering release metadata or offering public links.
+- Framework — Predeclare common intervals, information access, rarity bounds and introduction rules in any actual comparison; retain all outcomes and report exits from rarity. Historical causal signs remain unresolved.
+
+**Manual**
+
+- content/docs/02-daphne-major.md
+
+## 38. [Explain this chapter to an engineer — Chapter 1 — What would show that a resident change enabled spread?](prompts/06_explanation/teach_01.md)
+
+Rewrote Chapter 1 as a reader-ready matched-introduction walkthrough: count living local focal birds, contrast the mean with chance of increase, trace the two resident diets, then classify signs and test later conditions and earlier depletion. C01/C05/C36/C38 keep their original homes and qualifications. Table 1.1 now exposes both supplied food stocks; Table 1.2 and section anchors remain stable. Detailed feeding arithmetic remains in §3.1/Table 3.1; there were no extended proofs or displaced technical claims requiring a new appendix. No other reader pages changed.
+
+**Decisions**
+
+- Deliver Chapter 1 wholesale in the update ZIP; no manual reader edits. Keep the four numbered sections, both table anchors, and all canonical claim homes.
+- Keep the exact comparison and historical limits unchanged. Present the primary feeding mechanism in ordinary language and the full arithmetic by reference to §3.1. Retain the C36 and C38 witnesses locally, as their different matching times are essential rather than supplementary detail.
+- Leave SVG authoring to the scheduled visual pass; Table 1.1 and the two explicit C05 outcome traces are the current visual scaffolding. No new experiment or publication evidence.
+
+**Checks**
+
+- Read the complete main argument and supporting appendices; compared the revised chapter with the fixed running example, claim ledger, integrated argument and brief.
+- Exact rational hand-sized calculation checked the primary pair, half-demand and smaller-shift controls, matched later supply/density/half-demand pairs, C05 mean and increase probabilities, rarity bounds and C38 entry-stock reset. All passed.
+- Checked existing cross-references to Chapter 1 sections and table anchors; no claim or anchor relocation.
+
+**Open**
+
+- Evidence — L05 denominator correction independently verified and recheck closed. Wider Table 4 total (111), Fig. 5 report (113, single Genovesa case not displayed) and prose sample (117) remain unreconciled; no common denominator used. L23 plot discrepancy remains unresolved but explicitly excluded as support for the caption.
+- Evidence — Missing matched local counts per entrant (including losses and later arrivals separated), absolute resource removal and intake before response, comparison under comparable pre-change baseline and external replenishment with and without specified resident behavior change, and timing of breeding/food/departure cues. Retain access and timing limits in Appendix A. Conflict in 1987 totals, pedigree coverage, sex breakdown and death/origin inferences cannot be repaired from the recorded samples; do not use them to estimate growth. L06 abstract only; L12 2024 uninspected; narrowed claims require neither.
+- Publication — Confirm the proposed GitHub and site addresses before entering release metadata or offering public links.
+- Framework — Predeclare common intervals, information access, rarity bounds and introduction rules in any actual comparison; retain all outcomes and report exits from rarity. Historical causal signs remain unresolved.
+
+## 39. [Explain this chapter to an engineer — Chapter 2 — Did the resident diet shift enable spread on Daphne Major?](prompts/06_explanation/teach_02.md)
+
+Rewrote Chapter 2 around a visiting bird's successive opportunities to eat, remain, breed and recruit. The matched digital feeding trace and fixed-food readiness rival separate the proposed release from a compatible alternative; Table 2.1 retains dated observations and unknowns, Table 2.2 the unchanged exact comparison. Neither preceding absolute release nor either matched historical growth sign is identified. Appendix A retains detailed source criticism and adds precise return links; displaced details are recorded in research/argument.md. C03/C06–C28/C37 homes and dispositions unchanged. No new evidence or simulation.
+
+**Decisions**
+
+- Use the existing dated Table 2.1 as the visual trace during the teaching pass; retain f03 for the scheduled visual task.
+- Package the complete chapter rewrite and related Appendix A edits together (bulk, no manual exclusions).
+- Keep the introduction as a lead-in; no change to the historical inference, model rules, source access or scope.
+
+**Checks**
+
+- Read the current project instructions, brief, status, next prompt, three chapters, introduction, both appendices, research guide, reconciliation, argument and relevant claim ledger and example records; teach_02 matches the ZIP.
+- Confirmed each Chapter 2 claim home anchor remains present; retained Tables 2.1 and 2.2 and stable section anchors.
+- Compared the rewritten chapter against the inherited evidence dispositions, including the 1982 decline/no 1983 diet observation, missed first rains, breeding and recruitment dates, and disputed counts confined to Appendix A.
+- Hand-checked the exact readiness comparison: founder-first leaves intake 3 in both; closed local counts 0/0 give -1/-1; open counts 2/2 give +1/+1 with share at most 2/102. Verified the stated matching conditions distinguish C38 from allocation-only comparison.
+
+**Open**
+
+- Evidence — L05 denominator correction independently verified and recheck closed. Wider Table 4 total (111), Fig. 5 report (113, single Genovesa case not displayed) and prose sample (117) remain unreconciled; no common denominator used. L23 plot discrepancy remains unresolved but explicitly excluded as support for the caption.
+- Evidence — Missing matched local counts per entrant (including losses and later arrivals separated), absolute resource removal and intake before response, comparison under comparable pre-change baseline and external replenishment with and without specified resident behavior change, and timing of breeding/food/departure cues. Retain access and timing limits in Appendix A. Conflict in 1987 totals, pedigree coverage, sex breakdown and death/origin inferences cannot be repaired from the recorded samples; do not use them to estimate growth. L06 abstract only; L12 2024 uninspected; narrowed claims require neither.
+- Publication — Confirm the proposed GitHub and site addresses before entering release metadata or offering public links.
+- Framework — Predeclare common intervals, information access, rarity bounds and introduction rules in any actual comparison; retain all outcomes and report exits from rarity. Historical causal signs remain unresolved.
+
+## 40. [Explain this chapter to an engineer — Chapter 3 — What must the programmer know before feeding?](prompts/06_explanation/teach_03.md)
+
+Rewrote Chapter 3 as a prefeeding prediction walkthrough: trace resident-first feeding, compare the request threshold with the equally accessible generalist-count proxy, count expected site wins, and distinguish instantaneous nutrient rates from finite deterministic and stochastic count outcomes. Both Tables 3.1 and 3.2 are unchanged. Appendix B §B.3 now houses the general nutrient-rate and total-abundance derivation; the local counterexamples and assumptions remain in §§3.1–3.4. Recorded displacement in research/argument.md and updated C32's basis; all claim homes and dispositions retained. No new empirical evidence, model runs or historical signs.
+
+**Decisions**
+
+- Use short teaching pseudocode for the existing fixed two-resource resident-first step; distinguish it from a shortcut for the focal sign and specify exact arithmetic. This is not a new model or experimental branch.
+- Keep the forward calculations in §§3.1–3.4, existing exact initial-total counterexample in §§B.1–B.2, and displaced general resource-rate and total-abundance algebra in new §B.3 with reciprocal links. Retain the field-to-model choice, C38 and ancestry-label invariance.
+- Package the chapter and appendix as coordinated bulk changes. No inline manual edits or changed visual assets; no change to public chapter links, introduction, or historical conclusion.
+
+**Checks**
+
+- Confirmed next task teach_03 with make begin before editing.
+- Compared both table blocks byte-for-byte to input; unchanged. Executed the chapter pseudocode against all four Table 3.1 cases, each of the 101 fixed-mapping mixtures at N=100 using exact rational arithmetic, changed stock and a request exceeding stock; all expected signs matched.
+- Checked the resident-first threshold against the full update, and inspected site and nutrient equations for explicit founder inclusion, eligibility/loss, positive finite balance, instantaneous versus integrated rate, unchanged-allocation and opposite-initial-aggregate paths. Removing ancestry labels leaves inputs and the prediction unchanged by inspection; descent remains required for scoring an open population.
+- Checked affected anchors and retained inherited source/evidence qualifications; no source PDF reinspection, site simulation or nutrient model rerun.
+
+**Open**
+
+- Evidence — L05 denominator correction independently verified and recheck closed. Wider Table 4 total (111), Fig. 5 report (113, single Genovesa case not displayed) and prose sample (117) remain unreconciled; no common denominator used. L23 plot discrepancy remains unresolved but explicitly excluded as support for the caption.
+- Evidence — Missing matched local counts per entrant (including losses and later arrivals separated), absolute resource removal and intake before response, comparison under comparable pre-change baseline and external replenishment with and without specified resident behavior change, and timing of breeding/food/departure cues. Retain access and timing limits in Appendix A. Conflict in 1987 totals, pedigree coverage, sex breakdown and death/origin inferences cannot be repaired from the recorded samples; do not use them to estimate growth. L06 abstract only; L12 2024 uninspected; narrowed claims require neither.
+- Publication — Confirm the proposed GitHub and site addresses before entering release metadata or offering public links.
+- Framework — Predeclare common intervals, information access, rarity bounds and introduction rules in any actual comparison; retain all outcomes and report exits from rarity. Historical causal signs remain unresolved.
+
+## 41. [Make the hardest idea visible — Chapter 1 — What would show that a resident change enabled spread?](prompts/06_explanation/visual_01.md)
+
+Added two editable editorial SVGs for Chapter 1: Figure 1.1 plots C05’s five equally likely final counts on identical scales, distinguishing chance of increase from mean net change; Figure 1.2 makes the C38 intervention baseline, pre-entry removal, arrival/count clock and alternative natural-residual versus imposed-residual tests visible. Added linked lead-ins, meaningful alt text and exact-example captions; existing interpretations immediately follow. Registered the figures in research/example.md. The numerical examples, claims, evidence dispositions, tables and section anchors are unchanged.
+
+**Decisions**
+
+- Use the C38 clock contrast as the principal visual: compare alternative tests at the same entry instant, not successive episodes. C36 remains a separate common external supply comparison in the chapter text. Use C05 discrete frequency marks rather than connecting unrelated outcomes or depicting measured trials. Keep the original matched-population table and Chapter 3’s detailed feeding arithmetic. Deliver the two short reader insertions manually, both SVGs and workflow updates automatically.
+
+**Checks**
+
+- make begin identified visual_01. Exact rational checks reproduced C05 means +1/5 and −1/5 and chance 1/5 and 2/5, and C38 equal total requests 8, removals 4/2, residuals 1/3, natural net −1/+1 and reset additions 2/0 with net +1/+1.
+- Both SVGs parse as XML, have 720-unit viewBoxes and title/desc. Rendered in Inkscape at 720, 446 (118 mm at 96 dpi), and 360 px; inspected full color at 720 and 360 and print-equivalent grayscale at 446. Corrected left arrowheads and avoided the start guide crossing count labels; inspected final narrow/gray renders. No clipping or label overlap found. Full Hugo site and PDF/EPUB not rendered (ordinary review ZIP omits layouts; Hugo unavailable).
+
+**Open**
+
+- Evidence — L05 denominator correction independently verified and recheck closed. Wider Table 4 total (111), Fig. 5 report (113, single Genovesa case not displayed) and prose sample (117) remain unreconciled; no common denominator used. L23 plot discrepancy remains unresolved but explicitly excluded as support for the caption.
+- Evidence — Missing matched local counts per entrant (including losses and later arrivals separated), absolute resource removal and intake before response, comparison under comparable pre-change baseline and external replenishment with and without specified resident behavior change, and timing of breeding/food/departure cues. Retain access and timing limits in Appendix A. Conflict in 1987 totals, pedigree coverage, sex breakdown and death/origin inferences cannot be repaired from the recorded samples; do not use them to estimate growth. L06 abstract only; L12 2024 uninspected; narrowed claims require neither.
+- Publication — Confirm the proposed GitHub and site addresses before entering release metadata or offering public links.
+- Framework — Predeclare common intervals, information access, rarity bounds and introduction rules in any actual comparison; retain all outcomes and report exits from rarity. Historical causal signs remain unresolved.
+
+**Manual**
+
+- content/docs/01-enabled-spread.md

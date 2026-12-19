@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 424" role="img" aria-labelledby="title desc">
+  <title id="title">Chance of increase and mean net change can disagree</title>
+  <desc id="desc">Two stipulated sets of five equiprobable final living focal counts from one founder. First: four marks at zero and one at six, mean net change plus 0.2 and chance of increase one fifth. Second: three marks at zero and two at two, mean net change minus 0.2 and chance of increase two fifths. The same horizontal count axis is used twice.</desc>
+  <rect width="720" height="424" fill="#FFFFFF"/>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#182532">
+    <text x="32" y="32">Each mark = one outcome with probability 1/5</text>
+    <text x="162" y="64" text-anchor="middle" fill="#087F83" font-weight="bold">Start: 1</text>
+    <text x="238" y="87" font-weight="bold">First setting</text>
+    <text x="688" y="87" text-anchor="end">Mean net change +0.2</text>
+    <text x="688" y="112" text-anchor="end">Chance of increase 1/5</text>
+    <path d="M162 73 V181 M162 260 V349" stroke="#087F83" stroke-width="2" stroke-dasharray="5 5"/>
+    <g fill="#52677A">
+      <rect x="51" y="158" width="18" height="18"/><rect x="51" y="134" width="18" height="18"/>
+      <rect x="51" y="110" width="18" height="18"/><rect x="51" y="86" width="18" height="18"/>
+    </g>
+    <path d="M672 156 l10 10 -10 10 -10 -10Z" fill="#B75A1B"/>
+    <path d="M60 186 H672" stroke="#182532" stroke-width="2"/>
+    <path d="M60 182 V191 M162 182 V191 M264 182 V191 M366 182 V191 M468 182 V191 M570 182 V191 M672 182 V191" stroke="#182532"/>
+    <g text-anchor="middle"><text x="60" y="214">0</text><text x="162" y="214">1</text><text x="264" y="214">2</text><text x="366" y="214">3</text><text x="468" y="214">4</text><text x="570" y="214">5</text><text x="672" y="214">6</text></g>
+    <path d="M24 229 H696" stroke="#E4E9ED"/>
+    <text x="238" y="253" font-weight="bold">Second setting</text>
+    <text x="688" y="253" text-anchor="end">Mean net change −0.2</text>
+    <text x="688" y="278" text-anchor="end">Chance of increase 2/5</text>
+    <g fill="#52677A">
+      <rect x="51" y="326" width="18" height="18"/><rect x="51" y="302" width="18" height="18"/><rect x="51" y="278" width="18" height="18"/>
+    </g>
+    <g fill="#B75A1B">
+      <path d="M264 324 l10 10 -10 10 -10 -10Z"/><path d="M264 300 l10 10 -10 10 -10 -10Z"/>
+    </g>
+    <path d="M60 354 H672" stroke="#182532" stroke-width="2"/>
+    <path d="M60 350 V359 M162 350 V359 M264 350 V359 M366 350 V359 M468 350 V359 M570 350 V359 M672 350 V359" stroke="#182532"/>
+    <g text-anchor="middle"><text x="60" y="382">0</text><text x="162" y="382">1</text><text x="264" y="382">2</text><text x="366" y="382">3</text><text x="468" y="382">4</text><text x="570" y="382">5</text><text x="672" y="382">6</text></g>
+    <text x="360" y="412" text-anchor="middle">Final living focal count (birds)</text>
+  </g>
+</svg>

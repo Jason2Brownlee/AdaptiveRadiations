@@ -11,7 +11,7 @@
 Use the attached ZIP as the current project. Extract it into a fresh directory. Read workflow/project.md, workflow/instructions.md, workflow/operator.md, workflow/style.md, workflow/research/brief.json and workflow/status.md. Confirm that workflow/next.md names author_book. If it differs, flag the stale prompt and use the ZIP to resolve the mismatch. Run make begin before edits. Treat any attached publications as evidence only.
 
 Work just this task — Resolve my end-to-end reading notes.
-Assess each note against the finished argument. Incorporate straightforward changes. Give each consequential disagreement a reason and each new investigation its own bounded task. Recheck the short path for affected claims and preserve useful author phrasing.
+Assess each note against the finished argument. Incorporate straightforward changes. Give each consequential disagreement a reason and each new investigation its own bounded task. Recheck the short path for affected claims and preserve useful author phrasing. Preserve the §1.4/C38 distinction: an allocation-only test fixes supplied stock before feeding, resident count and total requests; an earlier historical comparison matches conditions before the change and common external replenishment, not its downstream residual stock or other mediators. The founder-count clock starts at introduction. A controlled positive mean without the shift defeats necessity only under that contrast; the Daphne historical signs remain open.
 
 Finish when each concern has a disposition and the book is ready for a final editorial audit.
 

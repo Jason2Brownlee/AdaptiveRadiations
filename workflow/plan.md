@@ -1,10 +1,10 @@
 # Adaptive Radiations
 
-**[Next chat — Test the framework from first principles](next.md)** · [New idea](ad_hoc.md) · [Project guide](README.md)
+**[Next chat — Make the hardest idea visible — Chapter 2 — Did the resident diet shift enable spread on Daphne Major?](next.md)** · [New idea](ad_hoc.md) · [Project guide](README.md)
 
 In an adaptive radiation, what evidence would show that a change in resource use on one branch enabled a specialist on another to spread when rare?
 
-**33 finished** · 34 queued before further expansion · synthesis
+**41 finished** · 28 queued before further expansion · synthesis
 
 ## Route to publication
 
@@ -13,17 +13,8 @@ Frame the question → inspect evidence → build and test the argument → expl
 [Past tasks](history.md) · [Machine queue](plan.json) · [Open issues](status.md)
 
 
-### 05 Stability
-
-- Review · [Test the framework from first principles](prompts/05_stability/foundation_review.md)
-- [Reconcile my reading of the argument](prompts/05_stability/author_framework.md)
-
 ### 06 Explanation
 
-- [Explain this chapter to an engineer — Chapter 1 — What would show that a resident change enabled spread?](prompts/06_explanation/teach_01.md)
-- [Explain this chapter to an engineer — Chapter 2 — Did the resident diet shift enable spread on Daphne Major?](prompts/06_explanation/teach_02.md)
-- [Explain this chapter to an engineer — Chapter 3 — What must the programmer know before feeding?](prompts/06_explanation/teach_03.md)
-- [Make the hardest idea visible — Chapter 1 — What would show that a resident change enabled spread?](prompts/06_explanation/visual_01.md)
 - [Make the hardest idea visible — Chapter 2 — Did the resident diet shift enable spread on Daphne Major?](prompts/06_explanation/visual_02.md)
 - [Make the hardest idea visible — Chapter 3 — What must the programmer know before feeding?](prompts/06_explanation/visual_03.md)
 - [Work through my chapter notes — Chapter 1 — What would show that a resident change enabled spread?](prompts/06_explanation/author_chapter_01.md)

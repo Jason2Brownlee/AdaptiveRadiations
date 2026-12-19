@@ -12,13 +12,13 @@ description: "Definitions and notation used in the comparisons of rare-type grow
 
 **Demand.** The amount of food requested, expressed in common food units when summing across resources. It need not equal what is eaten.
 
-**Enabling change.** A change that makes the difference between nonpositive and positive mean early net change in the matched comparison, with evidence linking the proposed cause to that difference. [§1.4](01-enabled-spread.md#sec-1-4) distinguishes a candidate enabling effect from other outcomes.
+**Enabling change.** A change that makes the difference between nonpositive and positive mean early net change in a specified matched comparison, with evidence linking the proposed cause to that difference. Matching a consequence of an earlier change can restrict the comparison to a narrower effect. [§1.4](01-enabled-spread.md#sec-1-4) distinguishes a candidate enabling effect from other outcomes.
 
 **Effort (enzyme capacity).** The allocation of a cell’s enzyme budget to nutrient uptake. Summing this capacity across the cells using a nutrient gives its aggregate effort, not their actual uptake or demand.
 
 **Fast resource balance.** The approximation that concentrations adjust much faster than populations. In a lossless well-mixed nutrient model with feasible uptake, supply equals aggregate uptake at each resource. See [§3.3](03-predicting-growth.md#sec-3-3).
 
-**Focal founder.** An individual of the type introduced at the beginning of the comparison. The focal count includes living founders and their living descendants retaining the trait in the population under study, not independent arrivals.
+**Focal founder.** An individual of the type introduced at the beginning of the focal count interval, which may follow the resident intervention. The focal count includes living founders and their living descendants retaining the trait in the population under study, not independent arrivals.
 
 **Food unit.** In the digital bird example, a divisible seed equivalent of the same food value across the two food categories.
 
