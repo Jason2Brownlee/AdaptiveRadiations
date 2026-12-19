@@ -1053,3 +1053,27 @@ Added two editable editorial SVGs for Chapter 1: Figure 1.1 plots C05’s five e
 **Manual**
 
 - content/docs/01-enabled-spread.md
+
+## 42. [Make the hardest idea visible — Chapter 2 — Did the resident diet shift enable spread on Daphne Major?](prompts/06_explanation/visual_02.md)
+
+Added editable [Figure 2.1](../content/docs/02-daphne-major.md#f03) to Chapter 2: dated observed context and breeding/recruitment records frame two unverified paths (prior food release and readiness to stay). Unknown matched means are explicitly separate from recorded breeding. Table 2.1 remains the dated observation/unknown trace and Table 2.2 the separate stipulated readiness witness. Registered f03 in research/example.md. No claim, evidence disposition, numerical example, table or section anchor changed.
+
+**Decisions**
+
+- Keep Table 2.1 for chronology; use the new figure to show why the same recorded endpoints do not distinguish food release from readiness. Dated boxes are observed records, dashed paths proposed mechanisms, not a reconstruction or an ancestry/feeding diagram. No new data or stipulations.
+
+**Checks**
+
+- Cross-checked the figure and caption against Chapter 2, Appendix A §§A.1–A.4, claims C03/C06–C28/C37 and reconciliation.md; both matched historical signs and the pre-settlement absolute release remain unknown.
+- Parsed SVG and rendered it using Inkscape at 1394 px (300 dpi at 118 mm), 446 px (96 dpi at 118 mm) and 360 px (mobile); inspected small-scale renders for labels, clipping, contrast and arrows.
+
+**Open**
+
+- Evidence — L05 denominator correction independently verified and recheck closed. Wider Table 4 total (111), Fig. 5 report (113, single Genovesa case not displayed) and prose sample (117) remain unreconciled; no common denominator used. L23 plot discrepancy remains unresolved but explicitly excluded as support for the caption.
+- Evidence — Missing matched local counts per entrant (including losses and later arrivals separated), absolute resource removal and intake before response, comparison under comparable pre-change baseline and external replenishment with and without specified resident behavior change, and timing of breeding/food/departure cues. Retain access and timing limits in Appendix A. Conflict in 1987 totals, pedigree coverage, sex breakdown and death/origin inferences cannot be repaired from the recorded samples; do not use them to estimate growth. L06 abstract only; L12 2024 uninspected; narrowed claims require neither.
+- Publication — Confirm the proposed GitHub and site addresses before entering release metadata or offering public links.
+- Framework — Predeclare common intervals, information access, rarity bounds and introduction rules in any actual comparison; retain all outcomes and report exits from rarity. Historical causal signs remain unresolved.
+
+**Manual**
+
+- content/docs/02-daphne-major.md

@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 720" role="img" aria-labelledby="title desc">
+  <title id="title">Two possible routes to first recorded breeding on Daphne Major</title>
+  <desc id="desc">Before 1982 both species ate Tribulus. The resident diet share and large-seed mass fell in 1981–82; heavy rain began early in November 1982. Two unverified paths could lead to recorded breeding: an actual resident behavior change reduces prior removal and increases visitor access and intake, or already adequate adult food and early rain or cues permit breeding readiness before departure. Neither path is established. Observed first study egg December 15, five breeders and 17 fledglings in 1982–83, and three first-season young breeding in 1986–87. Further immigration also occurred. Matched mean local growth with and without the specified resident change is unknown.</desc>
+  <defs>
+    <marker id="ref-arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0 L7 4 L0 8 Z" fill="#52677A"/></marker>
+    <marker id="alt-arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0 L7 4 L0 8 Z" fill="#B75A1B"/></marker>
+  </defs>
+  <rect width="720" height="720" fill="#FFFFFF"/>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#182532">
+    <!-- Observed context: no causal arrows between the records. -->
+    <rect x="24" y="24" width="672" height="51" fill="#FFFFFF" stroke="#52677A" stroke-width="2"/>
+    <rect x="40" y="41" width="12" height="12" fill="#52677A"/>
+    <text x="64" y="56" font-weight="bold">Before 1982: both species ate <tspan font-style="italic">Tribulus</tspan></text>
+
+    <rect x="24" y="89" width="326" height="106" fill="#FFFFFF" stroke="#52677A" stroke-width="2"/>
+    <rect x="370" y="89" width="326" height="106" fill="#FFFFFF" stroke="#52677A" stroke-width="2"/>
+    <rect x="40" y="103" width="12" height="12" fill="#52677A"/>
+    <text x="64" y="117" font-weight="bold">1981–82</text>
+    <text x="40" y="144">Resident <tspan font-style="italic">Tribulus</tspan> share fell.</text>
+    <text x="40" y="171">Large-seed mass fell; rust.</text>
+    <rect x="386" y="103" width="12" height="12" fill="#52677A"/>
+    <text x="410" y="117" font-weight="bold">November 1982</text>
+    <text x="386" y="144">Heavy rain began early.</text>
+    <text x="386" y="171">First rains missed by observers.</text>
+
+    <!-- A divider, not an arrow: recorded context does not establish either route. -->
+    <path d="M24 215 H696" stroke="#E4E9ED"/>
+    <rect x="169" y="201" width="382" height="27" fill="#FFFFFF"/>
+    <text x="360" y="222" font-weight="bold" text-anchor="middle">Hypotheses, not observed links</text>
+
+    <text x="187" y="252" text-anchor="middle" font-weight="bold">Food release</text>
+    <text x="533" y="252" text-anchor="middle" font-weight="bold">Readiness to stay</text>
+    <rect x="24" y="264" width="326" height="64" rx="6" fill="#FFFFFF" stroke="#9CA8B3" stroke-width="2" stroke-dasharray="6 4"/>
+    <rect x="370" y="264" width="326" height="64" rx="6" fill="#FFFFFF" stroke="#9CA8B3" stroke-width="2" stroke-dasharray="6 4"/>
+    <text x="187" y="289" text-anchor="middle">Unknown: actual change</text>
+    <text x="187" y="313" text-anchor="middle">in resident behavior</text>
+    <text x="533" y="289" text-anchor="middle">Unknown: adult food</text>
+    <text x="533" y="313" text-anchor="middle">already adequate</text>
+    <path d="M187 328 V345" fill="none" stroke="#52677A" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#ref-arrow)"/>
+    <path d="M533 328 V345" fill="none" stroke="#B75A1B" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#alt-arrow)"/>
+
+    <rect x="24" y="350" width="326" height="88" rx="6" fill="#FFFFFF" stroke="#9CA8B3" stroke-width="2" stroke-dasharray="6 4"/>
+    <rect x="370" y="350" width="326" height="88" rx="6" fill="#FFFFFF" stroke="#9CA8B3" stroke-width="2" stroke-dasharray="6 4"/>
+    <text x="187" y="376" text-anchor="middle">Unknown: less prior removal,</text>
+    <text x="187" y="400" text-anchor="middle">more accessible food,</text>
+    <text x="187" y="424" text-anchor="middle">greater adult intake</text>
+    <text x="533" y="376" text-anchor="middle">Unknown: rain, food or cues</text>
+    <text x="533" y="400" text-anchor="middle">make visitors ready to breed</text>
+    <text x="533" y="424" text-anchor="middle">before leaving</text>
+    <path d="M187 438 V467 H360 V482" fill="none" stroke="#52677A" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#ref-arrow)"/>
+    <path d="M533 438 V467 H360" fill="none" stroke="#B75A1B" stroke-width="2" stroke-dasharray="5 4"/>
+    <rect x="271" y="445" width="178" height="23" fill="#FFFFFF"/>
+    <text x="360" y="462" text-anchor="middle" font-size="18" font-style="italic">Either could lead to</text>
+
+    <!-- Shared observed outcomes; no ancestry or feeding arrows. -->
+    <rect x="24" y="486" width="672" height="116" fill="#FFFFFF" stroke="#52677A" stroke-width="2"/>
+    <rect x="40" y="500" width="12" height="12" fill="#52677A"/>
+    <text x="64" y="514" font-weight="bold">Recorded breeding and recruitment</text>
+    <text x="40" y="539">Dec. 15, 1982: first study egg</text>
+    <text x="40" y="564">1982–83: 5 breeders, 17 fledglings</text>
+    <text x="40" y="589">1986–87: 3 of those young bred; further immigration</text>
+
+    <rect x="24" y="620" width="672" height="76" fill="#FFFFFF" stroke="#9CA8B3" stroke-width="2" stroke-dasharray="6 4"/>
+    <path d="M42 634 L56 648 M56 634 L42 648" stroke="#9CA8B3" stroke-width="2"/>
+    <text x="64" y="646" font-weight="bold">Still unknown: matched mean local growth</text>
+    <text x="40" y="677">Without the resident change: ?</text>
+    <text x="390" y="677">With the change: ?</text>
+  </g>
+</svg>

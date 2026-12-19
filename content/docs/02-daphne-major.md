@@ -98,6 +98,16 @@ Earlier visits rule out a simple first-arrival story. Local recruitment rules ou
 
 This is the strongest compatible alternative, not a finding that it happened. Neither adequate adult intake nor the proposed readiness response was measured in the relevant comparison. The alternative could operate alongside changed competition. Unusually low resident density is a less credible explanation given the reported resident counts.
 
+[Figure 2.1](#f03) separates the dated observations from two possible paths to the same breeding and recruitment records. Follow the dashed links: they are the steps we would need to establish, not steps the observers saw.
+
+###### Figure 2.1 — Two possible routes to local breeding {#f03}
+
+![Dated observations of shared food, falling resident Tribulus share and seed mass, and early rain surround two unverified paths: prior food release and increased intake, or adequate adult food and readiness to breed before departure. Both paths could lead to the recorded breeding and recruitment; neither matched growth sign is known.](/figures/f03_daphne_timeline.svg)
+
+*Conceptual historical schematic, not a measured causal sequence or a quantitative time axis. Solid square-marked boxes summarize observations from [Table 2.1](#table-2-1) and [Appendix A §§A.1–A.4](appendix-a-daphne-evidence.md#sec-a-1); dashed boxes and arrows show proposed, unverified conditions and links. Crop change could explain the diet share without a behavior change. The two paths are not mutually exclusive.*
+
+Notice that the decline in diet share is outside the food-release path: it does not establish that the residents changed behavior or left more food. And the recorded breeding is outside the matched growth comparison: we can observe it without knowing either mean growth sign.
+
 ### Same food, different outcome
 
 We can make the readiness explanation precise in our digital birds without estimating a single field parameter.
