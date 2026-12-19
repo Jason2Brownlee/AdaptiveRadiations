@@ -1102,3 +1102,58 @@ Added editable [Figure 3.1](../content/docs/03-predicting-growth.md#f04) to §3.
 **Manual**
 
 - content/docs/03-predicting-growth.md
+
+## 44. [Work through my chapter notes — Chapter 1 — What would show that a resident change enabled spread?](prompts/06_explanation/author_chapter_01.md)
+
+Addressed the Chapter 1 reader report with a biological-to-computational opening, a concrete reason to study rare spread, a linked primary feeding schematic, and new Table 1.3 comparing exact one-step count traces across the four matched starting conditions. Preserved the fixed example, §§1.1–1.4, C01/C05/C36/C38 homes and signs, and historical uncertainty. Strengthened the existing introduction and reader-review tasks to supply and test the missing biological foundations; no new research line or chapter is necessary yet.
+
+**Decisions**
+
+- Adopt: the chapter needed a clearer reason to care, explicit Daphne inspiration and a bridge into the invented model before formal counts; the opening now previews the concrete result and engineering payoff. The model is inspired by the question, not a fit to finch data or an executed evolutionary simulation.
+- Adopt: provide immediate count traces (one founder to zero or two) and link the existing Figure 3.1 for the primary feeding schematic; Table 1.3 makes the later-state variants comparable at a glance. Existing Figures 1.1 and 1.2 cover the stochastic and timing distinctions.
+- Decline a multi-generation population plot at this stage: the fixed model defines one focal count step, holds residents fixed, and does not simulate trait evolution or resident demography. A plotted trajectory would imply unmodeled dynamics.
+- Defer the wider biological orientation to the scheduled introduction rewrite, strengthened in the plan, and prerequisite test in reader_review. Recommend a compact introduction rather than a new survey chapter; if the reader review finds substantive unmet prerequisites, schedule a separate focused chapter investigation. The author’s broader question about open-endedness remains motivation rather than a claim.
+
+**Checks**
+
+- Verified next.md and make begin ID author_chapter_01 against the authoritative ZIP.
+- Read author report as data; compared opening through practical conclusion with introduction, linked Chapter 2 source-backed motivation, Chapter 3 Figure 3.1, fixed example and C01/C05/C36/C38 ledger. Checked all new count traces against the four matched pairs and existing rarity bounds; no evidence or claims altered.
+- Staged all three exact manuscript edits together for the bundled handoff checks.
+
+**Open**
+
+- Evidence — L05 denominator correction independently verified and recheck closed. Wider Table 4 total (111), Fig. 5 report (113, single Genovesa case not displayed) and prose sample (117) remain unreconciled; no common denominator used. L23 plot discrepancy remains unresolved but explicitly excluded as support for the caption.
+- Evidence — Missing matched local counts per entrant (including losses and later arrivals separated), absolute resource removal and intake before response, comparison under comparable pre-change baseline and external replenishment with and without specified resident behavior change, and timing of breeding/food/departure cues. Retain access and timing limits in Appendix A. Conflict in 1987 totals, pedigree coverage, sex breakdown and death/origin inferences cannot be repaired from the recorded samples; do not use them to estimate growth. L06 abstract only; L12 2024 uninspected; narrowed claims require neither.
+- Publication — Confirm the proposed GitHub and site addresses before entering release metadata or offering public links.
+- Framework — Predeclare common intervals, information access, rarity bounds and introduction rules in any actual comparison; retain all outcomes and report exits from rarity. Historical causal signs remain unresolved.
+
+**Manual**
+
+- content/docs/01-enabled-spread.md
+
+## 45. [Work through my chapter notes — Chapter 2 — Did the resident diet shift enable spread on Daphne Major?](prompts/06_explanation/author_chapter_02.md)
+
+Addressed the Chapter 2 reader report (headed Chapter 1 but clearly concerning Daphne Major) with a dated biological opening and shorter ancestry and census passages; preserved the essential counterevidence, Tables 2.1/2.2, Figure 2.1 and all causal limits. Retained Chapter 1 first provisionally; queued a bounded geographic/species/food orientation task before the independent reader review and extended that review to test the reading order. No new historical inference or model run.
+
+**Decisions**
+
+- Treat the attachment as Chapter 2 feedback, not a stale task prompt.
+- Keep the programmed matched criterion first, with the motivating biological puzzle before it in the introduction; Chapter 2 is a historical test of transfer, not confirmation of the programmed mechanism. Revisit the order in reader review if prerequisites remain missing.
+- Adopt the visual suggestions via a separate bounded orientation task, with verified references and reuse of Figure 2.1. No unverified geographic, phylogenetic or species imagery in the current chapter.
+- Keep the small discriminating question; do not inflate the conclusion to speciation, persistence or open-ended innovation. Keep detailed ancestry and genetic-assignment qualifications in Appendix A without losing the local inferential limits.
+
+**Checks**
+
+- Ran make begin for author_chapter_02 on the current ZIP.
+- Read the Chapter 2 notes, chapter, relevant Chapter 1 and introduction treatment, Appendix A, claim ledger, reconciliation and argument map. Compared unchanged table and figure anchors and the historical and stipulated readiness contrasts; no fresh publications or model runs.
+
+**Open**
+
+- Evidence — L05 denominator correction independently verified and recheck closed. Wider Table 4 total (111), Fig. 5 report (113, single Genovesa case not displayed) and prose sample (117) remain unreconciled; no common denominator used. L23 plot discrepancy remains unresolved but explicitly excluded as support for the caption.
+- Evidence — Missing matched local counts per entrant (including losses and later arrivals separated), absolute resource removal and intake before response, comparison under comparable pre-change baseline and external replenishment with and without specified resident behavior change, and timing of breeding/food/departure cues. Retain access and timing limits in Appendix A. Conflict in 1987 totals, pedigree coverage, sex breakdown and death/origin inferences cannot be repaired from the recorded samples; do not use them to estimate growth. L06 abstract only; L12 2024 uninspected; narrowed claims require neither.
+- Publication — Confirm the proposed GitHub and site addresses before entering release metadata or offering public links.
+- Framework — Predeclare common intervals, information access, rarity bounds and introduction rules in any actual comparison; retain all outcomes and report exits from rarity. Historical causal signs remain unresolved.
+
+**Manual**
+
+- content/docs/02-daphne-major.md

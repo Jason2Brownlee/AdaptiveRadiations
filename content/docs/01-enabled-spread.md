@@ -6,9 +6,13 @@ description: "Use matched introductions and early net change to distinguish an e
 
 *How would we know whether a rare specialist needed a change in its competitors' diets to spread?*
 
-Introduce the same specialist into two comparable populations, one with the change and one without. If its numbers grow on average only after the change, it may have enabled spread. If the specialist grows in both populations, it did not need the change to spread under those conditions. To explain the difference by food competition, we also need to establish how much food the newcomer can obtain and what that allows it to do.
+Introduce the same specialist into two comparable populations, one with the change and one without. If its numbers grow on average only after the change, the change may have enabled spread. If the specialist grows in both, it did not need the change to spread under those conditions. To explain the difference by food competition, we also need to establish how much food the newcomer can obtain and what that allows it to do.
 
-Imagine that our program has produced two kinds of seed specialist, one after the other. Did the first specialist change how the other could make a living, or did the second merely arrive late? We can test this without waiting for either trait to evolve. That gives us a small, testable question about open-ended evolution: can existing organisms change the growth prospects of another type?
+Why does this matter? In an adaptive radiation, descendants of a common ancestor diversify into species that make a living in different ways. We are interested in whether those ways of living can change one another's opportunities. On the Galápagos island of Daphne Major, visiting large ground finches had long eaten hard seeds that some resident medium ground finches could also eat. In 1982–83 some visitors stayed and bred. Did a change in the residents' use of food help make that possible, or could the visitors already have spread? [Chapter 2](02-daphne-major.md) investigates the evidence.
+
+For a programmer interested in open-ended evolution, in which new traits and ways of living keep arising, this is an intriguing possibility. A new way of making a living might change which other types can increase in number. The mere appearance of a heritable trait does not tell us whether it can spread: its bearers could disappear without leaving descendants. If a change in competitors turns average loss into average gain, we have identified one way the population could change the prospects of a new type. We have not yet explained the appearance of the trait, speciation or continuing innovation.
+
+Let's isolate that idea in a tiny model inspired by the finches' shared food. We will keep the same food supply and number of resident birds in two copies of a digital population but change which seeds half of the residents eat. We introduce one large-seed specialist in each. Under the rules we choose, one copy ends with no birds of the introduced type and the other with two. These are invented results, not estimates for Daphne Major. We want to know what makes the difference, and whether we need to represent that difference in a program. First we need a count that would also work when the outcome is not certain.
 
 ## 1.1 What would count as spread? {#sec-1-1}
 
@@ -98,6 +102,8 @@ Watch the newcomer in each copy.
 - Among 100 generalists, four of the five large units have been eaten. The newcomer finds one unit, too little under our rule. It dies. The final focal count is zero: a net change of −1.
 - Among 50 generalists and 50 small-seed specialists, only two large units have been eaten. The other half of the residents have redirected their requests toward small food. Three large units remain. The newcomer eats them, survives and leaves an offspring. The final focal count is two: a net change of +1.
 
+Read the two outcomes as count traces: one founder becomes zero in the original copy and one becomes two in the altered copy. In both, the 100 residents stay fixed. [Figure 3.1](03-predicting-growth.md#f04) shows the two feeding steps side by side, from the information the programmer has at the start to the counts at the end.
+
 The largest end share is 2/102, below the 10% rarity limit. The result is exact under the programmed rules. We have not simulated how the feeding types evolve or estimated any real bird's food requirements.
 
 The useful thing about the two copies is that the food itself has not changed. The small-seed specialists have not made large seeds. Their feeding behavior has changed what the newcomer can obtain from the same supplied stock. Under our rules that changes its prospects from loss to growth.
@@ -139,9 +145,22 @@ Ask what the original residents would do under those later conditions, without t
 
 The total supplied food is still 13 units, and the resident count and total requests are unchanged. Yet comparing the early original population (−1) with the later altered one (+1) gives the same apparent reversal as our first example. The relevant later comparison, under the later common food supply, shows that the shift was unnecessary then.
 
-Two other changes to the common starting conditions work similarly. At the original food supply, use 50 residents in each copy, replacing 25 generalists in the altered copy. Or keep 100 residents in each and halve each per-bird request for both types. In either pair the original generalists request two large units, leaving three for the founder; the altered residents request one, leaving four. Growth is +1 in both copies. The largest end share across these pairs is 2/52, still below 10%.
+What else might make the original population viable? At the original food supply, use 50 residents in each copy, replacing 25 generalists in the altered copy. Or keep 100 residents in each and halve each per-bird request for both types. In either pair the original generalists request two large units, leaving three for the founder; the altered residents request one, leaving four. Growth is +1 in both copies. The largest end share across these pairs is 2/52, still below 10%.
 
-These are separately matched starting states, not a simulated history. Within each pair the founder's starting share, supply, count, request rules and other conditions match. Merely waiting at the original unchanged state does not change the result. Late arrival can explain a delay when growth was already possible, but it cannot change a time-independent update at the same state.
+[Table 1.3](#table-1-3) traces the introduced type from entry to the end census in each matched pair. Look for the one row in which changing the diets changes whether the newcomer grows.
+
+###### Table 1.3 — One founder under different common starting conditions {#table-1-3}
+
+| Common starting conditions | Original focal count | Altered focal count |
+| --- | ---: | ---: |
+| Primary example | 1 → 0 | 1 → 2 |
+| Later supply (6 small, 7 large) | 1 → 2 | 1 → 2 |
+| 50 residents | 1 → 2 | 1 → 2 |
+| Half demand | 1 → 2 | 1 → 2 |
+
+*Exact one-step count traces under the invented rules. The arrows go from introduction to the end census. In each row only half of the residents are replaced in the altered copy. Each row uses the primary example's inputs except for the common change named in that row. The resident count remains fixed through each step.*
+
+These are separately matched starting states, not a simulated history. Within each pair the founder's starting share, supply, count, request rules and other conditions match. Comparing the original column of the first row with the altered column of any later row would suggest a reversal, even where the within-row test shows the shift is unnecessary. Merely waiting at the original unchanged state does not change the result. Late arrival can explain a delay when growth was already possible, but it cannot change a time-independent update at the same state.
 
 In all cases our two food categories are already present. Neither improved access nor the late appearance of a specialist creates a new resource.
 
