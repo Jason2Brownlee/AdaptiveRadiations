@@ -1,10 +1,10 @@
 # Adaptive Radiations
 
-**[Next chat — Make the hardest idea visible — Chapter 3 — What must the programmer know before feeding?](next.md)** · [New idea](ad_hoc.md) · [Project guide](README.md)
+**[Next chat — Work through my chapter notes — Chapter 1 — What would show that a resident change enabled spread?](next.md)** · [New idea](ad_hoc.md) · [Project guide](README.md)
 
 In an adaptive radiation, what evidence would show that a change in resource use on one branch enabled a specialist on another to spread when rare?
 
-**42 finished** · 27 queued before further expansion · synthesis
+**43 finished** · 26 queued before further expansion · synthesis
 
 ## Route to publication
 
@@ -15,7 +15,6 @@ Frame the question → inspect evidence → build and test the argument → expl
 
 ### 06 Explanation
 
-- [Make the hardest idea visible — Chapter 3 — What must the programmer know before feeding?](prompts/06_explanation/visual_03.md)
 - [Work through my chapter notes — Chapter 1 — What would show that a resident change enabled spread?](prompts/06_explanation/author_chapter_01.md)
 - [Work through my chapter notes — Chapter 2 — Did the resident diet shift enable spread on Daphne Major?](prompts/06_explanation/author_chapter_02.md)
 - [Work through my chapter notes — Chapter 3 — What must the programmer know before feeding?](prompts/06_explanation/author_chapter_03.md)

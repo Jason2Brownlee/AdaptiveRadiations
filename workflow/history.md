@@ -1077,3 +1077,28 @@ Added editable [Figure 2.1](../content/docs/02-daphne-major.md#f03) to Chapter 2
 **Manual**
 
 - content/docs/02-daphne-major.md
+
+## 43. [Make the hardest idea visible — Chapter 3 — What must the programmer know before feeding?](prompts/06_explanation/visual_03.md)
+
+Added editable [Figure 3.1](../content/docs/03-predicting-growth.md#f04) to §3.1: paired prefeeding information and predictions versus event-dependent outcomes. Equal resident count and total requests hide opposite signs; the focal-food request threshold resolves them only under the stipulated resident-first rule. Registered f04 in research/example.md. Tables 3.1 and 3.2, all claims and calculations, Appendix B, field transfer, and historical uncertainty remain unchanged.
+
+**Decisions**
+
+- Use the reserved paired feeding trace rather than add a redundant model-selection figure: Table 3.2 already compares the different sufficient information requirements, including the finite-dynamics boundary. The figure labels known inputs, computed predictions and later observable outcomes, without implying ancestry or data.
+
+**Checks**
+
+- make begin confirmed visual_03.
+- Checked all four Table 3.1 rows against the exact resident-first rule and confirmed that the original chapter differs only by the Figure 3.1 insertion.
+- Parsed the SVG as XML; rendered with Inkscape at 720 px, 446 px (approximately 118 mm at 96 dpi), and 360 px, and inspected the trace for label fit, alignment, contrast, grayscale and narrow-width readability. No full Hugo site/reflow layout rendered; review ZIP omits layouts by design.
+
+**Open**
+
+- Evidence — L05 denominator correction independently verified and recheck closed. Wider Table 4 total (111), Fig. 5 report (113, single Genovesa case not displayed) and prose sample (117) remain unreconciled; no common denominator used. L23 plot discrepancy remains unresolved but explicitly excluded as support for the caption.
+- Evidence — Missing matched local counts per entrant (including losses and later arrivals separated), absolute resource removal and intake before response, comparison under comparable pre-change baseline and external replenishment with and without specified resident behavior change, and timing of breeding/food/departure cues. Retain access and timing limits in Appendix A. Conflict in 1987 totals, pedigree coverage, sex breakdown and death/origin inferences cannot be repaired from the recorded samples; do not use them to estimate growth. L06 abstract only; L12 2024 uninspected; narrowed claims require neither.
+- Publication — Confirm the proposed GitHub and site addresses before entering release metadata or offering public links.
+- Framework — Predeclare common intervals, information access, rarity bounds and introduction rules in any actual comparison; retain all outcomes and report exits from rarity. Historical causal signs remain unresolved.
+
+**Manual**
+
+- content/docs/03-predicting-growth.md

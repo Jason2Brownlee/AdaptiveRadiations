@@ -49,6 +49,16 @@ Use exact arithmetic for this example; an implementation with rounded floating-p
 
 The same total request of eight units gives a loss of one focal bird in the original copy and a gain of one in the altered copy. A predictor told only the resident count and total requests receives identical inputs for these different outcomes. It cannot get both signs right.
 
+[Figure 3.1](#f04) separates the information available to the predictor from the outcomes of running the step. Compare the identical total requests with the different requests for large food.
+
+###### Figure 3.1 — Predicting the feeding outcome before it happens {#f04}
+
+![Both copies have 100 residents, one founder, and total requests of eight food units. Before feeding, large requests of four and two predict net changes of minus one and plus one. After resident-first feeding, the respective large remainders and focal intakes are one and three, yielding zero and two focal birds at the end census.](/figures/f04_feeding_trace.svg)
+
+*Exact stipulated example, not observed bird behavior. G denotes a generalist (square), S a small-seed specialist (diamond), and L the large-seed founder (outline); each symbol labels a group or founder, not a quantity or ancestor. All food quantities are divisible food units. The known stock and resident-first rule leave enough food for growth precisely when large requests do not exceed two units. Net changes are living focal birds per introduced bird over one step; the rows below the dashed line are predictions of values observable only after the corresponding events, not measurements.*
+
+The upper half is enough to forecast the sign under these rules; the lower half is not an additional source of information before feeding. The calculated remainder uses the known stock and requests, whereas the realized remainder must wait for resident feeding.
+
 The other rows tell us why the distinction matters. Halving the original requests also leaves three large units for the founder. That enables growth by reducing demand rather than reallocating an equal demand. Replacing just 25 residents improves access, from one large unit to two, but the founder still dies. More food does not always change the sign.
 
 ### Can we skip the update?

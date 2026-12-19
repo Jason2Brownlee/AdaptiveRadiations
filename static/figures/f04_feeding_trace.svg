@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 640" role="img" aria-labelledby="title desc">
+  <title id="title">What the predictor knows before feeding</title>
+  <desc id="desc">Exact stipulated one-step comparison. Both copies have 100 residents, one founder, eight small and five large food units supplied, and eight units of resident requests. The original has 100 generalists requesting four small and four large units; the altered copy has 50 generalists and 50 small-seed specialists requesting six small and two large units. Only the altered copy meets the known resident-first request threshold of at most two large units, predicting plus one rather than minus one net focal bird. The predicted remainders are one and three large units. Only after feeding can the respective resident intakes, remaining food and focal intake be observed; the end census yields zero and two focal birds.</desc>
+  <defs>
+    <g id="g"><rect x="-7" y="-7" width="14" height="14" fill="#52677A"/></g>
+    <g id="s"><path d="M0 -9 L9 0 L0 9 L-9 0 Z" fill="#B75A1B"/></g>
+    <g id="l"><circle r="9" fill="white" stroke="#087F83" stroke-width="2.5"/></g>
+  </defs>
+  <rect width="720" height="640" fill="#FFFFFF"/>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#182532">
+    <rect x="24" y="24" width="672" height="82" fill="white" stroke="#52677A" stroke-width="2"/>
+    <use href="#l" x="94" y="50"/>
+    <text x="360" y="57" text-anchor="middle" font-weight="bold">Matched: 100 residents + 1 founder (L)</text>
+    <text x="360" y="87" text-anchor="middle">Stock: 8 small, 5 large food units</text>
+
+    <text x="24" y="138" font-weight="bold" fill="#087F83">Before feeding — inputs and predictions</text>
+    <path d="M24 148 H696" stroke="#087F83" stroke-width="2"/>
+    <text x="332" y="177" text-anchor="middle" font-weight="bold">Original</text>
+    <text x="573" y="177" text-anchor="middle" font-weight="bold">Altered</text>
+    <use href="#g" x="289" y="202"/><text x="306" y="209">100 G</text>
+    <use href="#g" x="482" y="202"/><text x="499" y="209">50 G</text>
+    <use href="#s" x="590" y="202"/><text x="607" y="209">50 S</text>
+
+    <rect x="24" y="225" width="672" height="43" fill="white" stroke="#52677A" stroke-width="2"/>
+    <text x="36" y="252" font-weight="bold">Total requests</text>
+    <text x="332" y="252" text-anchor="middle" font-weight="bold">8</text>
+    <text x="573" y="252" text-anchor="middle" font-weight="bold">8</text>
+    <text x="36" y="297">Small requests</text>
+    <text x="332" y="297" text-anchor="middle">4</text>
+    <text x="573" y="297" text-anchor="middle">6</text>
+    <rect x="24" y="311" width="672" height="43" fill="white" stroke="#087F83" stroke-width="2"/>
+    <text x="36" y="338" font-weight="bold">Large requests</text>
+    <text x="332" y="338" text-anchor="middle" font-weight="bold">4 &gt; 2</text>
+    <text x="573" y="338" text-anchor="middle" font-weight="bold">2 ≤ 2</text>
+
+    <text x="36" y="383">Predicted large left</text>
+    <text x="332" y="383" text-anchor="middle">1</text>
+    <text x="573" y="383" text-anchor="middle">3</text>
+    <text x="36" y="414" font-weight="bold">Predicted net</text>
+    <text x="332" y="414" text-anchor="middle" font-weight="bold">−1</text>
+    <text x="573" y="414" text-anchor="middle" fill="#087F83" font-weight="bold">+1</text>
+    <path d="M214 166 V423 M453 166 V423" stroke="#E4E9ED"/>
+
+    <path d="M24 441 H696" stroke="#9CA8B3" stroke-width="2" stroke-dasharray="7 5"/>
+    <rect x="145" y="427" width="430" height="28" fill="white"/>
+    <text x="360" y="449" text-anchor="middle" font-weight="bold">Run the step: residents feed first</text>
+
+    <text x="24" y="477" font-size="20" font-weight="bold">Outcomes — observable only as events occur</text>
+    <path d="M24 488 H696" stroke="#E4E9ED"/>
+    <text x="36" y="515">Resident intake</text>
+    <text x="332" y="515" text-anchor="middle">(4 small, 4 large)</text>
+    <text x="573" y="515" text-anchor="middle">(6 small, 2 large)</text>
+    <text x="36" y="548">Large food left</text>
+    <text x="332" y="548" text-anchor="middle">1</text>
+    <text x="573" y="548" text-anchor="middle">3</text>
+    <text x="36" y="581">Focal intake</text>
+    <text x="332" y="581" text-anchor="middle">1 of 3 needed</text>
+    <text x="573" y="581" text-anchor="middle">3 of 3 needed</text>
+    <path d="M24 592 H696" stroke="#E4E9ED"/>
+    <text x="36" y="619" font-weight="bold">End census</text>
+    <text x="332" y="619" text-anchor="middle" font-weight="bold">0 focal birds</text>
+    <text x="573" y="619" text-anchor="middle" fill="#087F83" font-weight="bold">2 focal birds</text>
+    <path d="M214 488 V623 M453 488 V623" stroke="#E4E9ED"/>
+  </g>
+</svg>
